@@ -2,11 +2,18 @@
  * Typography
  */
 
-// Font Family
-$font-family: "Affairs", "Times New Roman", Times, serif !default;
+// Font families
+$font-aus-reg: 'AUTHENTIC Sans 90';
+$font-aus-bold: 'AUTHENTIC Sans 130';
+$font-aus-con-reg: 'AUTHENTIC Sans Condensed 90';
+$font-aus-con-bold: 'AUTHENTIC Sans Condensed 130';
+$font-fkr: 'FK Raster Grotesk Compact Blended';
+$font-pardon: 'Pardon 4x4';
+
+$font-family: $font-aus-con-reg !default;
 
 // Font size base (P1 mobile)
-$font-size-base: 18px;
+$font-size-base: 16px;
 
 // Headings
 $font-h1: (
@@ -63,18 +70,5 @@ $font-p3: (
   md: (
     line-height: 16.6px,
     letter-spacing: 0.03em
-  )
-);
-
-$font-p4: (
-  sm: (
-    font-size: 15px,
-    font-style: normal,
-    font-weight: 400,
-    line-height: 1,
-    letter-spacing: 0.05em
-  ),
-  md: (
-    font-size: 12px
   )
 );

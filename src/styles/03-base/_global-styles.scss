@@ -22,7 +22,6 @@ html[data-theme="light"] {
 }
 
 html {
-  margin-top: 0 !important;
   color-scheme: light dark;
   min-height: 100%;
 }
@@ -33,19 +32,16 @@ body {
   transition: background-color 1s ease;
 }
 
-* {
-  font-family: typography.$font-family;
-}
-
 body {
   position: relative;
   color: var(--text);
-  background-color: var(--bg);
   font-family: typography.$font-family;
+  font-size: 1.1rem;
+  letter-spacing: -0.02em;
+  background-color: var(--bg);
   min-height: 100dvh;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  @include responsive-values.responsive-values(typography.$font-p1);
 }
 
 main {
