@@ -1,0 +1,16 @@
+/**
+ * Spaing
+ * example:
+ *    '.z1' 
+ */
+
+// Mixin to generate z-index utility classes (z1-z7 levels)
+@mixin create-z-index {
+  @for $i from 1 through 7 {
+    .z#{$i} {
+      z-index: $i;
+    }
+  }
+}
+
+@include create-z-index;

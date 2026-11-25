@@ -1,0 +1,348 @@
+@use "../../01-settings/colors";
+@use "../../01-settings/spacing";
+@use "../../02-tools/mediaqueries";
+
+@mixin hdr-ink($ink) {
+  * {
+    color: $ink;
+  }
+
+  svg path,
+  #hdr-menu-btn svg rect {
+    fill: $ink;
+  }
+
+  .s-hdr__drop svg path {
+    fill: none;
+    stroke: currentColor;
+  }
+}
+
+.s-hdr.fxd,
+.s-hdr.nav-active {
+  height: spacing.$hdr-hg-mb;
+  @include hdr-ink(colors.$black);
+
+  @include mediaqueries.mq('large') {
+    height: spacing.$hdr-hg-dk;
+  }
+}
+
+.s-hdr.bg-sage-gray:not(.nav-active) {
+  @include hdr-ink(colors.$blush);
+}
+
+.s-hdr {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 16px;
+  z-index: 5;
+  pointer-events: none;
+  transition: background-color .3s ease-out;
+
+  @include mediaqueries.mq('large')  {
+    padding: spacing.$spc-main;
+
+  }
+
+  &.nav-active {
+    background-color: colors.$blush;
+
+    .s-hdr__nav {
+      transform: translateX(0);
+      visibility: visible;
+      pointer-events: all;
+      transition: transform 0.45s ease, visibility 0s;
+    }
+  }
+
+  & * {
+    color: colors.$blush;
+    font-size: 13px;
+  }
+
+  & *:not(.s-hdr__nav):not(.s-hdr__sub) {
+    transition: color .3s ease;
+  }
+
+  & a,
+  & button {
+    pointer-events: all;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+
+  &__nav a[aria-current="page"],
+  &__nav a.is-current-parent {
+    text-decoration: underline;
+  }
+
+  &>.c-logo {
+    max-width: 140px;
+    padding: 16px 0;
+    left: 50%;
+    translate: -50% 0;
+    z-index: 5;
+    height: fit-content;
+
+    a {
+      display: flex;
+      height: fit-content;
+    }
+
+    @include mediaqueries.mq('large') {
+      max-width: 166px;
+      padding: 18px 0;
+    }
+  }
+
+  &__nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    z-index: 4;
+    gap: 24px;
+    text-transform: uppercase;
+    background-color: colors.$blush;
+    transform: translateX(-100%);
+    visibility: hidden;
+    pointer-events: none;
+    transition: transform 0.45s ease, visibility 0s linear 0.45s;
+
+    >ul {
+      margin-top: spacing.$hdr-hg-dk;
+      padding: 56px 16px 32px;
+      flex-direction: column;
+      align-items: flex-start;
+      height: calc(100% - #{spacing.$hdr-hg-dk});
+      box-sizing: border-box;
+      gap: 32px;
+
+      & * {
+        font-size: 18px;
+        color: colors.$black;
+      }
+    }
+
+    .s-hdr__lang {
+      margin-top: auto;
+    }
+
+    @include mediaqueries.mq('xxl') {
+      position: relative;
+      top: auto;
+      left: auto;
+      width: auto;
+      height: auto;
+      z-index: 1;
+      background-color: transparent;
+      transform: none;
+      visibility: visible;
+      pointer-events: none;
+      transition: none;
+
+      >ul {
+        margin-top: 0;
+        padding: 0;
+        flex-direction: row;
+        height: auto;
+        gap: 16px;
+
+        & * {
+          font-size: 13px;
+          color: inherit;
+        }
+      }
+
+      .s-hdr__lang {
+        display: none;
+        margin-top: 0;
+      }
+    }
+  }
+
+  &__drop {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    @include mediaqueries.mq('xxl') {
+      position: relative;
+    }
+
+    >a {
+      display: inline-flex;
+      align-items: center;
+      gap: 16px;
+
+      svg {
+        display: block;
+        width: 12px;
+        height: 7px;
+        max-width: none;
+        flex: 0 0 auto;
+      }
+
+      path {
+        fill: none;
+        stroke: currentColor;
+      }
+
+      @include mediaqueries.mq('xxl') {
+        gap: 6px;
+
+        svg {
+          width: 8px;
+          height: 5px;
+        }
+      }
+    }
+  }
+
+  &__sub {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    max-height: 0;
+    padding-top: 0;
+    overflow: hidden;
+    opacity: 0;
+    pointer-events: none;
+    transition: max-height 0.45s ease, padding-top 0.45s ease, opacity 0.3s ease;
+
+    a {
+      pointer-events: none;
+    }
+
+    .s-hdr__drop.is-open & {
+      max-height: 80px;
+      padding-top: 16px;
+      opacity: 1;
+      pointer-events: all;
+
+      a {
+        pointer-events: all;
+      }
+    }
+
+    @include mediaqueries.mq('xxl') {
+      position: absolute;
+      top: 100%;
+      left: 0;
+      gap: 12px;
+      max-height: none;
+      padding-top: 12px;
+      overflow: visible;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.43s ease;
+
+      .s-hdr__drop.is-open & {
+        max-height: none;
+        padding-top: 12px;
+        opacity: 0;
+        pointer-events: none;
+
+        a {
+          pointer-events: none;
+        }
+      }
+    }
+  }
+
+  &>.s-hdr__lang {
+    position: relative;
+    z-index: 9;
+    pointer-events: all;
+
+    >span {
+      display: none;
+    }
+
+    @include mediaqueries.mq('xxl') {
+      >span {
+        display: initial;
+      }
+    }
+  }
+
+  &__nav-btn {
+    display: block;
+    align-self: flex-start;
+    z-index: 9;
+  }
+
+  @include mediaqueries.mq('xxl') {
+    padding-top: 10px;
+
+    &.nav-active .s-hdr__nav {
+      transform: none;
+      visibility: visible;
+      pointer-events: none;
+      transition: none;
+    }
+
+    &::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      right: 0;
+      left: 0;
+      z-index: 0;
+      height: 124px;
+      background-color: colors.$warm-white;
+      opacity: 0;
+      pointer-events: none;
+      transform: scaleY(0);
+      transform-origin: top;
+      transition: opacity 0.5s ease, transform 0.9s ease;
+    }
+
+    &__nav-btn {
+      display: none;
+    }
+
+    &__nav>ul>li:not(.s-hdr__drop) {
+      transition: opacity 0.5s ease;
+    }
+
+    &.products-open {
+
+      &,
+      &.bg-sage-gray:not(.nav-active) {
+        @include hdr-ink(colors.$black);
+      }
+
+      &::before {
+        opacity: 1;
+        transform: scaleY(1);
+        transition: opacity 0.75s ease, transform 0.75s ease;
+      }
+
+      .s-hdr__drop>a {
+        text-decoration: underline;
+      }
+
+      .s-hdr__sub {
+        opacity: 1;
+        pointer-events: all;
+        transition: opacity 1.12s ease 0.27s;
+
+        a {
+          pointer-events: all;
+        }
+      }
+
+      .s-hdr__nav>ul>li:not(.s-hdr__drop) {
+        opacity: 0.4;
+      }
+    }
+  }
+}

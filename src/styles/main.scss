@@ -1,0 +1,56 @@
+/** 01 Settings
+– used with preprocessors and contain tokens such as font, colors definitions, etc.
+*/
+@use '01-settings/colors.scss';
+@use '01-settings/typography.scss';
+@use '01-settings/breakpoints.scss';
+@use '01-settings/spacing.scss';
+
+/** 02 Tools 
+    – mixins and functions. 
+It’s important not to output any CSS in the first 2 layers.
+*/
+@use '02-tools/mediaqueries';
+@use '02-tools/responsive-values';
+@use '02-tools/grid';
+
+/** 03 Base / Generic + Elements
+– reset and/or normalize styles, box-sizing definition, etc.
+- I combined it with "elements" which is another layer in the ITCSS architecture
+*/
+@use '03-base/fonts';
+@use '03-base/global-styles';
+@use '03-base/forms';
+@use '03-base/reset';
+
+/** 04 Objects 
+- layout primitives 
+– class-based selectors which define undecorated design patterns, for example the media object known from OOCSS -- containers, grids, etc.
+*/
+@use '04-objects/objects';
+@use '04-objects/grids';
+@use '04-objects/flexbox';
+
+/** 05 UI Parts / Components (original name) + Sections + Pages
+- specific UI components. This is where most of our work takes place. We often compose UI components of Objects and Components
+*/
+// Components
+@use '05-ui-parts/components/mixed';
+@use '05-ui-parts/components/buttons';
+
+//sections
+@use '05-ui-parts/sections/header';
+@use '05-ui-parts/sections/footer';
+
+//pages
+@use '05-ui-parts/pages/page';
+
+/** 06 Utilities
+-   utilities and helper classes with ability to override
+*/
+@use '06-utilities/helpers';
+@use '06-utilities/colors' as colors2;
+@use '06-utilities/z-index';
+@use '06-utilities/spacing' as spacing2;
+@use '06-utilities/text';
+@use '06-utilities/animations';

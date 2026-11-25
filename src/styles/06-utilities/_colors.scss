@@ -1,0 +1,27 @@
+@use "../01-settings/colors";
+
+/**
+ * Colors
+ * example:
+ *    '.txt-stone'
+ *    '.bg-black'
+ */
+
+@mixin make-colors($colors, $attr, $prefix) {
+  @each $color-name, $color-value in $colors {
+    .#{$prefix}-#{$color-name} {
+      #{$attr}: #{$color-value};
+    }
+  }
+}
+
+@include make-colors(colors.$colors, 'color', 'txt');
+@include make-colors(colors.$colors, 'background-color', 'bg');
+
+.txt-blush--all * {
+  color: colors.$blush;
+}
+
+.txt-black--all * {
+  color: colors.$black;
+}

@@ -1,0 +1,29 @@
+@use "../02-tools/mediaqueries";
+
+.an-reveal--5 {
+  opacity: 0;
+  animation: an-reveal forwards .3s ease-out .5s;
+}
+
+.an-reveal {
+  opacity: 0;
+  animation: an-reveal forwards .2s ease-out .1s;
+  transition: opacity .2s ease;
+}
+
+/* Animations */
+// opacity animation
+@keyframes an-reveal {
+  0% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+
+
+
+

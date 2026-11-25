@@ -1,0 +1,19 @@
+@use "sass:map";
+@use "mediaqueries";
+
+/**
+* Applies font-size maps: `sm` = mobile (default), `md` = desktop (@medium).
+**/
+@mixin responsive-values($font-sizes) {
+  @each $size-key, $size-value in map.get($font-sizes, 'sm') {
+    #{$size-key}: #{$size-value};
+  }
+
+  @if map.has-key($font-sizes, 'md') {
+    @include mediaqueries.mq('medium') {
+      @each $size-key, $size-value in map.get($font-sizes, 'md') {
+        #{$size-key}: #{$size-value};
+      }
+    }
+  }
+}

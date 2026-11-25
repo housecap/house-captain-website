@@ -1,0 +1,35 @@
+@use "../01-settings/spacing";
+@use "../02-tools/mediaqueries";
+@use "../02-tools/grid";
+
+// GRIDS
+.o-grid {
+  @include grid.grid-24;
+  row-gap: 28px;
+  width: 100%;
+
+  @include mediaqueries.mq("medium") {
+    row-gap: 32px;
+  }
+
+  // Same 24-col grid, but only from large up
+  &.lg {
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+
+    @include mediaqueries.mq("large") {
+      grid-template-columns: repeat(grid.$grid-columns, minmax(0, 1fr));
+    }
+  }
+}
+
+.o-grid2 {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  column-gap: spacing.$spc-main;
+  row-gap: 32px;
+
+  @include mediaqueries.mq("medium") {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 88px;
+  }
+}

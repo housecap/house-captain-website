@@ -1,0 +1,111 @@
+@use "../01-settings/colors";
+@use "../01-settings/typography";
+@use "../01-settings/spacing";
+@use "../02-tools/responsive-values";
+@use "../02-tools/mediaqueries";
+
+:root {
+  --bg: #{colors.$color-bg-base};
+  --text: #{colors.$color-txt-base};
+}
+
+html[data-theme="dark"] {
+  --bg: #{colors.$black};
+  --text: #{colors.$blush};
+  color-scheme: dark;
+}
+
+html[data-theme="light"] {
+  --bg: #{colors.$color-bg-base};
+  --text: #{colors.$color-txt-base};
+  color-scheme: light;
+}
+
+html {
+  margin-top: 0 !important;
+  color-scheme: light dark;
+  min-height: 100%;
+}
+
+html,
+body {
+  width: 100%;
+  transition: background-color 1s ease;
+}
+
+* {
+  font-family: typography.$font-family;
+}
+
+body {
+  position: relative;
+  color: var(--text);
+  background-color: var(--bg);
+  font-family: typography.$font-family;
+  min-height: 100dvh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  @include responsive-values.responsive-values(typography.$font-p1);
+}
+
+main {
+  min-height: 100vh;
+  height: auto;
+  overflow-x: clip;
+}
+
+
+h1,
+.h1,
+h2,
+.h2,
+h3,
+.h3,
+h4,
+.h4,
+h5,
+.h5,
+h6,
+.h6 {
+  position: relative;
+  @include responsive-values.responsive-values(typography.$font-h1);
+}
+
+p,
+.p1 {
+  @include responsive-values.responsive-values(typography.$font-p1);
+}
+
+.p2 {
+  @include responsive-values.responsive-values(typography.$font-p2);
+}
+
+
+section {
+  position: relative;
+  width: 100%;
+  scroll-margin-top: spacing.$hdr-hg-mb;
+
+  @include mediaqueries.mq('medium') {
+    scroll-margin-top: spacing.$hdr-hg-dk;
+  }
+}
+
+figure {
+  position: relative;
+}
+
+figcaption {
+  position: relative;
+  bottom: 0px;
+
+  @include mediaqueries.mq('medium') {
+    bottom: -5px;
+    height: 0;
+    z-index: 8;
+  }
+}
+
+*::selection {
+  background-color: colors.$stone;
+}

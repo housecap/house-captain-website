@@ -1,0 +1,22 @@
+/**
+ * Colors
+ */
+
+// Theme colors
+$black: #1E1E1E;
+$blush: #F2EAE6;
+$warm-white: #E8E3DA;
+$stone: #D5D1C6;
+$sage-gray: #767C78;
+
+$colors: (
+  'black': $black,
+  'blush': $blush,
+  'warm-white': $warm-white,
+  'stone': $stone,
+  'sage-gray': $sage-gray
+) !default;
+
+// Texts
+$color-txt-base: $black;
+$color-bg-base: $blush;

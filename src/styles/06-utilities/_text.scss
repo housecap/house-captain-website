@@ -1,0 +1,43 @@
+@use "../01-settings/typography";
+
+/* Text */
+
+.uppercase {
+  text-transform: uppercase;
+}
+
+.wght400 {
+  font-weight: 400;
+}
+
+.wght500 {
+  font-weight: 500;
+}
+
+.wght600 {
+  font-weight: 600;
+}
+
+.wght800 {
+  font-weight: 800;
+}
+
+.txt-center {
+  text-align: center;
+}
+
+.txt-right {
+  text-align: right;
+}
+
+.txt-left {
+  text-align: left;
+}
+
+.txt-nowrap {
+  text-wrap: nowrap;
+}
+
+.underline {
+  text-decoration: underline;
+}

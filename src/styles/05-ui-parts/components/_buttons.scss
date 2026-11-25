@@ -1,0 +1,160 @@
+@use "../../01-settings/colors";
+@use "../../01-settings/typography";
+@use "../../02-tools/mediaqueries";
+
+.btn,
+a.btn,
+button.btn {
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: 5%;
+  padding: 5px 16px;
+  color: colors.$blush;
+  background-color: colors.$sage-gray;
+  border: 1px solid colors.$sage-gray;
+  text-transform: uppercase;
+  transition: all .6s ease;
+  box-sizing: border-box;
+
+  &.w-100 {
+    width: 100%;
+  }
+
+  @include mediaqueries.mq('medium') {
+  padding: 5px 24px;
+
+  }
+
+  &:hover:not(:disabled):not([disabled]):not([aria-disabled="true"]):not(.is-disabled) {
+    background-color: colors.$blush;
+    color: colors.$sage-gray;
+  }
+
+  &:disabled,
+  &[disabled],
+  &[aria-disabled="true"],
+  &.is-disabled {
+    cursor: not-allowed;
+    transition: none;
+  }
+
+  &:disabled,
+  &[disabled] {
+    pointer-events: none;
+  }
+
+  &--sage {
+    background-color: colors.$sage-gray;
+    color: colors.$blush;
+    border-color: colors.$sage-gray;
+
+    &:hover:not(:disabled):not([disabled]):not([aria-disabled="true"]):not(.is-disabled) {
+      background-color: colors.$blush;
+      color: colors.$sage-gray;
+    }
+  }
+
+  &--black {
+    background-color: colors.$black;
+    color: colors.$blush;
+    border-color: colors.$black;
+
+    &:hover:not(:disabled):not([disabled]):not([aria-disabled="true"]):not(.is-disabled) {
+      background-color: transparent;
+      color: colors.$black;
+    }
+  }
+
+  &--blush {
+    background-color: colors.$blush;
+    color: colors.$black;
+    border-color: colors.$blush;
+
+    &:hover:not(:disabled):not([disabled]):not([aria-disabled="true"]):not(.is-disabled) {
+      background-color: transparent;
+      color: colors.$blush;
+    }
+  }
+
+  &--blush-outl {
+    background-color: transparent;
+    color: colors.$blush;
+    border-color: colors.$blush;
+
+    &:hover:not(:disabled):not([disabled]):not([aria-disabled="true"]):not(.is-disabled) {
+      background-color: colors.$blush;
+      color: colors.$black;
+    }
+  }
+}
+
+.btn-txt,
+a.btn-txt,
+button.btn-txt {
+  background-color: transparent;
+  border: none;
+  height: fit-content;
+  color: inherit;
+ //text-decoration: underline;
+  text-decoration-thickness: 0.6px;
+  text-underline-offset: 3px;
+  transition: opacity .3s ease;
+
+  &:hover:not(:disabled):not([disabled]):not([aria-disabled="true"]):not(.is-disabled) {
+    opacity: 0.7;
+    text-decoration: underline;
+  }
+
+  &:disabled,
+  &[disabled],
+  &[aria-disabled="true"],
+  &.is-disabled {
+    cursor: not-allowed;
+    transition: none;
+  }
+
+  &:disabled,
+  &[disabled] {
+    pointer-events: none;
+  }
+}
+
+a {
+  text-decoration-thickness: 0.6px!important;
+  text-underline-offset: 3px;
+  transition: opacity .3s ease;
+}
+
+.btn-icon {
+  background-color: transparent;
+  border: none;
+  height: fit-content;
+  transition: opacity .3s ease;
+}
+
+.btn-txt-arrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  color: inherit;
+
+  &__icon {
+    flex: 0 0 auto;
+    line-height: 0;
+  }
+}
+
+a svg {
+  position: relative;
+}
+
+a.link {
+  height: fit-content;
+
+  &:hover {
+    opacity: 0.6;
+    transition: all .4s ease;
+  }
+}

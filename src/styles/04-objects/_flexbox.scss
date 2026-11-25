@@ -1,0 +1,101 @@
+@use "../02-tools/responsive-values";
+@use "../02-tools/mediaqueries";
+
+
+// FLEX
+@mixin flex-settings {
+  display: flex;
+  position: relative;
+  flex-direction: row;
+}
+
+.flx {
+  @include flex-settings;
+
+  &-cl {
+    @include flex-settings;
+    flex-direction: column;
+  }
+
+  &-rw {
+    @include flex-settings;
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}
+
+// Column between
+.flx-cl-btw {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  justify-content: space-between;
+}
+
+/* ALIGMENTS*/
+.flx-end {
+  justify-content: flex-end;
+}
+.flx-middle {
+  align-items: center;
+  justify-content: center;
+}
+
+.alg-center {
+  align-items: center;
+}
+
+.flx-btw {
+  justify-content: space-between;
+}
+
+.alg-start {
+  align-items: flex-start;
+}
+
+.alg-end {
+  align-items: flex-end;
+  justify-content: flex-end
+}
+
+.wrap {
+  flex-wrap: wrap;
+}
+
+// containers with column in small devices, rw in big ones
+.flx-clrw {
+  @include flex-settings;
+
+  @include mediaqueries.mq-max('small') {
+    flex-direction: column;
+
+    &>* {
+      width: 100% !important;
+    }
+  }
+
+
+  &-md {
+    @include flex-settings;
+
+    @include mediaqueries.mq-max('medium') {
+      flex-direction: column;
+
+      &>* {
+        width: 100%;
+      }
+    }
+  }
+
+  &-lg {
+    @include flex-settings;
+
+    @include mediaqueries.mq-max('large') {
+      flex-direction: column;
+
+      &>* {
+        width: 100%;
+      }
+    }
+  }
+}

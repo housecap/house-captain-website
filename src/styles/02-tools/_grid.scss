@@ -1,0 +1,43 @@
+@use "../01-settings/spacing";
+@use "mediaqueries";
+
+/**
+ * 24-col layout grid — tokens + mixins
+ */
+$grid-columns: 24 !default;
+$grid-gap: spacing.$spc-main !default;
+$grid-breakpoint: "medium" !default;
+
+/**
+ * @param {String}  $breakpoint  When columns kick in (default: medium)
+ * @param {Boolean} $dense       Enable dense auto-placement
+ */
+@mixin grid-24($breakpoint: $grid-breakpoint, $dense: false) {
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  column-gap: $grid-gap;
+
+  @if $dense {
+    grid-auto-flow: dense;
+  }
+
+  @include mediaqueries.mq($breakpoint) {
+    grid-template-columns: repeat($grid-columns, minmax(0, 1fr));
+  }
+}
+
+/**
+ * Child that inherits parent 24-col tracks via CSS subgrid.
+ */
+@mixin grid-subgrid($breakpoint: $grid-breakpoint) {
+  @include mediaqueries.mq-max($breakpoint) {
+    column-gap: 16px;
+    row-gap: 40px;
+  }
+
+  @include mediaqueries.mq($breakpoint) {
+    display: grid;
+    grid-template-columns: subgrid;
+    column-gap: spacing.$spc-main;
+  }
+}
