@@ -11,9 +11,13 @@ export default function RootLayout({
     <html lang="en">
       <body className="theme-red">
         <Header title="Home" />
-        <main>{children}
-          <div className="intro"></div>
+        <main>
+          {children}
           <ul className="projects">
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
           </ul>
         </main>
       </body>

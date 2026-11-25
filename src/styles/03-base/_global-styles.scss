@@ -35,13 +35,8 @@ body {
 
 main {
   padding-top: spacing.$hdr-hg;
-
-  @media screen and (min-width: 900px) {
-    main {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-    }
-  }
+  display: grid;
+  grid-template-columns: 1fr 1fr;
 }
 
 h1,

@@ -5,7 +5,7 @@
  * 24-col layout grid — tokens + mixins
  */
 $grid-columns: 24 !default;
-$grid-gap: spacing.$spc-main !default;
+$grid-gap: spacing.$spc !default;
 $grid-breakpoint: "medium" !default;
 
 /**
@@ -38,6 +38,6 @@ $grid-breakpoint: "medium" !default;
   @include mediaqueries.mq($breakpoint) {
     display: grid;
     grid-template-columns: subgrid;
-    column-gap: spacing.$spc-main;
+    column-gap: spacing.$spc;
   }
 }

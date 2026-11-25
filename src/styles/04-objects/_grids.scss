@@ -25,7 +25,7 @@
 .o-grid2 {
   display: grid;
   grid-template-columns: repeat(1, 1fr);
-  column-gap: spacing.$spc-main;
+  column-gap: spacing.$spc;
   row-gap: 32px;
 
   @include mediaqueries.mq("medium") {

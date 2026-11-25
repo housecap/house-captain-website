@@ -14,7 +14,7 @@
   }
 
   &__grid {
-    padding: 0 spacing.$spc-main;
+    padding: 0 spacing.$spc;
     @include grid.grid-24("large");
     row-gap: 40px;
 
@@ -84,7 +84,7 @@
     margin-top: 56px;
     text-align: center;
     border-top: 0.5px solid rgba(255, 255, 255, 0.472);
-    padding: 48px spacing.$spc-main 8px;
+    padding: 48px spacing.$spc 8px;
 
 
     @include mediaqueries.mq('medium') {
@@ -97,7 +97,7 @@
       margin-top: 88px;
       text-align: left;
       border-top: none;
-      padding: 0 spacing.$spc-main;
+      padding: 0 spacing.$spc;
     }
   }
 

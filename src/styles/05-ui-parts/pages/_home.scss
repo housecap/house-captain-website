@@ -1,0 +1,99 @@
+@use "../../01-settings/spacing";
+@use "../../01-settings/typography";
+
+@keyframes blur-in {
+  0% {
+    opacity: 0;
+    filter: blur(5px);
+  }
+}
+
+.intro {
+  @media screen and (max-width: 899px) {
+    display: flex;
+    position: relative;
+  }
+
+  &-logo {
+    top: 100%;
+    right: 0;
+    position: absolute;
+    z-index: 2;
+    width: 6rem;
+    margin: spacing.$spc spacing.$spc-s;
+    color: var(--color-hl);
+    animation: blur-in 0.5s 0.3s backwards;
+    filter: blur(0);
+    transform: scale(1.0001);
+    transition: 0.5s opacity, 0.5s transform cubic-bezier(0, 0.79, 0.27, 1), 0.3s filter;
+
+    &--scrolled {
+      opacity: 0;
+      transform: scale(0.95);
+      filter: var(--filter);
+    }
+
+    @media screen and (min-width: 900px) {
+      top: spacing.$hdr-hg;
+    }
+  }
+
+  &-text {
+    display: flex;
+    flex-wrap: wrap;
+    align-content: flex-start;
+    position: sticky;
+    top: spacing.$hdr-hg;
+    font-family: typography.$font-aus-con-reg;
+    font-weight: unset;
+    font-size: clamp(1.5rem, 8.85vw, 5vh);
+    line-height: 1.1em;
+    width: auto;
+    margin-left: spacing.$spc-s;
+    margin-bottom: 1rem;
+    min-height: 50vh;
+    max-width: 13.5ch;
+    padding-top: spacing.$spc-s;
+    padding-bottom: spacing.$spc-ll;
+
+    @media screen and (min-width: 900px) {
+      font-size: clamp(1.5rem, 3.5vw, 8.33vh);
+      padding-top: 0;
+      padding-right: spacing.$spc-s;
+      line-height: 1em;
+      max-width: 14ch;
+    }
+
+    .text {
+      display: flex;
+      font-family: inherit;
+      font-size: inherit;
+      color: inherit;
+      letter-spacing: inherit;
+      flex-wrap: wrap;
+      align-content: flex-start;
+    }
+  }
+}
+
+.logo {
+  display: flex;
+  width: 100%;
+  height: auto;
+  color: inherit;
+
+  path {
+    fill: currentColor;
+  }
+}
+
+.projects {
+  display: flex;
+  flex-direction: column;
+  gap: spacing.$spc;
+
+  li {
+    min-height: 50vh;
+    background: rgba(var(--color-hl-rgba), 0.2);
+  }
+}
