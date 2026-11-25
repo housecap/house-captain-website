@@ -5,6 +5,7 @@
 @use '01-settings/typography.scss';
 @use '01-settings/breakpoints.scss';
 @use '01-settings/spacing.scss';
+@use '01-settings/z-index.scss';
 
 /** 02 Tools 
     – mixins and functions. 
@@ -51,7 +52,7 @@ It’s important not to output any CSS in the first 2 layers.
 */
 @use '06-utilities/helpers';
 @use '06-utilities/colors' as colors2;
-@use '06-utilities/z-index';
+@use '06-utilities/z-index' as z-index2;
 @use '06-utilities/spacing' as spacing2;
 @use '06-utilities/text';
 @use '06-utilities/animations';

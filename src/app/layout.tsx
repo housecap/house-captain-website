@@ -1,23 +1,20 @@
 import Link from "next/link";
+import Header from "@/components/Header";
 import "@/styles/main.scss";
 
 export default function RootLayout({
   children,
 }: {
-  children: React.ReactNode
+  children: React.ReactNode;
 }) {
   return (
-    <html lang="en" >
-      <body>
-        <nav>
-          <Link href="/about">About</Link>
-          <Link href="/">Projects</Link>
-          <Link href="/logbook">Logbook</Link>
-        </nav>
-
-        <main>
-
-          {children}
+    <html lang="en">
+      <body className="theme-red">
+        <Header title="Home" />
+        <main>{children}
+          <div className="intro"></div>
+          <ul className="projects">
+          </ul>
         </main>
       </body>
     </html>

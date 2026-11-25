@@ -3,6 +3,10 @@
 @use "../02-tools/responsive-values";
 @use "../02-tools/mediaqueries";
 
+:root {
+  font-size: clamp(18px, 5vw, 26px);
+}
+
 html {
   min-height: 100%;
 }
@@ -23,27 +27,29 @@ body {
   min-height: 100dvh;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+
+  @media screen and (min-width: 480px) {
+    font-size: 1rem;
+  }
 }
 
 main {
-  min-height: 100vh;
-  height: auto;
-  overflow-x: clip;
+  padding-top: spacing.$hdr-hg;
+
+  @media screen and (min-width: 900px) {
+    main {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
+  }
 }
 
-
 h1,
-.h1,
 h2,
-.h2,
 h3,
-.h3,
 h4,
-.h4,
 h5,
-.h5,
-h6,
-.h6 {
+h6 {
   position: relative;
   @include responsive-values.responsive-values(typography.$font-h1);
 }
@@ -61,11 +67,7 @@ p,
 section {
   position: relative;
   width: 100%;
-  scroll-margin-top: spacing.$hdr-hg-mb;
-
-  @include mediaqueries.mq('medium') {
-    scroll-margin-top: spacing.$hdr-hg-dk;
-  }
+  scroll-margin-top: spacing.$hdr-hg;
 }
 
 figure {
