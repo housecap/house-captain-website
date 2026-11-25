@@ -1,4 +1,3 @@
-@use "../../01-settings/colors";
 @use "../../01-settings/spacing";
 @use "../../02-tools/mediaqueries";
 
@@ -21,7 +20,7 @@
 .s-hdr.fxd,
 .s-hdr.nav-active {
   height: spacing.$hdr-hg-mb;
-  @include hdr-ink(colors.$black);
+  @include hdr-ink(var(--color-bg));
 
   @include mediaqueries.mq('large') {
     height: spacing.$hdr-hg-dk;
@@ -29,7 +28,7 @@
 }
 
 .s-hdr.bg-sage-gray:not(.nav-active) {
-  @include hdr-ink(colors.$blush);
+  @include hdr-ink(var(--color-hl));
 }
 
 .s-hdr {
@@ -48,7 +47,7 @@
   }
 
   &.nav-active {
-    background-color: colors.$blush;
+    background-color: var(--color-hl);
 
     .s-hdr__nav {
       transform: translateX(0);
@@ -59,7 +58,7 @@
   }
 
   & * {
-    color: colors.$blush;
+    color: var(--color-hl);
     font-size: 13px;
   }
 
@@ -109,7 +108,7 @@
     z-index: 4;
     gap: 24px;
     text-transform: uppercase;
-    background-color: colors.$blush;
+    background-color: var(--color-hl);
     transform: translateX(-100%);
     visibility: hidden;
     pointer-events: none;
@@ -126,7 +125,7 @@
 
       & * {
         font-size: 18px;
-        color: colors.$black;
+        color: var(--color-bg);
       }
     }
 
@@ -297,7 +296,7 @@
       left: 0;
       z-index: 0;
       height: 124px;
-      background-color: colors.$warm-white;
+      background-color: var(--color-hl);
       opacity: 0;
       pointer-events: none;
       transform: scaleY(0);
@@ -317,7 +316,7 @@
 
       &,
       &.bg-sage-gray:not(.nav-active) {
-        @include hdr-ink(colors.$black);
+        @include hdr-ink(var(--color-bg));
       }
 
       &::before {

@@ -1,0 +1,36 @@
+@use "sass:map";
+@use "../01-settings/colors";
+
+/**
+ * Theme CSS custom properties
+ * Palette on body; semantic roles on body.theme-*
+ */
+
+@mixin theme-roles($theme-name) {
+  $theme: map.get(colors.$themes, $theme-name);
+
+  --color-bg: var(--color-#{map.get($theme, bg)});
+  --color-bg-rgba: var(--color-#{map.get($theme, bg)}-rgba);
+  --color-fg: var(--color-#{map.get($theme, fg)});
+  --color-fg-nav: var(--color-#{map.get($theme, fg-nav)});
+  --color-hl: var(--color-#{map.get($theme, hl)});
+  --color-hl-rgba: var(--color-#{map.get($theme, hl)}-rgba);
+}
+
+body {
+  @each $name, $swatch in colors.$palette {
+    --color-#{$name}: #{map.get($swatch, hex)};
+
+    @if map.has-key($swatch, rgb) {
+      --color-#{$name}-rgba: #{map.get($swatch, rgb)};
+    }
+  }
+
+  @include theme-roles(colors.$theme-default);
+}
+
+@each $theme-name, $theme in colors.$themes {
+  body.theme-#{$theme-name} {
+    @include theme-roles($theme-name);
+  }
+}

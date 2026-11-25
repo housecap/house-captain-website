@@ -17,11 +17,3 @@
 
 @include make-colors(colors.$colors, 'color', 'txt');
 @include make-colors(colors.$colors, 'background-color', 'bg');
-
-.txt-blush--all * {
-  color: colors.$blush;
-}
-
-.txt-black--all * {
-  color: colors.$black;
-}

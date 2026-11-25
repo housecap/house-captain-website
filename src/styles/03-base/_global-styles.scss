@@ -1,28 +1,9 @@
-@use "../01-settings/colors";
 @use "../01-settings/typography";
 @use "../01-settings/spacing";
 @use "../02-tools/responsive-values";
 @use "../02-tools/mediaqueries";
 
-:root {
-  --bg: #{colors.$color-bg-base};
-  --text: #{colors.$color-txt-base};
-}
-
-html[data-theme="dark"] {
-  --bg: #{colors.$black};
-  --text: #{colors.$blush};
-  color-scheme: dark;
-}
-
-html[data-theme="light"] {
-  --bg: #{colors.$color-bg-base};
-  --text: #{colors.$color-txt-base};
-  color-scheme: light;
-}
-
 html {
-  color-scheme: light dark;
   min-height: 100%;
 }
 
@@ -34,11 +15,11 @@ body {
 
 body {
   position: relative;
-  color: var(--text);
+  color: var(--color-fg);
   font-family: typography.$font-family;
   font-size: 1.1rem;
   letter-spacing: -0.02em;
-  background-color: var(--bg);
+  background-color: var(--color-bg);
   min-height: 100dvh;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -103,5 +84,5 @@ figcaption {
 }
 
 *::selection {
-  background-color: colors.$stone;
+  background-color: var(--color-hl);
 }

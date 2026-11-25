@@ -2,21 +2,125 @@
  * Colors
  */
 
-// Theme colors
-$black: #1E1E1E;
-$blush: #F2EAE6;
-$warm-white: #E8E3DA;
-$stone: #D5D1C6;
-$sage-gray: #767C78;
+// Red
+$red-dark: #BC3731;
+$red-dark-rgb: 188, 55, 49;
+$red-light: #FFD3D1;
+$red-light-rgb: 255, 211, 209;
+$red: #FF2F26;
 
+// Yellow
+$yellow-dark: #E0AB43;
+$yellow-dark-rgb: 224, 171, 67;
+$yellow-light: #DFDCCA;
+$yellow-light-rgb: 223, 220, 202;
+$yellow: #FFD600;
+
+// Green
+$green-dark: #33764C;
+$green-dark-rgb: 51, 118, 76;
+$green-light: #D2FFE3;
+$green-light-rgb: 210, 255, 227;
+$green: #2DE572;
+
+// Blue
+$blue-dark: #2B2E49;
+$blue-dark-rgb: 43, 46, 73;
+// rgba is 226, 228, 255 (#E2E4FF). Hex kept as compiled.
+$blue-light: #C7CBF5;
+$blue-light-rgb: 226, 228, 255;
+$blue: #1F36FF;
+
+// Utility map (hex only) — feeds 06-utilities make-colors mixin
 $colors: (
-  'black': $black,
-  'blush': $blush,
-  'warm-white': $warm-white,
-  'stone': $stone,
-  'sage-gray': $sage-gray
+  'red-dark': $red-dark,
+  'red-light': $red-light,
+  'red': $red,
+  'yellow-dark': $yellow-dark,
+  'yellow-light': $yellow-light,
+  'yellow': $yellow,
+  'green-dark': $green-dark,
+  'green-light': $green-light,
+  'green': $green,
+  'blue-dark': $blue-dark,
+  'blue-light': $blue-light,
+  'blue': $blue
 ) !default;
 
-// Texts
-$color-txt-base: $black;
-$color-bg-base: $blush;
+// Palette with optional rgb channels — feeds theme CSS var emission
+$palette: (
+  'red-dark': (
+    hex: $red-dark,
+    rgb: $red-dark-rgb
+  ),
+  'red-light': (
+    hex: $red-light,
+    rgb: $red-light-rgb
+  ),
+  'red': (
+    hex: $red
+  ),
+  'yellow-dark': (
+    hex: $yellow-dark,
+    rgb: $yellow-dark-rgb
+  ),
+  'yellow-light': (
+    hex: $yellow-light,
+    rgb: $yellow-light-rgb
+  ),
+  'yellow': (
+    hex: $yellow
+  ),
+  'green-dark': (
+    hex: $green-dark,
+    rgb: $green-dark-rgb
+  ),
+  'green-light': (
+    hex: $green-light,
+    rgb: $green-light-rgb
+  ),
+  'green': (
+    hex: $green
+  ),
+  'blue-dark': (
+    hex: $blue-dark,
+    rgb: $blue-dark-rgb
+  ),
+  'blue-light': (
+    hex: $blue-light,
+    rgb: $blue-light-rgb
+  ),
+  'blue': (
+    hex: $blue
+  )
+) !default;
+
+// Theme → semantic roles (palette keys, or bg/fg for self-refs on fg-nav)
+$themes: (
+  'red': (
+    bg: 'red-dark',
+    fg: 'green',
+    fg-nav: 'bg',
+    hl: 'green-light'
+  ),
+  'yellow': (
+    bg: 'yellow-dark',
+    fg: 'blue',
+    fg-nav: 'fg',
+    hl: 'blue-light'
+  ),
+  'green': (
+    bg: 'green-dark',
+    fg: 'yellow',
+    fg-nav: 'bg',
+    hl: 'yellow-light'
+  ),
+  'blue': (
+    bg: 'blue-dark',
+    fg: 'red',
+    fg-nav: 'bg',
+    hl: 'red-light'
+  )
+) !default;
+
+$theme-default: 'red' !default;
