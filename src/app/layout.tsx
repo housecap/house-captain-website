@@ -13,12 +13,6 @@ export default function RootLayout({
         <Header title="Home" />
         <main>
           {children}
-          <ul id="scroll-target" className="projects">
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-          </ul>
         </main>
       </body>
     </html>

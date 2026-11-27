@@ -1,16 +1,16 @@
 "use client";
 
-import { useHeaderScroll } from "@/hooks/useHeaderScroll";
+import useScroll from "@/hooks/useScroll";
 
 type HeaderProps = {
   title?: string;
 };
 
 export default function Header({ title = "Home" }: HeaderProps) {
-  const { scrolled, arrowLabel, onArrowClick } = useHeaderScroll();
 
+  const { isScrolled, arrowLabel, onArrowClick } = useScroll();
   return (
-    <header className={scrolled ? "header header--scrolled" : "header"}>
+    <header className={isScrolled ? "header header--scrolled" : "header"}>
       <button
         className="header__button header__plus"
         type="button"
@@ -38,9 +38,9 @@ export default function Header({ title = "Home" }: HeaderProps) {
         <button
           className="header__button header__arrow button"
           type="button"
-          aria-label={arrowLabel}
+         aria-label={arrowLabel}
           title={arrowLabel}
-          onClick={onArrowClick}
+          onClick={onArrowClick} 
         >
           <svg
             aria-hidden="true"
