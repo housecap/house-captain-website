@@ -1,45 +1,68 @@
+"use client";
+
+import { initNav, type NavController } from "@/lib/animations/nav";
 import Link from "next/link";
 import { useEffect, useRef, type ReactElement } from "react";
 
 type NavProps = {
-  isNavOpen: boolean,
-  onNavClose: () => void
-}
+  isNavOpen: boolean;
+  onNavClose: () => void;
+};
 
 export default function Nav({
   isNavOpen,
-  onNavClose
+  onNavClose,
 }: NavProps): ReactElement {
-
-  const homeLinkRef = useRef<HTMLAnchorElement | null>(null);
+  const navRef = useRef<HTMLElement | null>(null);
+  const controllerRef = useRef<NavController | null>(null);
+  const onNavCloseRef = useRef(onNavClose);
 
   useEffect(() => {
-    if (!isNavOpen) return;
+    onNavCloseRef.current = onNavClose;
+  }, [onNavClose]);
 
-    const prevFocusedEl = document.activeElement;
+  useEffect(() => {
+    const nav = navRef.current;
+    const header = document.querySelector("header");
+    const openButton = document.querySelector("#nav-button");
 
-    homeLinkRef.current?.focus({preventScroll: true});
+    if (!nav || !(header instanceof HTMLElement)) return;
+
+    const controller = initNav({
+      nav,
+      header,
+      openButton:
+        openButton instanceof HTMLButtonElement ? openButton : null,
+      onClosed: () => {
+        onNavCloseRef.current();
+      },
+    });
+
+    controllerRef.current = controller;
 
     return () => {
-      if (
-        prevFocusedEl instanceof HTMLElement &&
-        prevFocusedEl.isConnected
-      ) {
-        prevFocusedEl.focus({preventScroll: true});
-      }
-    }
-  }, [isNavOpen]);
+      controller.destroy();
+      controllerRef.current = null;
+    };
+  }, []);
 
+  useEffect(() => {
+    if (!isNavOpen) {
+      void controllerRef.current?.close();
+      return;
+    }
+    void controllerRef.current?.open();
+  }, [isNavOpen]);
 
   return (
     <nav
       id="site-navigation"
-      className={isNavOpen ? "nav nav--open" : "nav"}
+      ref={navRef}
+      className="nav"
       aria-label="Main navigation"
     >
       <button
         className="nav-close"
-        onClick={onNavClose}
         type="button"
         aria-label="Close navigation"
         tabIndex={-1}
@@ -47,12 +70,7 @@ export default function Nav({
 
       <ul aria-label="Pages">
         <li>
-          <Link
-            href="/"
-            className="pill top active"
-            id="btn-home"
-            ref={homeLinkRef}
-          >
+          <Link href="/" className="pill top active" id="btn-home">
             <span>Home</span>
           </Link>
         </li>
@@ -287,7 +305,6 @@ export default function Nav({
         className="pill top btn-close"
         type="button"
         aria-label="Close navigation"
-        onClick={onNavClose}
         id="btn-close"
       >
         <svg

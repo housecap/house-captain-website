@@ -28,7 +28,6 @@ export default function Header({
     className={[
       "header",
       isScrolled && "header--scrolled",
-      isNavOpen && "header--nav-open",
     ].filter(Boolean).join(" ")}>
       <button
         className="header__button header__plus"

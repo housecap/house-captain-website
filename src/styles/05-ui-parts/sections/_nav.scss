@@ -20,6 +20,12 @@
     }
   }
 
+  > ul {
+    position: relative;
+    z-index: 1;
+    pointer-events: none;
+  }
+
   ul {
     position: relative;
   }
@@ -39,7 +45,6 @@
   &--animating .pill {
     pointer-events: none !important;
   }
-
 }
 
 .nav-close {
@@ -54,9 +59,10 @@
   height: 100%;
   pointer-events: auto;
   -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
-  backdrop-filter: blur(4px);
   -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(4px);
   opacity: 0;
+  z-index: 0;
 }
 
 .pill {
@@ -157,7 +163,7 @@
 .section {
   height: 0;
   visibility: hidden;
-  overflow: visible;
+  overflow: hidden;
 
   &.visible {
     height: auto;
