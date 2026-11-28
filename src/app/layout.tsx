@@ -1,7 +1,6 @@
-import Link from "next/link";
-import Header from "@/components/Header";
 import "@/styles/main.scss";
 import { ScrollProvider } from "@/context/ScrollContext";
+import SiteNavigation from "@/components/SiteNavigation";
 
 export default function RootLayout({
   children,
@@ -9,19 +8,15 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
 
-  // const { isScrolled, arrowLabel, onArrowClick } = useScroll();
-
   return (
     <html lang="en">
       <body className="theme-red">
         <ScrollProvider>
-
-          <Header title="Home" />
+          <SiteNavigation />
           <main>
             {children}
           </main>
         </ScrollProvider>
-
       </body>
     </html>
   );

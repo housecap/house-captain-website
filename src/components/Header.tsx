@@ -5,9 +5,16 @@ import { useContext } from "react";
 
 type HeaderProps = {
   title?: string;
+  isNavOpen?: boolean;
+  onNavOpen?: () => void;
+
 };
 
-export default function Header({ title = "Home" }: HeaderProps) {
+export default function Header({ 
+  title = "Home",
+  isNavOpen,
+  onNavOpen
+}: HeaderProps) {
   const scroll = useContext(ScrollContext);
 
   if (scroll === null) {
@@ -24,6 +31,8 @@ export default function Header({ title = "Home" }: HeaderProps) {
         id="nav-button"
         title="Open navigation"
         aria-label="Open navigation"
+        aria-expanded={isNavOpen}
+        aria-controls="site-navigation"
       >
         <svg
           aria-hidden="true"

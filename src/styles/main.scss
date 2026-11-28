@@ -43,6 +43,7 @@ It’s important not to output any CSS in the first 2 layers.
 
 //sections
 @use '05-ui-parts/sections/header';
+@use '05-ui-parts/sections/nav';
 @use '05-ui-parts/sections/footer';
 
 //pages
