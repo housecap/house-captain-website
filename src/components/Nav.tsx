@@ -1,13 +1,44 @@
 "use client";
 
 import { initNav, type NavController } from "@/lib/animations/nav";
+import {
+  initTheme,
+  setTheme,
+  THEMES,
+  type Theme,
+} from "@/lib/theme";
 import Link from "next/link";
-import { useEffect, useRef, type ReactElement } from "react";
+import { useEffect, useRef, useState, type ReactElement } from "react";
 
 type NavProps = {
   isNavOpen: boolean;
   onNavClose: () => void;
 };
+
+const THEME_LABELS: Record<Theme, string> = {
+  blue: "Enable blue theme",
+  yellow: "Enable yellow theme",
+  green: "Enable green theme",
+  red: "Enable red theme",
+};
+
+function ThemeShieldIcon(): ReactElement {
+  return (
+    <svg
+      aria-hidden="true"
+      width="25"
+      height="30"
+      viewBox="0 0 25 30"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M12.4349 0.765625C8.30207 4.72922 2.60698 3.94629 0.213689 3.05937C-0.136548 9.9712 1.71756 25.0243 12.4348 29.9421C23.1521 25.0243 24.956 9.9712 24.6058 3.05937C22.2125 3.94629 16.5677 4.72922 12.4349 0.765625Z"
+        fill="currentColor"
+      />
+    </svg>
+  );
+}
 
 export default function Nav({
   isNavOpen,
@@ -16,10 +47,15 @@ export default function Nav({
   const navRef = useRef<HTMLElement | null>(null);
   const controllerRef = useRef<NavController | null>(null);
   const onNavCloseRef = useRef(onNavClose);
+  const [theme, setThemeState] = useState<Theme | null>(null);
 
   useEffect(() => {
     onNavCloseRef.current = onNavClose;
   }, [onNavClose]);
+
+  useEffect(() => {
+    setThemeState(initTheme());
+  }, []);
 
   useEffect(() => {
     const nav = navRef.current;
@@ -53,6 +89,10 @@ export default function Nav({
     }
     void controllerRef.current?.open();
   }, [isNavOpen]);
+
+  function selectTheme(name: Theme): void {
+    setThemeState(setTheme(name, true));
+  }
 
   return (
     <nav
@@ -210,91 +250,19 @@ export default function Nav({
           <span className="picker">
             <div className="theme">
               <ul className="theme-list">
-                <li className="theme-item">
-                  <button
-                    className="theme-button blue"
-                    type="button"
-                    title="Enable blue theme"
-                  >
-                    <svg
-                      aria-hidden="true"
-                      width="25"
-                      height="30"
-                      viewBox="0 0 25 30"
-                      fill="none"
-                      xmlns="http://www.w3.org/2000/svg"
+                {THEMES.map((name) => (
+                  <li key={name} className="theme-item">
+                    <button
+                      className={`theme-button ${name}`}
+                      type="button"
+                      title={THEME_LABELS[name]}
+                      disabled={theme === name}
+                      onClick={() => selectTheme(name)}
                     >
-                      <path
-                        d="M12.4349 0.765625C8.30207 4.72922 2.60698 3.94629 0.213689 3.05937C-0.136548 9.9712 1.71756 25.0243 12.4348 29.9421C23.1521 25.0243 24.956 9.9712 24.6058 3.05937C22.2125 3.94629 16.5677 4.72922 12.4349 0.765625Z"
-                        fill="currentColor"
-                      />
-                    </svg>
-                  </button>
-                </li>
-                <li className="theme-item">
-                  <button
-                    className="theme-button yellow"
-                    type="button"
-                    title="Enable yellow theme"
-                  >
-                    <svg
-                      aria-hidden="true"
-                      width="25"
-                      height="30"
-                      viewBox="0 0 25 30"
-                      fill="none"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <path
-                        d="M12.4349 0.765625C8.30207 4.72922 2.60698 3.94629 0.213689 3.05937C-0.136548 9.9712 1.71756 25.0243 12.4348 29.9421C23.1521 25.0243 24.956 9.9712 24.6058 3.05937C22.2125 3.94629 16.5677 4.72922 12.4349 0.765625Z"
-                        fill="currentColor"
-                      />
-                    </svg>
-                  </button>
-                </li>
-                <li className="theme-item">
-                  <button
-                    className="theme-button green"
-                    type="button"
-                    title="Enable green theme"
-                  >
-                    <svg
-                      aria-hidden="true"
-                      width="25"
-                      height="30"
-                      viewBox="0 0 25 30"
-                      fill="none"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <path
-                        d="M12.4349 0.765625C8.30207 4.72922 2.60698 3.94629 0.213689 3.05937C-0.136548 9.9712 1.71756 25.0243 12.4348 29.9421C23.1521 25.0243 24.956 9.9712 24.6058 3.05937C22.2125 3.94629 16.5677 4.72922 12.4349 0.765625Z"
-                        fill="currentColor"
-                      />
-                    </svg>
-                  </button>
-                </li>
-                <li className="theme-item">
-                  <button
-                    className="theme-button red"
-                    type="button"
-                    title="Enable red theme"
-                    disabled
-                  >
-                    <svg
-                      aria-hidden="true"
-                      width="25"
-                      height="30"
-                      viewBox="0 0 25 30"
-                      fill="none"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <path
-                        d="M12.4349 0.765625C8.30207 4.72922 2.60698 3.94629 0.213689 3.05937C-0.136548 9.9712 1.71756 25.0243 12.4348 29.9421C23.1521 25.0243 24.956 9.9712 24.6058 3.05937C22.2125 3.94629 16.5677 4.72922 12.4349 0.765625Z"
-                        fill="currentColor"
-                      />
-                    </svg>
-                  </button>
-                </li>
+                      <ThemeShieldIcon />
+                    </button>
+                  </li>
+                ))}
               </ul>
             </div>
           </span>

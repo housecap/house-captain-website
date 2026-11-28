@@ -30,7 +30,7 @@
     position: relative;
   }
 
-  ul li ul {
+  .section ul {
     padding-left: spacing.$spc-ll;
     display: flex;
     flex-direction: row;

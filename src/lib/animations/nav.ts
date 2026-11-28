@@ -3,7 +3,7 @@
  * Ported from _layout.svelte + Motion One timings in animate.es-*.js
  *
  * Keep easings / durations / stagger values exact — the feel is sensitive.
- * Theme tray open/close is wired; applying a theme is not.
+ * Theme tray open/close is wired here; theme apply lives in src/lib/theme.ts.
  */
 
 function cubic(bezier: number[]): string {
@@ -541,11 +541,24 @@ export function initNav({
   async function openTheme(): Promise<void> {
     if (!themeRoot || themeAnimating) return;
     themeAnimating = true;
-    themeRoot.style.display = "flex";
 
-    const items = themeRoot.querySelectorAll(".theme-item");
+    const items = [
+      ...themeRoot.querySelectorAll<HTMLElement>(".theme-item"),
+    ];
     cancelAnimations(items);
     cancelAnimations(themeRoot);
+
+    themeRoot.style.opacity = "0.5";
+    themeRoot.style.filter = "blur(5px)";
+    themeRoot.style.transform = "scale(1.075)";
+    items.forEach((item) => {
+      item.style.opacity = "0";
+      item.style.filter = "blur(5px)";
+      item.style.transform = "scale(1.075)";
+    });
+
+    themeRoot.style.display = "flex";
+    void themeRoot.offsetWidth;
 
     animate(
       items,
