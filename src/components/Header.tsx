@@ -24,7 +24,12 @@ export default function Header({
   const { isScrolled, arrowLabel, onArrowClick } = scroll;
 
   return (
-    <header className={isScrolled ? "header header--scrolled" : "header"}>
+    <header 
+    className={[
+      "header",
+      isScrolled && "header--scrolled",
+      isNavOpen && "header--nav-open",
+    ].filter(Boolean).join(" ")}>
       <button
         className="header__button header__plus"
         type="button"
@@ -33,6 +38,7 @@ export default function Header({
         aria-label="Open navigation"
         aria-expanded={isNavOpen}
         aria-controls="site-navigation"
+        onClick={onNavOpen}
       >
         <svg
           aria-hidden="true"

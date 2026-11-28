@@ -1,5 +1,5 @@
 import Link from "next/link";
-import type { ReactElement } from "react";
+import { useEffect, useRef, type ReactElement } from "react";
 
 type NavProps = {
   isNavOpen: boolean,
@@ -10,26 +10,52 @@ export default function Nav({
   isNavOpen,
   onNavClose
 }: NavProps): ReactElement {
+
+  const homeLinkRef = useRef<HTMLAnchorElement | null>(null);
+
+  useEffect(() => {
+    if (!isNavOpen) return;
+
+    const prevFocusedEl = document.activeElement;
+
+    homeLinkRef.current?.focus({preventScroll: true});
+
+    return () => {
+      if (
+        prevFocusedEl instanceof HTMLElement &&
+        prevFocusedEl.isConnected
+      ) {
+        prevFocusedEl.focus({preventScroll: true});
+      }
+    }
+  }, [isNavOpen]);
+
+
   return (
-    <nav  id="site-navigation"
-    className={isNavOpen ? "nav nav--open" : "nav"}
-    aria-label="Main navigation" >
+    <nav
+      id="site-navigation"
+      className={isNavOpen ? "nav nav--open" : "nav"}
+      aria-label="Main navigation"
+    >
       <button
         className="nav-close"
         onClick={onNavClose}
         type="button"
         aria-label="Close navigation"
-        
         tabIndex={-1}
       />
 
       <ul aria-label="Pages">
         <li>
-          <Link href="/" className="pill top active" id="btn-home">
+          <Link
+            href="/"
+            className="pill top active"
+            id="btn-home"
+            ref={homeLinkRef}
+          >
             <span>Home</span>
           </Link>
         </li>
-
         <li>
           <button
             className="pill top"

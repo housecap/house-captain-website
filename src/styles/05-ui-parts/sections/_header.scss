@@ -98,6 +98,11 @@
     }
   }
 
+  &--nav-open &__plus {
+    opacity: 0;
+    pointer-events: none;
+  }
+
   &__arrow {
     transform: rotate(180deg);
     transition: 0.3s transform cubic-bezier(0, 0.79, 0.27, 1);
@@ -125,10 +130,6 @@
 
   &__corner {
     display: none;
-  }
-
-  &--nav-open &__plus {
-    opacity: 0;
   }
 
   &--scrolled &__arrow {
