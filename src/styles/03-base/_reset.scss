@@ -1,17 +1,58 @@
-*,
-*::before,
-*::after {
-  box-sizing: border-box;
+/* http://meyerweb.com/eric/tools/css/reset/
+   v2.0 | 20110126
+   License: none (public domain)
+*/
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video
+ {
   margin: 0;
   padding: 0;
-  margin-block-start: 0;
-  margin-block-end: 0;
+  border: 0;
+  font-size: 100%;
+  font: inherit;
+  vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure,
+footer, header, hgroup, menu, nav, section {
+  display: block;
+}
+body {
+  line-height: 1;
+}
+ol, ul {
+  list-style: none;
+}
+blockquote, q {
+  quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+  content: '';
+  content: none;
+}
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
 }
 
-ul,
-li,
-ol {
-  list-style: none;
+button {
+  padding: 0;
+  margin: 0;
+  color: inherit;
+  background: transparent;
+  border: none;
 }
 
 a {
@@ -32,84 +73,6 @@ h6 {
   line-height: inherit;
 }
 
-button {
-  font-weight: inherit;
-  color: inherit;
-  background-color: transparent;
-  border: none;
-
-  & * {
-    color: inherit;
-  }
-}
-
-:where(a, button, [role="button"], summary, input, select, textarea):focus {
-  outline: none;
-}
-
-:where(a, button, [role="button"], summary, input, select, textarea):focus-visible {
-  outline: 2px solid currentColor;
-  outline-offset: 3px;
-}
-
-img,
-picture,
-video,
-canvas,
-[role="img"],
-svg {
-  max-width: 100%;
-  width: 100%;
-  height: auto;
-}
-
-iframe {
-  width: 100%;
-  height: 100%;
-}
-
-/* Blur images when they have no alt attribute */
-img:not([alt]) {
-  filter: blur(10px);
-}
-
-/* Remove all animations and transitions for people that prefer not to see them */
-@media (prefers-reduced-motion: reduce) {
-  * {
-    animation-duration: 0ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0ms !important;
-    scroll-behavior: auto !important;
-  }
-}
-
-/**-----Forms*/
-form,
-form fieldset,
-form legend,
-form input,
-form textarea,
-form button,
-form select,
-form optgroup,
-form option,
-form radio {
-  border: transparent;
-  background: transparent;
-  border-radius: 0;
-}
-
-// Delete tap highlight 
-input,
-textarea,
-button,
-select,
-a {
-  -webkit-tap-highlight-color: transparent;
-}
-
-input:is([type="button"], [type="submit"], [type="reset"]),
-input[type="file"]::file-selector-button,
-button {
-  color: inherit;
+* {
+  box-sizing: border-box;
 }

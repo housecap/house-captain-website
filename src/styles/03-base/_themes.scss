@@ -34,3 +34,13 @@ body {
     @include theme-roles($theme-name);
   }
 }
+
+body ::selection {
+  background: var(--color-fg);
+  color: var(--color-fg-nav);
+}
+
+body.theme-yellow ::selection {
+  background: var(--color-blue);
+  color: var(--color-yellow);
+}
