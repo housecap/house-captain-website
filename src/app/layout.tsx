@@ -1,4 +1,5 @@
 import "@/styles/main.scss";
+import Footer from "@/components/Footer";
 import { ScrollProvider } from "@/context/ScrollContext";
 import SiteNavigation from "@/components/SiteNavigation";
 
@@ -16,6 +17,7 @@ export default function RootLayout({
           <main>
             {children}
           </main>
+          <Footer />
         </ScrollProvider>
       </body>
     </html>

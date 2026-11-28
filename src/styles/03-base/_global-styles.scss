@@ -49,16 +49,6 @@ h6 {
   @include responsive-values.responsive-values(typography.$font-h1);
 }
 
-p,
-.p1 {
-  @include responsive-values.responsive-values(typography.$font-p1);
-}
-
-.p2 {
-  @include responsive-values.responsive-values(typography.$font-p2);
-}
-
-
 section {
   position: relative;
   width: 100%;
