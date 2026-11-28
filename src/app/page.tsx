@@ -1,10 +1,26 @@
+"use client"; 
+import { ScrollContext } from "@/context/ScrollContext";
 import Link from "next/link";
+import { useContext } from "react";
 
 export default function Home() {
+
+  const scroll = useContext(ScrollContext);
+
+  if (scroll === null) {
+    throw new Error("Header must be rendered inside ScrollProvider");
+  }
+
+  const { isScrolled } = scroll;
+
+
   return (
     <>
       <span className="intro">
-        <Link href="/" className="intro-logo">
+        <Link
+          href="/"
+          className={isScrolled ? "intro-logo intro-logo--scrolled" : "intro-logo"}
+        >
           <svg
             aria-label="House Captain"
             className="logo"

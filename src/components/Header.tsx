@@ -1,14 +1,21 @@
 "use client";
 
-import useScroll from "@/hooks/useScroll";
+import { ScrollContext } from "@/context/ScrollContext";
+import { useContext } from "react";
 
 type HeaderProps = {
   title?: string;
 };
 
 export default function Header({ title = "Home" }: HeaderProps) {
+  const scroll = useContext(ScrollContext);
 
-  const { isScrolled, arrowLabel, onArrowClick } = useScroll();
+  if (scroll === null) {
+    throw new Error("Header must be rendered inside ScrollProvider");
+  }
+
+  const { isScrolled, arrowLabel, onArrowClick } = scroll;
+
   return (
     <header className={isScrolled ? "header header--scrolled" : "header"}>
       <button
@@ -38,9 +45,9 @@ export default function Header({ title = "Home" }: HeaderProps) {
         <button
           className="header__button header__arrow button"
           type="button"
-         aria-label={arrowLabel}
+          aria-label={arrowLabel}
           title={arrowLabel}
-          onClick={onArrowClick} 
+          onClick={onArrowClick}
         >
           <svg
             aria-hidden="true"
