@@ -18,9 +18,7 @@ export default function RootLayout({
       <body className="theme-none">
         <ScrollProvider>
           <SiteNavigation />
-          <main>
-            {children}
-          </main>
+          {children}
           <Footer />
         </ScrollProvider>
       </body>

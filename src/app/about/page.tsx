@@ -1,6 +1,6 @@
 export default function About() {
   return (
-    <>
+    <main className="about">
       <div className="title">
         <h1>
           We are
@@ -37,7 +37,6 @@ export default function About() {
         </p>
         <p className="hasPadding">🧩</p>
       </div>
-    </>
-
-  )
+    </main>
+  );
 }

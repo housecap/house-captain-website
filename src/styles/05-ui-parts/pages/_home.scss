@@ -1,58 +1,60 @@
 @use "../../01-settings/spacing";
 @use "../../01-settings/typography";
 
-.intro {
-  @media screen and (max-width: 899px) {
-    display: flex;
-    position: relative;
-  }
-
-  &-text {
-    display: flex;
-    flex-wrap: wrap;
-    align-content: flex-start;
-    position: sticky;
-    top: spacing.$hdr-hg;
-    font-family: typography.$font-aus-con-reg;
-    font-weight: unset;
-    font-size: clamp(1.5rem, 8.85vw, 5vh);
-    line-height: 1.1em;
-    width: auto;
-    margin-left: spacing.$spc-s;
-    margin-bottom: 1rem;
-    min-height: 50vh;
-    max-width: 13.5ch;
-    padding-top: spacing.$spc-s;
-    padding-bottom: spacing.$spc-ll;
-
-    @media screen and (min-width: 900px) {
-      font-size: clamp(1.5rem, 3.5vw, 8.33vh);
-      padding-top: 0;
-      padding-right: spacing.$spc-s;
-      line-height: 1em;
-      max-width: 14ch;
+main.home {
+  .intro {
+    @media screen and (max-width: 899px) {
+      display: flex;
+      position: relative;
     }
 
-    .text {
+    &-text {
       display: flex;
-      font-family: inherit;
-      font-size: inherit;
-      color: inherit;
-      letter-spacing: inherit;
       flex-wrap: wrap;
       align-content: flex-start;
+      position: sticky;
+      top: spacing.$hdr-hg;
+      font-family: typography.$font-aus-con-reg;
+      font-weight: unset;
+      font-size: clamp(1.5rem, 8.85vw, 5vh);
+      line-height: 1.1em;
+      width: auto;
+      margin-left: spacing.$spc-s;
+      margin-bottom: 1rem;
+      min-height: 50vh;
+      max-width: 13.5ch;
+      padding-top: spacing.$spc-s;
+      padding-bottom: spacing.$spc-ll;
+
+      @media screen and (min-width: 900px) {
+        font-size: clamp(1.5rem, 3.5vw, 8.33vh);
+        padding-top: 0;
+        padding-right: spacing.$spc-s;
+        line-height: 1em;
+        max-width: 14ch;
+      }
+
+      .text {
+        display: flex;
+        font-family: inherit;
+        font-size: inherit;
+        color: inherit;
+        letter-spacing: inherit;
+        flex-wrap: wrap;
+        align-content: flex-start;
+      }
     }
   }
-}
 
-.projects {
-  display: flex;
-  flex-direction: column;
-  gap: spacing.$spc;
+  .projects {
+    display: flex;
+    flex-direction: column;
+    gap: spacing.$spc;
 
-  li {
-    min-height: 50vh;
-    background: rgba(var(--color-hl-rgba), 0.2);
-    aspect-ratio: 5 / 6;
+    li {
+      min-height: 50vh;
+      background: rgba(var(--color-hl-rgba), 0.2);
+      aspect-ratio: 5 / 6;
+    }
   }
 }

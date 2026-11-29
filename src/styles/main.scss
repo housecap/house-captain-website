@@ -50,6 +50,7 @@ It’s important not to output any CSS in the first 2 layers.
 @use '05-ui-parts/pages/page';
 @use '05-ui-parts/pages/home';
 @use '05-ui-parts/pages/about';
+@use '05-ui-parts/pages/logbook';
 
 /** 06 Utilities
 -   utilities and helper classes with ability to override

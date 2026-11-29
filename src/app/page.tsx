@@ -2,7 +2,7 @@ import IntroLogo from "@/components/IntroLogo";
 
 export default function Home() {
   return (
-    <>
+    <main className="home">
       <span className="intro">
         <IntroLogo />
         <h1
@@ -22,6 +22,6 @@ export default function Home() {
         <li></li>
         <li></li>
       </ul>
-    </>
+    </main>
   );
 }

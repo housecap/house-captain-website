@@ -5,6 +5,7 @@
 
 :root {
   font-size: clamp(18px, 5vw, 26px);
+  --filter: blur(12px);
 }
 
 html {
@@ -36,7 +37,7 @@ main {
   padding-top: spacing.$hdr-hg;
   min-height: 100vh;
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   align-items: flex-start;
 }
 

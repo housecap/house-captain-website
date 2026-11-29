@@ -1,85 +1,87 @@
 @use "../../01-settings/spacing";
 @use "../../01-settings/typography";
 
-.title {
-  display: flex;
-  flex-direction: column;
-  margin-top: spacing.$spc-s;
-  margin-left: spacing.$spc-s;
-  margin-bottom: 1.5em;
-  font-family: typography.$font-fkr;
-  font-size: 2.5rem;
-  min-height: 30vh;
-
-  em {
-    display: block;
-    white-space: nowrap;
-    color: var(--color-hl);
-    vertical-align: top;
-    font-family: typography.$font-pardon;
-    font-size: 2.5em;
-    letter-spacing: -0.02em;
-    line-height: 0.7em;
-
-    span {
-      display: inline-flex;
-      position: relative;
-    }
-  }
-
-  @media screen and (min-width: 900px) {
-    position: sticky;
-    top: spacing.$hdr-hg;
-    font-size: clamp(2.5rem, 6.5vw, 8rem);
-    margin-top: 0;
-  }
-}
-
-.content {
-  padding-bottom: spacing.$spc-l;
-
-  @media screen and (min-width: 900px) {
-    padding: 0 0 spacing.$spc-l;
-  }
-
-  p {
-    font-family: typography.$font-aus-reg;
-    line-height: 1.2em;
-    letter-spacing: -0.02em;
-    color: var(--color-hl);
-
-    strong {
-      font-family: typography.$font-aus-bold;
-    }
+main.about {
+  .title {
+    display: flex;
+    flex-direction: column;
+    margin-top: spacing.$spc-s;
+    margin-left: spacing.$spc-s;
+    margin-bottom: 1.5em;
+    font-family: typography.$font-fkr;
+    font-size: 2.5rem;
+    min-height: 30vh;
 
     em {
-      font-style: italic;
-    }
+      display: block;
+      white-space: nowrap;
+      color: var(--color-hl);
+      vertical-align: top;
+      font-family: typography.$font-pardon;
+      font-size: 2.5em;
+      letter-spacing: -0.02em;
+      line-height: 0.7em;
 
-    a {
-      color: inherit;
-    }
-
-    &.hasPadding {
-      padding: spacing.$spc-m spacing.$spc-s;
-    }
-
-    &.hasPadding + p {
-      padding-top: 0;
+      span {
+        display: inline-flex;
+        position: relative;
+      }
     }
 
     @media screen and (min-width: 900px) {
-      width: 50%;
-      min-width: 28ch;
-      max-width: 100%;
+      position: sticky;
+      top: spacing.$hdr-hg;
+      font-size: clamp(2.5rem, 6.5vw, 8rem);
+      margin-top: 0;
+    }
+  }
+
+  .content {
+    padding-bottom: spacing.$spc-l;
+
+    @media screen and (min-width: 900px) {
+      padding: 0 0 spacing.$spc-l;
+    }
+
+    p {
+      font-family: typography.$font-aus-reg;
+      line-height: 1.2em;
+      letter-spacing: -0.02em;
+      color: var(--color-hl);
+
+      strong {
+        font-family: typography.$font-aus-bold;
+      }
+
+      em {
+        font-style: italic;
+      }
+
+      a {
+        color: inherit;
+      }
 
       &.hasPadding {
-        padding: spacing.$spc-l 0;
+        padding: spacing.$spc-m spacing.$spc-s;
+      }
+
+      &.hasPadding + p {
+        padding-top: 0;
+      }
+
+      @media screen and (min-width: 900px) {
+        width: 50%;
+        min-width: 28ch;
+        max-width: 100%;
+
+        &.hasPadding {
+          padding: spacing.$spc-l 0;
+        }
       }
     }
   }
 }
 
-.theme-yellow .content p {
+.theme-yellow main.about .content p {
   color: var(--color-fg);
 }
