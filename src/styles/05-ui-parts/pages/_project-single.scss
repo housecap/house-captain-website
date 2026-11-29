@@ -1,0 +1,522 @@
+@use "../../01-settings/spacing";
+@use "../../01-settings/typography";
+
+/* —— Layout —— */
+
+main.project-single {
+  position: relative;
+
+  /* —— Content footer (Client / Date / Creative) —— */
+  .content-footer {
+    grid-template-areas: "term term term" "def def def";
+    margin: 0 spacing.$spc-s;
+    padding: spacing.$spc-l 0;
+    color: var(--color-hl);
+    font-family: typography.$font-aus-con-reg;
+    letter-spacing: -0.02em;
+    line-height: 1.2em;
+
+    dt {
+      grid-area: term;
+      grid-column: span 1;
+    }
+
+    dd {
+      grid-area: def;
+      grid-column: span 1;
+      margin-bottom: spacing.$spc;
+    }
+
+    @media screen and (min-width: 900px) {
+      display: grid;
+      margin: 0;
+    }
+  }
+
+  /* —— Left info column —— */
+
+  .info {
+    position: relative;
+    align-self: stretch;
+  }
+
+  .info-content {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .info-meta {
+    order: 2;
+    margin-top: auto;
+    padding: spacing.$spc-s;
+    font-size: clamp(0.75em, 1.2vw, 2em);
+
+    .info-title,
+    .info-client {
+      filter: blur(0);
+      transform: scale(1.0001);
+      transform-origin: 30% 50%;
+      transition:
+        0.5s opacity,
+        0.3s transform cubic-bezier(0, 0.79, 0.27, 1),
+        0.3s filter;
+    }
+
+    .info-title {
+      transition-delay: 0.05s;
+    }
+
+    &.bottom .info-title,
+    &.bottom .info-client {
+      opacity: 0;
+      filter: blur(6px);
+      transform: scale(0.985);
+      transition:
+        0.4s opacity,
+        0.3s transform cubic-bezier(0, 0.79, 0.27, 1),
+        0.2s filter;
+    }
+
+    &.bottom .info-client {
+      transition-delay: 0.05s;
+    }
+  }
+
+  .info-title {
+    width: 75%;
+    margin-bottom: 0;
+    color: var(--color-hl);
+    font-family: typography.$font-fkr;
+    font-size: 2.75em;
+    line-height: 1em;
+  }
+
+  .info-client {
+    font-family: typography.$font-fkr;
+    font-size: 2.75em;
+    line-height: 1em;
+  }
+
+  .info-intro {
+    padding: 0 spacing.$spc-s 6em;
+  }
+
+  @media screen and (min-width: 900px) {
+    .info-intro {
+      padding-bottom: 1em;
+    }
+
+    .info-meta {
+      font-size: clamp(0.85em, 2vw, 1.5em);
+    }
+
+    .info-content {
+      position: sticky;
+      top: spacing.$hdr-hg;
+      bottom: 0;
+      height: calc(100vh - #{spacing.$hdr-hg});
+    }
+  }
+
+  /* —— Content prose (from Content-3a9bf0c6.css) —— */
+
+  .content p,
+  .info-intro p {
+    color: var(--color-hl);
+    font-family: typography.$font-aus-reg;
+    letter-spacing: -0.02em;
+    line-height: 1.2em;
+
+    strong {
+      font-family: typography.$font-aus-bold;
+    }
+
+    em {
+      font-style: italic;
+    }
+
+    &.intro {
+      color: var(--color-fg);
+      font-family: typography.$font-aus-con-reg;
+      font-size: 1.5em;
+      line-height: 1.1em;
+    }
+
+    &.hasPadding {
+      padding: spacing.$spc-m spacing.$spc-s;
+    }
+
+    &.hasPadding + p {
+      padding-top: 0;
+    }
+  }
+
+  @media screen and (min-width: 900px) {
+    .content p,
+    .info-intro p {
+      width: 50%;
+      min-width: 28ch;
+      max-width: 100%;
+
+      &.hasPadding {
+        padding: spacing.$spc-l 0;
+      }
+
+      &.intro {
+        min-width: 24ch;
+      }
+    }
+  }
+
+  /* —— Video (from Content-3a9bf0c6.css, native video variant) —— */
+
+  .video {
+    display: flex;
+    position: relative;
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: auto;
+    overflow: hidden;
+    border-radius: spacing.$brd-r;
+    background: var(--color-fg);
+    transition: 0.5s 0.5s background-color;
+    -webkit-transform: translateZ(0);
+    -webkit-mask-image: -webkit-radial-gradient(circle, white 100%, black 100%);
+  }
+
+  .video-cover {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    opacity: 1;
+    pointer-events: none;
+    transform: scale(1);
+    transition:
+      filter 0.15s,
+      0.5s transform cubic-bezier(0, 0.79, 0.27, 1);
+
+    &::after {
+      content: "";
+      display: block;
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      -webkit-backdrop-filter: var(--filter);
+      backdrop-filter: var(--filter);
+      opacity: 1;
+      transition: -webkit-backdrop-filter 0.15s, backdrop-filter 0.15s, opacity 0.15s;
+    }
+  }
+
+  .video-src,
+  .video-play {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  video.video-src {
+    object-fit: contain;
+    object-position: center;
+  }
+
+  .video-play {
+    appearance: none;
+    border: none;
+    background: transparent;
+    box-shadow: none;
+    -webkit-tap-highlight-color: transparent;
+
+    svg {
+      width: 3.5em;
+      height: 3.5em;
+      transform: scale(1);
+      transition: 0.15s 0.05s transform;
+
+      path {
+        fill: currentColor;
+        transition: 0.15s fill;
+      }
+    }
+  }
+
+  .video--ready {
+    background: transparent;
+
+    .video-src,
+    .video-cover {
+      opacity: 1;
+    }
+
+    .video-cover::after {
+      opacity: 0 !important;
+      transition-duration: 0.75s;
+      transition-delay: 0.25s;
+    }
+
+    &:hover {
+      .video-cover {
+        filter: var(--filter);
+        transform: scale(1.05);
+      }
+
+      .video-play svg {
+        transform: scale(1.15);
+
+        path {
+          fill: var(--color-hl);
+        }
+      }
+    }
+
+    &:active {
+      .video-cover {
+        transform: scale(1.025);
+      }
+
+      .video-play svg {
+        transform: scale(1.05);
+
+        path {
+          fill: var(--color-fg);
+        }
+      }
+    }
+  }
+
+  .video--started .video-cover {
+    opacity: 0;
+  }
+
+  .video--playing .video-play {
+    display: none;
+  }
+
+  @media screen and (min-width: 900px) {
+    .video-play svg {
+      width: 5em;
+      height: 5em;
+    }
+  }
+
+  /* —— Image (from Image-523caa19.css) —— */
+
+  .image {
+    display: flex;
+    position: relative;
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: auto;
+    width: 100%;
+    overflow: hidden;
+    border-radius: spacing.$brd-r;
+    background-color: var(--color-fg);
+    aspect-ratio: 5 / 6;
+    transition: 0.5s 0.5s background-color;
+    -webkit-mask-image: -webkit-radial-gradient(circle, white 100%, black 100%);
+  }
+
+  .image-src {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    opacity: 0;
+    transition:
+      0.3s 0.05s opacity,
+      0.5s transform cubic-bezier(0, 0.79, 0.27, 1);
+  }
+
+  .image--hasAspect {
+    aspect-ratio: unset;
+    min-height: unset;
+    height: 0;
+    padding-top: calc(100% / var(--ratio));
+
+    .image-src {
+      position: absolute;
+      top: 0;
+    }
+  }
+
+  .image--observed::after {
+    content: "";
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    -webkit-backdrop-filter: var(--filter);
+    backdrop-filter: var(--filter);
+    opacity: 1;
+    pointer-events: none;
+    transition: -webkit-backdrop-filter 0.15s, backdrop-filter 0.15s, opacity 0.15s;
+  }
+
+  .image--ready {
+    background: transparent;
+
+    .image-src {
+      opacity: 1;
+    }
+
+    &::after {
+      opacity: 0;
+      pointer-events: none;
+      transition-duration: 0.75s;
+      transition-delay: 0.25s;
+    }
+  }
+}
+
+.theme-yellow main.project-single {
+  .content p,
+  .info-intro p,
+  .content-footer {
+    color: var(--color-fg);
+  }
+
+  .video-play svg path {
+    fill: var(--color-bg);
+  }
+
+  .video--ready:active .video-play svg path {
+    fill: var(--color-bg);
+  }
+}
+
+/* —— Next project CTA —— */
+
+.next {
+  display: flex;
+  flex-direction: column-reverse;
+  text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
+
+  @media screen and (min-width: 900px) {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    aspect-ratio: 3 / 1;
+  }
+
+  @media screen and (min-width: 1200px) {
+    aspect-ratio: 4.5 / 1;
+  }
+
+  &-image,
+  &-content {
+    border-radius: 2rem;
+  }
+
+  &-image {
+    display: flex;
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 2 / 1.25;
+    -webkit-transform: translateZ(0);
+    -webkit-mask-image: -webkit-radial-gradient(circle, white 100%, black 100%);
+
+    @media screen and (min-width: 900px) {
+      aspect-ratio: unset;
+    }
+
+    &::after {
+      content: "";
+      display: block;
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      -webkit-backdrop-filter: var(--filter);
+      backdrop-filter: var(--filter);
+      opacity: 0;
+      transition: opacity 0.15s;
+    }
+
+    &-src {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 50% 50%;
+      transform: scale(1);
+      transition: 0.5s transform cubic-bezier(0, 0.79, 0.27, 1);
+    }
+  }
+
+  &-content {
+    padding: spacing.$spc;
+    border: solid #{spacing.$brd-w} var(--color-fg);
+    font-size: 1.5em;
+
+    @media screen and (min-width: 900px) {
+      margin-bottom: calc(#{spacing.$brd-w} * -1);
+    }
+
+    &-label {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      color: inherit;
+      font-family: typography.$font-aus-con-reg;
+
+      svg {
+        position: relative;
+        top: 0.1em;
+        width: auto;
+        height: 0.66em;
+
+        path {
+          fill: currentColor;
+        }
+      }
+    }
+
+    &-title {
+      margin-top: 0.2em;
+      margin-bottom: 0.1em;
+      color: var(--color-hl);
+      font-family: typography.$font-fkr;
+      font-size: 1.33em;
+      letter-spacing: 0;
+      line-height: 1em;
+      transition: 0.3s transform;
+
+      @media screen and (min-width: 900px) {
+        width: 100%;
+        margin-top: 0;
+        padding: spacing.$spc-s 0;
+        font-size: clamp(1.25em, 5vw, 4em);
+      }
+    }
+  }
+
+  &--active &-image-src,
+  &:hover &-image-src {
+    transform: scale(1.05);
+  }
+
+  &--active &-image::after,
+  &:hover &-image::after {
+    opacity: 1;
+  }
+
+  &--active &-content-title,
+  &:hover &-content-title {
+    color: var(--color-fg);
+  }
+
+  &:active &-image-src {
+    transform: scale(1.025);
+  }
+
+  &:active &-content-title {
+    transform: translateY(0.035em);
+    transition-duration: 0.1s;
+  }
+}
