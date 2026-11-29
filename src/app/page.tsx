@@ -1,4 +1,53 @@
 import IntroLogo from "@/components/IntroLogo";
+import Link from "next/link";
+
+const projects = [
+  {
+    href: "/project/RTE25",
+    title: "The Business of Distance",
+    src: "https://cdn.sanity.io/images/r11w86qm/production/2603b61e59a249aa1526c0eeb9bdde98e9f13417-1116x1446.png?w=1200&auto=format",
+  },
+  {
+    href: "/project/oatly-openair",
+    title: "Open::Air",
+    src: "https://cdn.sanity.io/images/r11w86qm/production/aaf2ca9fef4f57efd33711118b3827ab5f0984cb-1040x1836.png?w=1200&auto=format",
+  },
+  {
+    href: "/project/the-strat-tape-vol-2",
+    title: "The Strat Tape Vol.2",
+    src: "https://cdn.sanity.io/images/r11w86qm/production/92599f5c5c3c86a34d67c43940d8c05e44627465-1500x1900.png?w=1200&auto=format",
+  },
+  {
+    href: "/project/5aside5k",
+    title: "5ASIDE5K",
+    src: "https://cdn.sanity.io/images/r11w86qm/production/d4ed8d40c8fbf1477d0a43c494faf07b14c12ee3-3988x4984.jpg?w=1200&auto=format",
+  },
+  {
+    href: "/project/the-hoxton",
+    title: "The Hoxton: Record Store Day",
+    src: "https://cdn.sanity.io/images/r11w86qm/production/e39e3406301f9ea6ef1ab7777576b898cd3bb180-1500x844.png?w=1200&auto=format",
+  },
+  {
+    href: "/project/meta-day-festival-23",
+    title: "Meta Day Festival '23",
+    src: "https://cdn.sanity.io/images/r11w86qm/production/d8b8d570e55d1fb4038d949751d9ae53fc9dc533-2054x1624.png?w=1200&auto=format",
+  },
+  {
+    href: "/project/born-in-london",
+    title: "Born In London",
+    src: "https://cdn.sanity.io/images/r11w86qm/production/5b3298c42b53de29588aa59fe1c00efca30faabe-1500x1900.jpg?w=1200&auto=format",
+  },
+  {
+    href: "/project/home-sweet-home",
+    title: "Home Sweet Home",
+    src: "https://cdn.sanity.io/images/r11w86qm/production/8288642ad6483f8a5cf463b5c42ace15901baaef-1943x2085.jpg?w=1200&auto=format",
+  },
+  {
+    href: "/about",
+    title: "Our Birth Certificate",
+    src: "https://cdn.sanity.io/images/r11w86qm/production/2a8093a1a337559ac49fb00355ce4bc54134266b-1500x1900.png?w=1200&auto=format",
+  },
+] as const;
 
 export default function Home() {
   return (
@@ -16,11 +65,30 @@ export default function Home() {
           </span>
         </h1>
       </span>
-      <ul id="scroll-target" className="projects">
-        <li></li>
-        <li></li>
-        <li></li>
-        <li></li>
+      <ul className="projects" id="scroll-target" aria-label="Projects">
+        {projects.map((project) => (
+          <li key={project.href}>
+            <Link href={project.href} className="project project--ready">
+              <h2 className="project-title">
+                <span>{project.title}</span>
+              </h2>
+              <div className="project-image">
+                <div className="image">
+                  <img
+                    className="image-src"
+                    src={project.src}
+                    alt=""
+                  />
+                </div>
+              </div>
+            </Link>
+          </li>
+        ))}
+        <li>
+          <span className="dummy">
+            <h3>Coming soon</h3>
+          </span>
+        </li>
       </ul>
     </main>
   );

@@ -45,16 +45,4 @@ main.home {
       }
     }
   }
-
-  .projects {
-    display: flex;
-    flex-direction: column;
-    gap: spacing.$spc;
-
-    li {
-      min-height: 50vh;
-      background: rgba(var(--color-hl-rgba), 0.2);
-      aspect-ratio: 5 / 6;
-    }
-  }
 }

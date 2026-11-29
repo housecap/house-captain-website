@@ -40,6 +40,7 @@ It’s important not to output any CSS in the first 2 layers.
 @use '05-ui-parts/components/mixed';
 @use '05-ui-parts/components/buttons';
 @use '05-ui-parts/components/intro-logo';
+@use '05-ui-parts/components/projects-list';
 
 //sections
 @use '05-ui-parts/sections/header';
