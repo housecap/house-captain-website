@@ -1,0 +1,154 @@
+{
+  "client": "Oatly",
+  "content": [
+    {
+      "_key": "e128ef6d99ae",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "3c8cb1058dc3",
+          "_type": "span",
+          "marks": [],
+          "text": "We designed and developed Open::Air, a series of sonic walks with walking club City Daze, in partnership with Oatly."
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "b7b24b93d06a",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "8bb79a990f79",
+          "_type": "span",
+          "marks": [],
+          "text": "Our first walk, ‘Storytelling in the Anxiety Economy’, was led by writer, director and poet Kieran Kenlock, who broke down his methods for staying productive and consistent in a challenging time for creatives."
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "9fa2a408c1cc",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "35a86a6a8c1a",
+          "_type": "span",
+          "marks": [],
+          "text": "We also developed the concept, visual identity for the brand, merch and produced the pre and post-content, end to end. "
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "0ff823cce189",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "b923c07be232",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "d9ddb389a550",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "d3966e5783cc",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "7d55b77b55d5",
+      "_type": "blockVideo",
+      "aspectRatio": 0.6523076923076923,
+      "cover": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-d9f63635c4427e43b535d41ebeb40caa5ddd1ae3-848x1300-png",
+          "_type": "reference",
+          "url": "https://cdn.sanity.io/images/r11w86qm/production/d9f63635c4427e43b535d41ebeb40caa5ddd1ae3-848x1300.png"
+        }
+      },
+      "srcMp4": "https://cdn.sanity.io/files/r11w86qm/production/9e5a8d87b1c5b46cf92c825d0c02310c391e7416.mp4",
+      "srcWebm": null
+    },
+    {
+      "_key": "d6aa9171bd5f",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "5d97938da4ac",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    }
+  ],
+  "date": "2025-09-06",
+  "description": "Open::Air, a series of sonic walks with Oatly and walking club City Daze. Creative strategy, brand design and talent management by House Captain.",
+  "image": {
+    "asset": {
+      "_ref": "image-aaf2ca9fef4f57efd33711118b3827ab5f0984cb-1040x1836-png",
+      "_type": "reference",
+      "url": "https://cdn.sanity.io/images/r11w86qm/production/aaf2ca9fef4f57efd33711118b3827ab5f0984cb-1040x1836.png"
+    },
+    "url": "https://cdn.sanity.io/images/r11w86qm/production/aaf2ca9fef4f57efd33711118b3827ab5f0984cb-1040x1836.png"
+  },
+  "intro": "A series of sonic walks with walking club City Daze and Oatly.",
+  "name": "Open::Air",
+  "next": {
+    "image": {
+      "alt": null,
+      "asset": {
+        "aspectRatio": 0.7717842323651453,
+        "url": "https://cdn.sanity.io/images/r11w86qm/production/2603b61e59a249aa1526c0eeb9bdde98e9f13417-1116x1446.png"
+      }
+    },
+    "name": "The Business of Distance",
+    "slug": "RTE25"
+  },
+  "nextProject": null,
+  "seoImage": null,
+  "services": [
+    "Creative Strategy",
+    "Brand Design",
+    "Talent Management",
+    "Brand Activation"
+  ],
+  "slug": "oatly-openair"
+}

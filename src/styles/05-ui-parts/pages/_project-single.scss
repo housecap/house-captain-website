@@ -135,6 +135,10 @@ main.project-single {
       font-style: italic;
     }
 
+    a {
+      color: inherit;
+    }
+
     &.intro {
       color: var(--color-fg);
       font-family: typography.$font-aus-con-reg;
@@ -294,6 +298,17 @@ main.project-single {
 
   .video--playing .video-play {
     display: none;
+  }
+
+  .video--embed {
+    iframe {
+      border: 0;
+    }
+  }
+
+  .duo {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
   }
 
   @media screen and (min-width: 900px) {

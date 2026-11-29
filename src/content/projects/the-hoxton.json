@@ -1,0 +1,502 @@
+{
+  "client": "The Hoxton",
+  "content": [
+    {
+      "_key": "bd7a04fcd7ec",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "dc22a6c7ca1c0",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "7f457b74c027",
+      "_type": "blockVideo",
+      "aspectRatio": 1.7755856966707768,
+      "cover": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-4c49697bf736cfd44645510ec0a5125ca78d2144-2880x1622-png",
+          "_type": "reference",
+          "url": "https://cdn.sanity.io/images/r11w86qm/production/4c49697bf736cfd44645510ec0a5125ca78d2144-2880x1622.png"
+        }
+      },
+      "srcMp4": "https://cdn.sanity.io/files/r11w86qm/production/27ae8ce267d1e2d42c83c3b57eac312f19dc79f8.mp4",
+      "srcWebm": null
+    },
+    {
+      "_key": "d8d386e60eaf",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "3dc37cf6060e",
+          "_type": "span",
+          "marks": [],
+          "text": "The Hoxton relaunched its city guide platform, The Localist, to give guests a way into the cultural convergences of whichever city they find themselves staying in, so they can tap into a more authentic, interesting flavour of the cities they’re exploring. To kick things off, we started on home turf in London for Record Store Day 2024 with Sonny Rooney, aka Pinky Perzelle, one of The Hoxton’s Neighbourhood talents and a DJ and producer from West London."
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "63064a355d30",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "21c4c9b822f30",
+          "_type": "span",
+          "marks": [],
+          "text": "Starting at The Hoxton Holborn, Sonny takes us on a journey into the city through his musical eyes. From Denmark Street, where he tells tales of dream guitars, we plunge into the heart of Soho to crate-dig through classics at Rough Trade, before finally arriving at the world-famous Phonica Records for a short Q&A with co-founder Nick."
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "6db3da550377",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "b0008892744f0",
+          "_type": "span",
+          "marks": [],
+          "text": "Our vision for the creative direction was to make the film feel like a coffee table book. Like a Taschen title. Partly inspired by The Hoxton’s neatly stylised interiors, which range from modernist ’70s vibes to Prohibition-era 1920s art deco. But the creative direction was also partly inspired by the film’s backing track, ‘No Games’, a smooth, smoky, sultry-sounding release from Sonny and Eda Eden. The song itself sounds like a coffee table book.\n\nSo we leant into this with our blocky opening montage, handheld shots throughout, fade and wipe transitions that feel like turning a page, and crash zooms for when you notice a new speck of detail in a picture and pull your eye right into the book to be sure you aren’t seeing things. In the colour grade, we wanted a consistently natural-looking picture that accentuated our locations, allowing the viewer to absorb Sonny’s words and insight. Like any well-designed book should."
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "c3ca4caad0d9",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "a22841ec6ca9",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "a2043abaaae2",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "9ad4340b97610",
+          "_type": "span",
+          "marks": [],
+          "text": "Big team effort, as always. "
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "a392c298192b",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "f936bcbdba45",
+          "_type": "span",
+          "marks": [],
+          "text": "Director: Damola Oladapo ("
+        },
+        {
+          "_key": "6ddd22c65bc5",
+          "_type": "span",
+          "marks": [
+            "40646418c4b4"
+          ],
+          "text": "@damolastayup"
+        },
+        {
+          "_key": "14de63be044e",
+          "_type": "span",
+          "marks": [],
+          "text": ")"
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "40646418c4b4",
+          "_type": "link",
+          "href": "https://instagram.com/damolastayup"
+        }
+      ],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "2ce8ee19fe2b",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "fe097b3fd55a0",
+          "_type": "span",
+          "marks": [],
+          "text": "DOP: Ola Shoyinka ("
+        },
+        {
+          "_key": "8c90cce8d11c",
+          "_type": "span",
+          "marks": [
+            "7a6529bf509a"
+          ],
+          "text": "@Ola_Shoyinka_"
+        },
+        {
+          "_key": "af491ae72b3e",
+          "_type": "span",
+          "marks": [],
+          "text": ")"
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "7a6529bf509a",
+          "_type": "link",
+          "href": "https://instagram.com/ola_shoyinka_/"
+        }
+      ],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "2dbb0926b641",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "8c7803e2b1930",
+          "_type": "span",
+          "marks": [],
+          "text": "Editor: Jamie Robertson ("
+        },
+        {
+          "_key": "edd2739363f2",
+          "_type": "span",
+          "marks": [
+            "7ba7333074c8"
+          ],
+          "text": "@jjro_"
+        },
+        {
+          "_key": "16dcab035fa1",
+          "_type": "span",
+          "marks": [],
+          "text": ")"
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "7ba7333074c8",
+          "_type": "link",
+          "href": "https://instagram.com/jjro_"
+        }
+      ],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "c836214eea8a",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "0748e7f6d7320",
+          "_type": "span",
+          "marks": [],
+          "text": "1st AC: Olivia Prendergast ("
+        },
+        {
+          "_key": "be40c837ca17",
+          "_type": "span",
+          "marks": [
+            "128bef232805"
+          ],
+          "text": "@thatwentsouthsofast"
+        },
+        {
+          "_key": "5f1b9ddd8e03",
+          "_type": "span",
+          "marks": [],
+          "text": ")"
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "128bef232805",
+          "_type": "link",
+          "href": "https://instagram.com/thatwentsouthsofast/"
+        }
+      ],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "86d49853b640",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "9a3f526ff3bb0",
+          "_type": "span",
+          "marks": [],
+          "text": "Gaffer: Will Sharp ("
+        },
+        {
+          "_key": "ef9b692ca0c5",
+          "_type": "span",
+          "marks": [
+            "3267e93f43e2"
+          ],
+          "text": "@Will_Sharp_"
+        },
+        {
+          "_key": "f1741e9b7c4e",
+          "_type": "span",
+          "marks": [],
+          "text": ")"
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "3267e93f43e2",
+          "_type": "link",
+          "href": "https://instagram.com/will_sharp__/"
+        }
+      ],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "3e26ed2b78c7",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "f05795f1f9a20",
+          "_type": "span",
+          "marks": [],
+          "text": "Sound Recordist: Jacob Evans ("
+        },
+        {
+          "_key": "f0dce3bbec8b",
+          "_type": "span",
+          "marks": [
+            "a3b107819e56"
+          ],
+          "text": "@jacobevans.sound"
+        },
+        {
+          "_key": "6981d81e3218",
+          "_type": "span",
+          "marks": [],
+          "text": ")"
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "a3b107819e56",
+          "_type": "link",
+          "href": "https://instagram.com/jacobevans.sound/"
+        }
+      ],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "8f643e09f7fe",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "d1d437be298d0",
+          "_type": "span",
+          "marks": [],
+          "text": "Storyboard Artist: Duane Uba (@"
+        },
+        {
+          "_key": "d1d437be298d1",
+          "_type": "span",
+          "marks": [
+            "3a90b823eb1a"
+          ],
+          "text": "duane_uba"
+        },
+        {
+          "_key": "d1d437be298d2",
+          "_type": "span",
+          "marks": [],
+          "text": ") "
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "3a90b823eb1a",
+          "_type": "link",
+          "href": "https://instagram.com/duane_uba/"
+        }
+      ],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "980017ca9ca9",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "af9b67d945d0",
+          "_type": "span",
+          "marks": [],
+          "text": "Colourist: Anibal Castano ("
+        },
+        {
+          "_key": "56f1235771d8",
+          "_type": "span",
+          "marks": [
+            "0a60f0a4cff9"
+          ],
+          "text": "@castanoanibal"
+        },
+        {
+          "_key": "8e11f22f137f",
+          "_type": "span",
+          "marks": [],
+          "text": ")"
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "0a60f0a4cff9",
+          "_type": "link",
+          "href": "https://instagram.com/castanoanibal/"
+        }
+      ],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "ba28518a5cbf",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "3eab4926aaff",
+          "_type": "span",
+          "marks": [],
+          "text": "Stills Photographer: Mohamed Ahmed ("
+        },
+        {
+          "_key": "19a87dfdd8d4",
+          "_type": "span",
+          "marks": [
+            "ce4c3ea15d73"
+          ],
+          "text": "@mohamedragahmed"
+        },
+        {
+          "_key": "91353b898827",
+          "_type": "span",
+          "marks": [],
+          "text": ")"
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "ce4c3ea15d73",
+          "_type": "link",
+          "href": "https://instagram.com/mohamedragahmed/"
+        }
+      ],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    }
+  ],
+  "date": "2024-04-17",
+  "description": "A House Captain film for The Hoxton, crate-digging through London's record stores with DJ and producer Sonny Rooney for Record Store Day 2024.",
+  "image": {
+    "asset": {
+      "_ref": "image-e39e3406301f9ea6ef1ab7777576b898cd3bb180-1500x844-png",
+      "_type": "reference",
+      "url": "https://cdn.sanity.io/images/r11w86qm/production/e39e3406301f9ea6ef1ab7777576b898cd3bb180-1500x844.png"
+    },
+    "url": "https://cdn.sanity.io/images/r11w86qm/production/e39e3406301f9ea6ef1ab7777576b898cd3bb180-1500x844.png"
+  },
+  "intro": "A look into some of London’s best-known record stores through the eyes and ears of West London DJ and producer Sonny Rooney, aka Pinky Perzelle, for Record Store Day 2024.",
+  "name": "The Hoxton: Record Store Day",
+  "next": {
+    "image": {
+      "alt": null,
+      "asset": {
+        "aspectRatio": 0.7717842323651453,
+        "url": "https://cdn.sanity.io/images/r11w86qm/production/2603b61e59a249aa1526c0eeb9bdde98e9f13417-1116x1446.png"
+      }
+    },
+    "name": "The Business of Distance",
+    "slug": "RTE25"
+  },
+  "nextProject": {
+    "image": {
+      "alt": null,
+      "asset": {
+        "aspectRatio": 0.8001605136436597,
+        "url": "https://cdn.sanity.io/images/r11w86qm/production/d4ed8d40c8fbf1477d0a43c494faf07b14c12ee3-3988x4984.jpg"
+      }
+    },
+    "name": "5ASIDE5K",
+    "slug": "5aside5k"
+  },
+  "seoImage": {
+    "asset": {
+      "_ref": "image-3dc03cb696ab95c96f7dd8b83daeb47c9ed64c6a-1782x1464-png",
+      "_type": "reference",
+      "url": "https://cdn.sanity.io/images/r11w86qm/production/3dc03cb696ab95c96f7dd8b83daeb47c9ed64c6a-1782x1464.png"
+    },
+    "url": "https://cdn.sanity.io/images/r11w86qm/production/3dc03cb696ab95c96f7dd8b83daeb47c9ed64c6a-1782x1464.png"
+  },
+  "services": [
+    "Creative Direction",
+    "Film Production"
+  ],
+  "slug": "the-hoxton"
+}

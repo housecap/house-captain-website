@@ -1,0 +1,103 @@
+{
+  "client": "Run The Ends",
+  "content": [
+    {
+      "_key": "fdb2590e0bde",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "98528497bac6",
+          "_type": "span",
+          "marks": [],
+          "text": "We developed The Business of Distance for Run The Ends as their first major brand statement, for their biggest year yet. With sales up more than 40% on 2024, this moment needed to match their growth trajectory. \n\nRunning is the difference maker that transforms how you view where you're from, from the inside out. For Run The Ends, a hyper-local festival in Brent, we developed a film exploring how the ends has fused running with its culture, turning it into more than just exercise. It's about commitment, community, and dedication. The film explores how running is just the visible tip of what distance creates: ritual, discipline, preparation, and collective purpose. "
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "6eaa2437b0a7",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "cfbc6f61848b",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "ae8eb6f77d70",
+      "_type": "blockVideo",
+      "aspectRatio": 1.0811287477954146,
+      "cover": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-9d71c2bd227da2c0fc604ee72369d5d0330d16e5-1226x1134-png",
+          "_type": "reference",
+          "url": "https://cdn.sanity.io/images/r11w86qm/production/9d71c2bd227da2c0fc604ee72369d5d0330d16e5-1226x1134.png"
+        }
+      },
+      "srcMp4": "https://cdn.sanity.io/files/r11w86qm/production/8d7675c5fa28474b7d16a9b5fca3202c7e9e7b64.mp4",
+      "srcWebm": null
+    },
+    {
+      "_key": "992a984a5f69",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "73e897b3d913",
+          "_type": "span",
+          "marks": [],
+          "text": "\n\nDistance is a shared act, a choice, a promise to find a way through together. A mentality forged in the ends and sharpened through running. Featuring On Ambassador Zak Timol, TikTok legend Alex \"Mr Wingstop\" Mogaji, and London's vibrant running community, the film uses visuals inspired by Moriyama's urban intimacy and Massive Attack's textured storytelling. \n\nWith more than 120k organic impressions and 25k organic views on Instagram, plus huge visibility from London and Europe's running scene, the film struck a chord across two of the most important markets for running globally, proving that at Run The Ends, distance is their business."
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    }
+  ],
+  "date": "2025-10-11",
+  "description": "The hero film for Run The Ends 2025, concepted, strategised and executed by House Captain.",
+  "image": {
+    "asset": {
+      "_ref": "image-2603b61e59a249aa1526c0eeb9bdde98e9f13417-1116x1446-png",
+      "_type": "reference",
+      "url": "https://cdn.sanity.io/images/r11w86qm/production/2603b61e59a249aa1526c0eeb9bdde98e9f13417-1116x1446.png"
+    },
+    "url": "https://cdn.sanity.io/images/r11w86qm/production/2603b61e59a249aa1526c0eeb9bdde98e9f13417-1116x1446.png"
+  },
+  "intro": "The hero film for Run The Ends 2025, concepted, strategised and executed by House Captain.",
+  "name": "The Business of Distance",
+  "next": {
+    "image": {
+      "alt": null,
+      "asset": {
+        "aspectRatio": 0.5664488017429193,
+        "url": "https://cdn.sanity.io/images/r11w86qm/production/aaf2ca9fef4f57efd33711118b3827ab5f0984cb-1040x1836.png"
+      }
+    },
+    "name": "Open::Air",
+    "slug": "oatly-openair"
+  },
+  "nextProject": null,
+  "seoImage": null,
+  "services": [
+    "Creative Direction",
+    "Film Production",
+    "Creative Production",
+    "Creative Strategy"
+  ],
+  "slug": "RTE25"
+}

@@ -1,0 +1,781 @@
+{
+  "client": "All you lot reading",
+  "content": [
+    {
+      "_key": "a610b041eb21",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "e1aa26c98f150",
+          "_type": "span",
+          "marks": [],
+          "text": "House Captain's second "
+        },
+        {
+          "_key": "3259abecb835",
+          "_type": "span",
+          "marks": [
+            "strike-through"
+          ],
+          "text": "album"
+        },
+        {
+          "_key": "a313fd5d4d3c",
+          "_type": "span",
+          "marks": [],
+          "text": " insights report is here. "
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "6f853e9a749f",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "27443825a6240",
+          "_type": "span",
+          "marks": [],
+          "text": "With an even deeper, richer grass-fed cultural engagement."
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "cfef31efe464",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "be2a92022ec8",
+          "_type": "span",
+          "marks": [],
+          "text": "In a crazy year, we decided Vol.2 had to be more textured, targeted, tighter and risky in its approach."
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "e262721c1624",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "a756ff074f47",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "1f35ba8e66a3",
+      "_type": "blockVideo",
+      "aspectRatio": 0.8695652173913043,
+      "cover": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-4befd083f8e8a656a58c2a16df81787cf7f61c6c-1400x1610-png",
+          "_type": "reference",
+          "url": "https://cdn.sanity.io/images/r11w86qm/production/4befd083f8e8a656a58c2a16df81787cf7f61c6c-1400x1610.png"
+        }
+      },
+      "srcMp4": "https://cdn.sanity.io/files/r11w86qm/production/08d1f364996e44d3568d6b594cedb97cd79a44a7.mp4",
+      "srcWebm": null
+    },
+    {
+      "_key": "f7f234269cab",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "3c9bc80eac5b",
+          "_type": "span",
+          "marks": [],
+          "text": "\n"
+        },
+        {
+          "_key": "c8b5bcd4192a",
+          "_type": "span",
+          "marks": [
+            "strong",
+            "a9d077ef10f5"
+          ],
+          "text": "DOWNLOAD VOL.2 HERE"
+        },
+        {
+          "_key": "0f65eeee580c",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": ". "
+        },
+        {
+          "_key": "d30e0e10c983",
+          "_type": "span",
+          "marks": [],
+          "text": "\n"
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "a9d077ef10f5",
+          "_type": "link",
+          "href": "https://www.dropbox.com/scl/fi/4brs1anmpejgncqu3ctft/House-Captain__StratTapeVol.2.pdf?rlkey=dkzuidgmw7gfp0duqr0k4munn&dl=0"
+        }
+      ],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "7a1c4cfcbb35",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "5775c63ba92f0",
+          "_type": "span",
+          "marks": [],
+          "text": "Vol.1 presented how House Captain views the consumer and commercial landscape of the world. Our dedication to unpacking culture and unearthing insights from all the places within it. Actionable insights and territories that brands and businesses could apply to their output to utilise trends more authentically and with greater agility.\n\nStrat Tape Vol.1 was downloaded and shared more than 34,438 times globally, from the US to Ireland, Denmark, Cape Town, and Jaipur. Nike, EA FC, and others bought our insights from it. "
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "bdb8404a958b",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "2773f6b1caad",
+          "_type": "span",
+          "marks": [],
+          "text": "Vol.2 does all the same things, but this time, we’re interested in interrogating more isolated inflexion points across culture and consumer behaviour. We’re looking at the micro and then going macro—from the grass to the sky—natural order.  "
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "958d678829f1",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "2b948dbdd04d",
+          "_type": "span",
+          "marks": [],
+          "text": "Our tagline and creative direction for Vol.2 is ‘’Take Risks And Prosper’’ - an idea that the brands, businesses, and people who take risks in this climate are the ones who will win the biggest. Audiences still see brands and behaviour as a mirror or a desired alternative to their realities. If your brand wants to stand a chance, you’ve got to be ready to roll the dice 🎲🎰🏴‍☠️. "
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "b89e48ff1b57",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "3bd98b560967",
+          "_type": "span",
+          "marks": [],
+          "text": "'Cause if you want your brand to perforate culture, you need to get comfortable chucking it all on red. "
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "6653f7f72dd4",
+      "_type": "blockVideo",
+      "aspectRatio": 0.6949384404924761,
+      "cover": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-694370ab03827661871dd84836230d256d0426f0-1016x1462-png",
+          "_type": "reference",
+          "url": "https://cdn.sanity.io/images/r11w86qm/production/694370ab03827661871dd84836230d256d0426f0-1016x1462.png"
+        }
+      },
+      "srcMp4": "https://cdn.sanity.io/files/r11w86qm/production/96d571c9240244a4f4c7813e833187c860bf7ef3.mp4",
+      "srcWebm": null
+    },
+    {
+      "_key": "36983a78fd18",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "993f072ead88",
+          "_type": "span",
+          "marks": [
+            "723b96984516",
+            "strong"
+          ],
+          "text": "DOWNLOAD VOL.2 HERE"
+        },
+        {
+          "_key": "b3950ab3fb0c",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "723b96984516",
+          "_type": "link",
+          "href": "https://www.dropbox.com/scl/fi/4brs1anmpejgncqu3ctft/House-Captain__StratTapeVol.2.pdf?rlkey=dkzuidgmw7gfp0duqr0k4munn&dl=0"
+        }
+      ],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "20a839db4329",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "eceb5368b3e1",
+          "_type": "span",
+          "marks": [],
+          "text": "\nThis year, we’re proud to introduce the following minds: "
+        },
+        {
+          "_key": "db04944de80a",
+          "_type": "span",
+          "marks": [
+            "7a8a4afd66a3"
+          ],
+          "text": "Chaj Arunasalam"
+        },
+        {
+          "_key": "64d957c67cde",
+          "_type": "span",
+          "marks": [],
+          "text": ", a Gen Z insights-supporting editor; award-winning creative director and filmmaker "
+        },
+        {
+          "_key": "2e0346ea2c7c",
+          "_type": "span",
+          "marks": [
+            "bd7d61d3e35e"
+          ],
+          "text": "Eric Beard"
+        },
+        {
+          "_key": "c0ebfa632f3d",
+          "_type": "span",
+          "marks": [],
+          "text": ", educator and founder of Half Time; "
+        },
+        {
+          "_key": "e4e123b0fed5",
+          "_type": "span",
+          "marks": [
+            "292fa7c14efa"
+          ],
+          "text": "Kelly Macbeth Mackay"
+        },
+        {
+          "_key": "9bdfa42be35a",
+          "_type": "span",
+          "marks": [],
+          "text": "; Courtdate co-founder "
+        },
+        {
+          "_key": "4beb6f65853b",
+          "_type": "span",
+          "marks": [
+            "396c66203d3c"
+          ],
+          "text": "Ryan McMahill"
+        },
+        {
+          "_key": "bdf149564df3",
+          "_type": "span",
+          "marks": [],
+          "text": "; and "
+        },
+        {
+          "_key": "8a5962b55f9e",
+          "_type": "span",
+          "marks": [
+            "2a371a9f0340"
+          ],
+          "text": "Manele El Zoghlami"
+        },
+        {
+          "_key": "80d07f0ff256",
+          "_type": "span",
+          "marks": [],
+          "text": ", a strategist, academic, and writer at Space Doctors. \n\n"
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "7a8a4afd66a3",
+          "_type": "link",
+          "href": "https://www.linkedin.com/in/chajanan-arunasalam/"
+        },
+        {
+          "_key": "bd7d61d3e35e",
+          "_type": "link",
+          "href": "https://beardprojects.co/"
+        },
+        {
+          "_key": "292fa7c14efa",
+          "_type": "link",
+          "href": "https://kmacbethmackay.com/"
+        },
+        {
+          "_key": "396c66203d3c",
+          "_type": "link",
+          "href": "https://www.instagram.com/ryanmcmahill/?hl=en"
+        },
+        {
+          "_key": "2a371a9f0340",
+          "_type": "link",
+          "href": "https://fr.linkedin.com/in/manele-elzo"
+        }
+      ],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "fe5494ec79cc",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "b2e725221162",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Tracklist "
+        },
+        {
+          "_key": "d220984aaf94",
+          "_type": "span",
+          "marks": [],
+          "text": "▶️"
+        },
+        {
+          "_key": "580e934d7deb",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": ":"
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "f5d4630c3701",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "a2cae5756d33",
+          "_type": "span",
+          "marks": [],
+          "text": "_1 Tie Broken: The Unlock of Tennis' Cultural Appeal "
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "abc4405858d3",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "0c8d974d8b68",
+          "_type": "span",
+          "marks": [],
+          "text": "_2 Consumer Concentrapment: Stimulate, Don't Imitate"
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "dd01cb67faf0",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "e00e3c8b8d61",
+          "_type": "span",
+          "marks": [],
+          "text": "_3 They Not Like Us: Thank F#ck Attitudinal Brand Voice is Back "
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "edb11d1ff10e",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "47ea84dd4f91",
+          "_type": "span",
+          "marks": [],
+          "text": "_4 Product-as-Firmware: Why Consumers Want Boxes "
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "a2008960685c",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "f78e5e3626bf",
+          "_type": "span",
+          "marks": [],
+          "text": "_5 Does The Future of Community Come From The Past?"
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "ec1fd18e9a4f",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "7baaeb821d6a",
+          "_type": "span",
+          "marks": [],
+          "text": "_6 Republicans Are Making Anime? "
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "524f6001c653",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "eda160bb0fa7",
+          "_type": "span",
+          "marks": [],
+          "text": "_7 Optimus Lime: The Bikes Transforming Culture"
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "def9a7986cf3",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "be46e2af68ce",
+          "_type": "span",
+          "marks": [],
+          "text": "_8 Blank Street Is Changing The Idea of Cultural Capital "
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "f75a331b891a",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "0d1bc25f00e8",
+          "_type": "span",
+          "marks": [],
+          "text": "_9 Run Clubs Are The Social Equivalent of Costco "
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "8607f4df8943",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "b129b472ce47",
+          "_type": "span",
+          "marks": [],
+          "text": "_10 Return of The Mass by Manèle El Zoghlami "
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "53b476ac1234",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "6a521d223dbe",
+          "_type": "span",
+          "marks": [],
+          "text": "_11 States of Play by Eric Beard "
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "c06ab99796e5",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "fdb4498f1547",
+          "_type": "span",
+          "marks": [],
+          "text": "_12 Play The Long Ball by Kelly Macbeth Mackay"
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "3766cb7ba18f",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "7162bd6ae499",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "9fd8a20e7a26",
+      "_type": "blockVideo",
+      "aspectRatio": 0.8019047619047619,
+      "cover": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-559929b580a29460b576058b69248e54a20b99f2-842x1050-png",
+          "_type": "reference",
+          "url": "https://cdn.sanity.io/images/r11w86qm/production/559929b580a29460b576058b69248e54a20b99f2-842x1050.png"
+        }
+      },
+      "srcMp4": "https://cdn.sanity.io/files/r11w86qm/production/e45de0af8a58b63f17d24956753950ab0d73a808.mp4",
+      "srcWebm": null
+    },
+    {
+      "_key": "d83af5ac4d54",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "9d63e1feec20",
+          "_type": "span",
+          "marks": [],
+          "text": "Vol.2 can help you map out strategic success in 2025. And when you're ready, House Captain will drive you there. \n\nHAPPY READING. SHARE, FOLLOW, DISTRIBUTE. COPY, BUT PLEASE COPY BETTER THAN YEAR, IT WAS TOO BRAZEN. LOOKING AT THE FOLLOWING AGENCIES: ** ****** AND ****. WE SEE YOU! \n🛥️🏴‍☠️\n"
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "7d47c9f1e278",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "c25f120a2ec1",
+          "_type": "span",
+          "marks": [
+            "strong",
+            "2621e8f262b8"
+          ],
+          "text": "DOWNLOAD VOL.2 HERE"
+        },
+        {
+          "_key": "bf771bf826e2",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": ". "
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "2621e8f262b8",
+          "_type": "link",
+          "href": "https://www.dropbox.com/scl/fi/4brs1anmpejgncqu3ctft/House-Captain__StratTapeVol.2.pdf?rlkey=dkzuidgmw7gfp0duqr0k4munn&dl=0"
+        }
+      ],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "0b97a252c1ec",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "0a85ef81f740",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "cd1fcda70a56",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "3e2e64b510d4",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "3840eae61750",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "5a65724bbf08",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    }
+  ],
+  "date": "2024-11-27",
+  "description": "A look at 2024 and beyond's biggest (and smallest) cross-cultural consumer trends and insights.",
+  "image": {
+    "asset": {
+      "_ref": "image-92599f5c5c3c86a34d67c43940d8c05e44627465-1500x1900-png",
+      "_type": "reference",
+      "url": "https://cdn.sanity.io/images/r11w86qm/production/92599f5c5c3c86a34d67c43940d8c05e44627465-1500x1900.png"
+    },
+    "url": "https://cdn.sanity.io/images/r11w86qm/production/92599f5c5c3c86a34d67c43940d8c05e44627465-1500x1900.png"
+  },
+  "intro": "The Dark Knight. \nPlaystation 2. \nTo Pimp A Butterfly. \nYou are now listening to the sequel to 2023's smash-hit insights report, The Strat Tape Vol.2 ",
+  "name": "The Strat Tape Vol.2",
+  "next": {
+    "image": {
+      "alt": null,
+      "asset": {
+        "aspectRatio": 0.7717842323651453,
+        "url": "https://cdn.sanity.io/images/r11w86qm/production/2603b61e59a249aa1526c0eeb9bdde98e9f13417-1116x1446.png"
+      }
+    },
+    "name": "The Business of Distance",
+    "slug": "RTE25"
+  },
+  "nextProject": null,
+  "seoImage": null,
+  "services": [
+    "Consumer Behaviour",
+    "Cultural Insight",
+    "Brand Strategy",
+    "Creative Strategy"
+  ],
+  "slug": "the-strat-tape-vol-2"
+}

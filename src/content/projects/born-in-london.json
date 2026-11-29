@@ -1,0 +1,1034 @@
+{
+  "client": "HOUSE CAPTAIN",
+  "content": [
+    {
+      "_key": "aa0f8fba7c8f",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "36a4c12917830",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "blockquote"
+    },
+    {
+      "_key": "965862a3b80f",
+      "_type": "blockVideo",
+      "aspectRatio": 0.6842105263157895,
+      "cover": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-67881f00243ca0b00f08be2679a96b4e769485af-1300x1900-jpg",
+          "_type": "reference",
+          "url": "https://cdn.sanity.io/images/r11w86qm/production/67881f00243ca0b00f08be2679a96b4e769485af-1300x1900.jpg"
+        }
+      },
+      "srcMp4": "https://cdn.sanity.io/files/r11w86qm/production/03e109973bed02790386afe279be04b1839ef4ba.mp4",
+      "srcWebm": null
+    },
+    {
+      "_key": "6918346c2141",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "0cf989a47f52",
+          "_type": "span",
+          "marks": [],
+          "text": "That's the thinking behind our tagline and behind this film, which we made to express the essence of our brand. With London being an incredible culinary city, and food being most people's entry point into different cultures, we used food as a metaphor, crazy flavour mashups to be exact, to illustrate the breadth of London's cultural blends and beautifully blurred lines. Jollof Ramen (Nigerian x Japanese), Masala Lasagne (Indian x Italian), Jerk Beef Wellington (Jamaican x British), Dim Sum Enchiladas (Chinese x Mexican). You could only ever find a fine dining institution like a Gaffè in London, too. There's nowhere like London. The city's rich, diverse tapestry of cultures gives you an education like nowhere else, but one that's valid anywhere you go in the world."
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "03074ab1c9a3",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "88b79974cffb",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "6d1b0f10d6b0",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "f2299947b8b2",
+          "_type": "span",
+          "marks": [],
+          "text": "But more than just the culture(s) that birthed us, ‘Born In London’ digs into what House Captain stands for. As our main character Big Daz says: life is like a game of Ludo. Everybody has a colour. And therefore, everybody has something to contribute. Our mission is to make great work informed by cultural insights and the unique richness of the everyday experience. To pluck out the crazy in it. The hilarity. The wisdom. "
+        },
+        {
+          "_key": "08d5a329c12c",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "The stories. "
+        },
+        {
+          "_key": "2c62ba7c6906",
+          "_type": "span",
+          "marks": [],
+          "text": "And this is not possible if there's a monopoly on what stories get told, or what ideas get approved. That's why we believe in "
+        },
+        {
+          "_key": "36b3e8566d2f",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "ideacracy."
+        },
+        {
+          "_key": "e54739577c59",
+          "_type": "span",
+          "marks": [],
+          "text": " An environment where the best idea wins and that's it. Simple. "
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "8c0c8781893b",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "42627b57bbbc",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "a9c74a82145e",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "bebe6d046dc4",
+          "_type": "span",
+          "marks": [],
+          "text": "We're called House Captain and not House Prefect for a reason. Everybody knows the prefect was a bought choice. A game of burnt ballot boxes, mysterious disappearances and huge ‘charitable donations’ on election eve. But the House Captain? "
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "4dd6ce72e808",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "e1de80eb3d02",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "24858fe5549a",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "8de8cb2b04e4",
+          "_type": "span",
+          "marks": [],
+          "text": "Always the people's choice. "
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "095ded3f4379",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "6a4e6b10ed5d",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "BORN IN LONDON, WITH SOMETHING FOR THE WORLD™. "
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "0ef6e58f64dc",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "b0a3fdbb1106",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "c61f6b410ac6",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "15d8b876188e",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "d8f88ade6f1b",
+      "_type": "image",
+      "aspectRatio": null,
+      "asset": {
+        "_ref": "image-df0da61da407b34e7962c95bcb66de693ef299c3-6240x4160-jpg",
+        "_type": "reference",
+        "url": "https://cdn.sanity.io/images/r11w86qm/production/df0da61da407b34e7962c95bcb66de693ef299c3-6240x4160.jpg"
+      },
+      "srcMp4": null,
+      "srcWebm": null
+    },
+    {
+      "_key": "3b6e4d6f273d",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "7dd80e82a809",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "27351b8154a7",
+      "_type": "image",
+      "aspectRatio": null,
+      "asset": {
+        "_ref": "image-fc9ce0d3a050665c19de68bbe5948432bab1db16-4160x6240-jpg",
+        "_type": "reference",
+        "url": "https://cdn.sanity.io/images/r11w86qm/production/fc9ce0d3a050665c19de68bbe5948432bab1db16-4160x6240.jpg"
+      },
+      "srcMp4": null,
+      "srcWebm": null
+    },
+    {
+      "_key": "a2acae031189",
+      "_type": "image",
+      "aspectRatio": null,
+      "asset": {
+        "_ref": "image-53a8d5ab8e490e3f32af7313e61b5d5ebeb21287-6240x4160-jpg",
+        "_type": "reference",
+        "url": "https://cdn.sanity.io/images/r11w86qm/production/53a8d5ab8e490e3f32af7313e61b5d5ebeb21287-6240x4160.jpg"
+      },
+      "srcMp4": null,
+      "srcWebm": null
+    },
+    {
+      "_key": "7d7e5829421a",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "82611e86fd110",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "c4e105d928f9",
+      "_type": "image",
+      "aspectRatio": null,
+      "asset": {
+        "_ref": "image-9e9c0ff115e5eceff0c4ab70afb0d3383947ef78-6240x4160-jpg",
+        "_type": "reference",
+        "url": "https://cdn.sanity.io/images/r11w86qm/production/9e9c0ff115e5eceff0c4ab70afb0d3383947ef78-6240x4160.jpg"
+      },
+      "srcMp4": null,
+      "srcWebm": null
+    },
+    {
+      "_key": "1ff8e0f244f4",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "77a8b2ae1bb5",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "b2fded7d3d3f",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "d292aeb81696",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Crew "
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "blockquote"
+    },
+    {
+      "_key": "f603dda295f4",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "0f4b9fea1b44",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "2f30b55e68d7",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "cf4fe1bd4407",
+          "_type": "span",
+          "marks": [],
+          "text": "Written and Directed by Damola Oladapo "
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "7120a3d2dbc1",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "4c2fd5279f45",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "7cce1edfde4c",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "77eab4f30b86",
+          "_type": "span",
+          "marks": [],
+          "text": "Director of Photography - Natalja Safronova"
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "bc1e81b13593",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "6c64266d0ca3",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "19e40cc57537",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "50e1584a77ca",
+          "_type": "span",
+          "marks": [],
+          "text": "Sound Recordist - Jacob Evans "
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "d738b2380469",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "0015f67be86d",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "f5c23f9564f0",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "46036e81acc7",
+          "_type": "span",
+          "marks": [],
+          "text": "Gaffer - Elena Arme "
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "67c013d77602",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "ff984441f777",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "4cbdd6fb1017",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "93ee4319779a",
+          "_type": "span",
+          "marks": [],
+          "text": "Editor - Jamie Robertson"
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "610472dd7d2e",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "8862440efdef",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "0df8c2bc6e21",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "88a8f2d9b8af",
+          "_type": "span",
+          "marks": [],
+          "text": "Editor - Alina Travis "
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "d0548297ba39",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "e50b565376fd",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "74579d3fdbfc",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "45e394c371ae",
+          "_type": "span",
+          "marks": [],
+          "text": "Colourist - Anibal Castano"
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "db90f8809f9b",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "2fa9320e97ed",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "832e818433dd",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "22b2ffc25e83",
+          "_type": "span",
+          "marks": [],
+          "text": "Sound Mixing - Tom Lebeau "
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "44de035cdc67",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "7a07f15f0271",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "1946af78d82d",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "5153545f7ee0",
+          "_type": "span",
+          "marks": [],
+          "text": "VFX - Roley Roko"
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "fbf304a49842",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "0426b3ca4b74",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "b19e5cb7269a",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "4b1e1b8f38f5",
+          "_type": "span",
+          "marks": [],
+          "text": "BTS - Mohamed Ahmed"
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "b59f592d269e",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "7a8a9721bac3",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "95e01e69bd7a",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "db4bf9c447c3",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Cast "
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "blockquote"
+    },
+    {
+      "_key": "8b88e54476cd",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "db4a4fd588c6",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "cf8cc79e55f2",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "f7a0122d917b",
+          "_type": "span",
+          "marks": [],
+          "text": "Big Daz - Damola Oladapo "
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "4eec9f35ecfe",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "bb36729697ae",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "76a67e5f165a",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "7de8634cccd7",
+          "_type": "span",
+          "marks": [],
+          "text": "Jamal - Tay Jordan "
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "d8c8ff354b64",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "cfe56c8754b6",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "78140743b877",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "5ed4d2b69807",
+          "_type": "span",
+          "marks": [],
+          "text": "Danyal - Danyal Tye "
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "d50cb2e8e47f",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "db4bc6af45be",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "fc5d9ece1c98",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "06cff3f41b46",
+          "_type": "span",
+          "marks": [],
+          "text": "Rachel - Rachel Dwyer "
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "cf4abbfa65b5",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "f767e98778ef",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "62b80ab21471",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "a960a78d54f4",
+          "_type": "span",
+          "marks": [],
+          "text": "Ludo Player 1 - Carl Bourne"
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "1cdcae221daf",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "14bc1cabe941",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "13d5f4aa8ff0",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "f7ed01de5c5a",
+          "_type": "span",
+          "marks": [],
+          "text": "Ludo Player 2 - Charlotte Harding "
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "2d5949d6a833",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "c8f171b13196",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "569ad3642978",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "5cce974f1f35",
+          "_type": "span",
+          "marks": [],
+          "text": "Lanre - Lanre Agbetayo "
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "6d8d5072aafc",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "1401fdbb2ab1",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "b469cfdd4b91",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "5723291e8c6b",
+          "_type": "span",
+          "marks": [],
+          "text": "Jermaine - Jermaine Ijieh"
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    }
+  ],
+  "date": "2023-08-23",
+  "description": "Born In London. Masala lasagne, jollof ramen, egusi sushi. A House Captain film about the cultural breadth and fusions that only makes sense in London.",
+  "image": {
+    "asset": {
+      "_ref": "image-5b3298c42b53de29588aa59fe1c00efca30faabe-1500x1900-jpg",
+      "_type": "reference",
+      "url": "https://cdn.sanity.io/images/r11w86qm/production/5b3298c42b53de29588aa59fe1c00efca30faabe-1500x1900.jpg"
+    },
+    "url": "https://cdn.sanity.io/images/r11w86qm/production/5b3298c42b53de29588aa59fe1c00efca30faabe-1500x1900.jpg"
+  },
+  "intro": "What happens when Masala Lasagne, Jerk Beef Wellington, Jollof Ramen, Dim Sum Enchiladas and Egusi Sushi walk into a restaurant? You realise you're in London Town.",
+  "name": "Born In London",
+  "next": {
+    "image": {
+      "alt": null,
+      "asset": {
+        "aspectRatio": 0.7717842323651453,
+        "url": "https://cdn.sanity.io/images/r11w86qm/production/2603b61e59a249aa1526c0eeb9bdde98e9f13417-1116x1446.png"
+      }
+    },
+    "name": "The Business of Distance",
+    "slug": "RTE25"
+  },
+  "nextProject": null,
+  "seoImage": null,
+  "services": [
+    "Creative Direction",
+    "Film Production",
+    "Brand Storytelling"
+  ],
+  "slug": "born-in-london"
+}

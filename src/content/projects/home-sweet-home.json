@@ -1,0 +1,171 @@
+{
+  "client": "Kickers",
+  "content": [
+    {
+      "_key": "acead83ba7eb",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "0bfce54187d3",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "070fbccb6738",
+      "_type": "blockVideoEmbed",
+      "alt": "person in a dimly lit room, reclined on a sofa, looking at the ceiling",
+      "aspectRatio": 0.93189448441247,
+      "cover": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-8288642ad6483f8a5cf463b5c42ace15901baaef-1943x2085-jpg",
+          "_type": "reference",
+          "url": "https://cdn.sanity.io/images/r11w86qm/production/8288642ad6483f8a5cf463b5c42ace15901baaef-1943x2085.jpg"
+        }
+      },
+      "srcMp4": null,
+      "srcWebm": null,
+      "url": "https://vimeo.com/773867630"
+    },
+    {
+      "_key": "6b0501502e49",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "f523adbd9550",
+          "_type": "span",
+          "marks": [],
+          "text": "When we launched in October 2022, we noticed CD rugs were having a moment. Classic albums and even video game decals reimagined as rugs were everywhere, especially in millennial interiors. We started to look at the CD rug as an evolution of the teenage bedroom poster. "
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "blockquote"
+    },
+    {
+      "_key": "909aea0b980e",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "6c60637efe2a",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "8ba89347812f",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "4af600b31b2b",
+          "_type": "span",
+          "marks": [],
+          "text": "From that insight, the trend began to take a new form. These rugs are a stamp of one's inspiration, a mark of one's lived experience and a way to make any house feel more like home. The rugs reimagined some of a generation's most iconic LPs, turning them into physical portals into the influences behind the person. There was one problem, though: there were none for the great UK artists. So we decided to make them ourselves. What started as a product ad for the rugs evolved into a meditation on youth in London. A retracing of the steps to the time when many were figuring out the size of their boots."
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "be858e846b23",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "49302d74c69b",
+          "_type": "span",
+          "marks": [],
+          "text": "This was made possible with help from Kickers, who supported our vision and provided us with product to build a world that felt authentic to the time."
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "73859ad9337a",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "12eb583e57b0",
+          "_type": "span",
+          "marks": [],
+          "text": "We might just sell them again, wallets at the ready. "
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "d25e0249768f",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "4a8ae8c8897b",
+          "_type": "span",
+          "marks": [],
+          "text": "\n"
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    }
+  ],
+  "date": "2022-02-22",
+  "description": "Home Sweet Home, a Y2K-inspired brand and product campaign for Kickers by House Captain.",
+  "image": {
+    "asset": {
+      "_ref": "image-8288642ad6483f8a5cf463b5c42ace15901baaef-1943x2085-jpg",
+      "_type": "reference",
+      "url": "https://cdn.sanity.io/images/r11w86qm/production/8288642ad6483f8a5cf463b5c42ace15901baaef-1943x2085.jpg"
+    },
+    "url": "https://cdn.sanity.io/images/r11w86qm/production/8288642ad6483f8a5cf463b5c42ace15901baaef-1943x2085.jpg"
+  },
+  "intro": "Y2K is back. A little trip down memory lane. Home is where the start is.",
+  "name": "Home Sweet Home",
+  "next": {
+    "image": {
+      "alt": null,
+      "asset": {
+        "aspectRatio": 0.7717842323651453,
+        "url": "https://cdn.sanity.io/images/r11w86qm/production/2603b61e59a249aa1526c0eeb9bdde98e9f13417-1116x1446.png"
+      }
+    },
+    "name": "The Business of Distance",
+    "slug": "RTE25"
+  },
+  "nextProject": null,
+  "seoImage": null,
+  "services": [
+    "Brand Campaign",
+    "Product Campaign"
+  ],
+  "slug": "home-sweet-home"
+}
