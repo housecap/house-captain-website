@@ -22,13 +22,18 @@ export default function Header({
   }
 
   const { isScrolled, arrowLabel, onArrowClick } = scroll;
+  const isInactive = !isScrolled || title.trim() === "";
 
   return (
-    <header 
-    className={[
-      "header",
-      isScrolled && "header--scrolled",
-    ].filter(Boolean).join(" ")}>
+    <header
+      className={[
+        "header",
+        isScrolled && "header--scrolled",
+        isInactive && "header--inactive",
+      ]
+        .filter(Boolean)
+        .join(" ")}
+    >
       <button
         className="header__button header__plus"
         type="button"
