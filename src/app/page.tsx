@@ -51,45 +51,55 @@ const projects = [
 
 export default function Home() {
   return (
-    <main className="home">
-      <span className="intro">
-        <IntroLogo />
-        <h1
-          className="intro-text"
-          aria-label="Welcome to House Captain. A London-based strategy studio. We fuse cultural insight, research and storytelling to help unlock your brand brain's missing pieces."
-        >
-          <span className="text" aria-hidden="true">
-            Welcome to House Captain. A London-based strategy studio. We fuse
-            cultural insight, research and storytelling to help unlock your brand
-            brain&apos;s missing pieces.
-          </span>
-        </h1>
-      </span>
-      <ul className="projects" id="scroll-target" aria-label="Projects">
-        {projects.map((project) => (
-          <li key={project.href}>
-            <Link href={project.href} className="project project--ready">
-              <h2 className="project-title">
-                <span>{project.title}</span>
-              </h2>
-              <div className="project-image">
-                <div className="image">
-                  <img
-                    className="image-src"
-                    src={project.src}
-                    alt=""
-                  />
+    <>
+      <main className="home">
+        <span className="intro">
+          <IntroLogo />
+          <h1
+            className="intro-text"
+            aria-label="Welcome to House Captain. A London-based strategy studio. We fuse cultural insight, research and storytelling to help unlock your brand brain's missing pieces."
+          >
+            <span className="text" aria-hidden="true">
+              Welcome to House Captain. A London-based strategy studio. We fuse
+              cultural insight, research and storytelling to help unlock your brand
+              brain's missing pieces.
+            </span>
+          </h1>
+        </span>
+        <ul className="projects" id="scroll-target" aria-label="Projects">
+          {projects.map((project) => (
+            <li key={project.href}>
+              <Link href={project.href} className="project project--ready">
+                <h2 className="project-title">
+                  <span>{project.title}</span>
+                </h2>
+                <div className="project-image">
+                  <div className="image">
+                    <img
+                      className="image-src"
+                      src={project.src}
+                      alt=""
+                    />
+                  </div>
                 </div>
-              </div>
-            </Link>
+              </Link>
+            </li>
+          ))}
+          <li>
+            <span className="dummy">
+              <h3>Coming soon</h3>
+            </span>
           </li>
-        ))}
-        <li>
-          <span className="dummy">
-            <h3>Coming soon</h3>
+        </ul>
+      </main>
+      <aside className="blog-cta">
+        <Link href="/logbook">
+          <span className="title">Logbook</span>
+          <span className="arrow" aria-hidden="true">
+            →
           </span>
-        </li>
-      </ul>
-    </main>
+        </Link>
+      </aside>
+    </>
   );
 }
