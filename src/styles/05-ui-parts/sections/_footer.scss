@@ -1,120 +1,122 @@
 @use "../../01-settings/spacing";
 @use "../../01-settings/typography";
 
-.footer-links {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
 
-  @media screen and (min-width: 900px) {
-    grid-template-columns: 50% repeat(auto-fit, minmax(0, 1fr));
-  }
-}
+.footer {
+  &-links {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
 
-.footer-link {
-  display: flex;
-  font-family: typography.$font-fkr;
-  text-decoration: none;
-  font-size: 1.35rem;
-  text-align: center;
-  justify-content: center;
-  letter-spacing: 0.05em;
-  width: 100%;
-  border-radius: 2rem;
-  border: solid #{spacing.$brd-w} var(--color-fg);
-  padding: spacing.$spc-s;
-  margin-bottom: calc(#{spacing.$brd-w} * -1);
-  -webkit-tap-highlight-color: transparent;
-  transition: 0.5s filter;
-
-  span.full {
-    display: none;
+    @media screen and (min-width: 900px) {
+      grid-template-columns: 50% repeat(auto-fit, minmax(0, 1fr));
+    }
   }
 
-  @media screen and (min-width: 900px) {
-    span.short {
+  &-link {
+    display: flex;
+    font-family: typography.$font-fkr;
+    font-size: 1.35rem;
+    text-align: center;
+    justify-content: center;
+    letter-spacing: 0.05em;
+    width: 100%;
+    border-radius: 2rem;
+    border: solid #{spacing.$brd-w} var(--color-fg);
+    padding: spacing.$spc-s;
+    margin-bottom: calc(#{spacing.$brd-w} * -1);
+    -webkit-tap-highlight-color: transparent;
+    transition: 0.5s filter;
+
+    span.full {
       display: none;
     }
 
-    span.full {
-      display: flex;
-    }
-  }
+    @media screen and (min-width: 900px) {
+      span.short {
+        display: none;
+      }
 
-  &:hover,
-  &:active,
-  &:focus-visible {
-    background: var(--color-fg);
-    color: var(--color-bg);
-    transition-duration: 0.15s;
-  }
-
-  &:focus-visible {
-    outline: none;
-  }
-
-  &:hover {
-    filter: blur(2px);
-  }
-
-  &:active {
-    filter: blur(4px);
-  }
-}
-
-.footer-meta {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-end;
-  padding: spacing.$spc;
-  border: solid #{spacing.$brd-w} var(--color-fg);
-  border-radius: 1.75rem;
-  font-size: 0.75em;
-  font-family: typography.$font-aus-con-bold;
-
-  @media screen and (min-width: 1200px) {
-    padding-right: spacing.$spc-l;
-  }
-
-  a {
-    -webkit-tap-highlight-color: transparent;
-  }
-
-  p {
-    max-width: clamp(9rem, 60%, 46ch);
-    white-space: pre-line;
-  }
-
-  .logo {
-    width: 3.25rem;
-    height: 3.25rem;
-
-    svg {
-      width: 100%;
-      height: auto;
-      transition: 0.15s transform;
-
-      path {
-        fill: transparent;
-        stroke: currentColor;
-        stroke-linecap: round;
-        stroke-width: 12;
-        transition:
-          0.5s stroke-width,
-          0.7s filter;
+      span.full {
+        display: flex;
       }
     }
 
-    &:hover svg path {
-      fill: var(--color-fg);
-      filter: blur(8px);
+    &:hover,
+    &:active,
+    &:focus-visible {
+      background: var(--color-fg);
+      color: var(--color-bg);
+      transition-duration: 0.15s;
     }
 
-    &:active svg {
-      transform: scale(0.95);
+    &:focus-visible {
+      outline: none;
+    }
 
-      path {
+    &:hover {
+      filter: blur(2px);
+    }
+
+    &:active {
+      filter: blur(4px);
+    }
+  }
+
+  &-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    padding: spacing.$spc;
+    border: solid #{spacing.$brd-w} var(--color-fg);
+    border-radius: 1.75rem;
+    font-size: 0.75em;
+    font-family: typography.$font-aus-con-bold;
+
+    @media screen and (min-width: 1200px) {
+      padding-right: spacing.$spc-l;
+    }
+
+    a {
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    p {
+      max-width: clamp(9rem, 60%, 46ch);
+      white-space: pre-line;
+    }
+
+    .logo {
+      width: 3.25rem;
+      height: 3.25rem;
+
+      svg {
+        width: 100%;
+        height: auto;
+        transition: 0.15s transform;
+
+        path {
+          fill: transparent;
+          stroke: currentColor;
+          stroke-linecap: round;
+          stroke-width: 12;
+          transition:
+            0.5s stroke-width,
+            0.7s filter;
+        }
+      }
+
+      &:hover svg path {
+        fill: var(--color-fg);
         filter: blur(8px);
-        transition-duration: 0.15s;
+      }
+
+      &:active svg {
+        transform: scale(0.95);
+
+        path {
+          filter: blur(8px);
+          transition-duration: 0.15s;
+        }
       }
     }
   }

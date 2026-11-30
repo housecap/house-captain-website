@@ -53,7 +53,7 @@ export default function Home() {
   return (
     <>
       <main className="home">
-        <span className="intro">
+        <div className="intro">
           <IntroLogo />
           <h1
             className="intro-text"
@@ -65,7 +65,7 @@ export default function Home() {
               brain's missing pieces.
             </span>
           </h1>
-        </span>
+        </div>
         <ul className="projects" id="scroll-target" aria-label="Projects">
           {projects.map((project) => (
             <li key={project.href}>
