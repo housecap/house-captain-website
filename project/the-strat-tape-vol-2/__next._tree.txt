@@ -1,0 +1,6 @@
+:HL["/house-captain-website/_next/static/chunks/1r3ca82oz90ec.css","style"]
+:HL["https://cdn.sanity.io/images/r11w86qm/production/2603b61e59a249aa1526c0eeb9bdde98e9f13417-1116x1446.png","image"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"the-strat-tape-vol-2","s":[]},"h":65632,"c":"$Q3"}]]
+1:[["children",{"s":"project","h":131136,"c":"$Q2"}]]
+0:{"b":"cEYsBYBHsAM_lOu2G4hEp","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}

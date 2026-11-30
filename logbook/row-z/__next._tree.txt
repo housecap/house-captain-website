@@ -1,0 +1,6 @@
+:HL["/house-captain-website/_next/static/chunks/1r3ca82oz90ec.css","style"]
+:HL["https://cdn.sanity.io/images/r11w86qm/production/366929fbdb330f57eb4372fafafca5a601cbb0ca-1080x1440.jpg","image"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"row-z","s":[]},"h":65632,"c":"$Q3"}]]
+1:[["children",{"s":"logbook","h":131136,"c":"$Q2"}]]
+0:{"b":"cEYsBYBHsAM_lOu2G4hEp","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}

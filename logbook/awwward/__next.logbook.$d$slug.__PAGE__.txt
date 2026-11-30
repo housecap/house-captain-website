@@ -1,0 +1,35 @@
+2:"$Sreact.fragment"
+3:"/house-captain-website/_next/static/chunks/3qfy96eoyh-ek.js"
+4:"/house-captain-website/_next/static/chunks/2_rve69r9ueud.js"
+5:I[39756,["$3","$4"],"default"]
+6:I[37457,["$3","$4"],"default"]
+12:"ViewportBoundary"
+13:I[97367,["$3","$4"],"$12"]
+14:"MetadataBoundary"
+15:I[97367,["$3","$4"],"$14"]
+16:"$Sreact.suspense"
+:HL["https://cdn.sanity.io/images/r11w86qm/production/8f7684e86a2f6f08fbb72e821919c21c7086b945-400x400.png","image"]
+:HL["https://cdn.sanity.io/images/r11w86qm/production/e223c73c5b795629ce97eebd8d8f6018386149ec-1179x1749.jpg","image"]
+8:X
+8:C
+9:X
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","main",null,{"className":"logbook-single","children":[["$","div",null,{"className":"image","children":["$","div",null,{"className":"image image--ready image--hasAspect","style":{"--ratio":1},"children":["$","img",null,{"className":"image-src","src":"https://cdn.sanity.io/images/r11w86qm/production/8f7684e86a2f6f08fbb72e821919c21c7086b945-400x400.png","alt":""}]}]}],["$","div",null,{"className":"info","id":"scroll-target","children":["$","div",null,{"className":"info-content","children":[["$","h1",null,{"className":"info-title","children":"House Captain won an Awwward!"}],["$","div",null,{"className":"info-meta","children":[["$","p",null,{"children":"2023-08-30"}],["$","p",null,{"children":"HC!"}]]}]]}]}],["$","div",null,{"className":"content","children":[[["$","p","f6edecc75a3f",{"className":"intro hasPadding","children":[["$","span","f24525adda30",{"children":"To the first of many. "}],["$","span","ab362fe47690",{"children":["$","a",null,{"href":"https://www.awwwards.com/sites/house-captain","target":"_blank","rel":"noreferrer","children":"Our superb site, built by the talented folk over at noko, got featured on the Awwwards homepage "}]}],["$","span","0bf1fb1b3a5e",{"children":"across Instagram (200k+ followers), LinkedIn (200k+ followers) and, of course, the gazillions of design enthusiasts who frequent Awwwards.com. Then, on 23 August, they gave us an Honorable Mention for our site's epic build."}]]}],["$","div","6e6939f39b18",{"className":"image image--ready","children":["$","img",null,{"className":"image-src","src":"https://cdn.sanity.io/images/r11w86qm/production/e223c73c5b795629ce97eebd8d8f6018386149ec-1179x1749.jpg","alt":""}]}],["$","p","d66b55c355d2",{"className":"intro hasPadding","children":[["$","span","5252fa9ad5df",{"children":"An honor to be honoured, your honor. - Hank Logan"}]]}],["$","p","4a04b80a3f78",{"className":"hasPadding","children":[["$","span","38123883285d",{"children":"\nOur site was built to be minimal and ultra-lightweight in form, but heavy on interactivity and playfulness in function, from the dynamic theming and blur-based transitions to the ‘choose your house’ theme button, which lets users choose the colours they experience our site in. It’s also a very green website, by design. Things only load when needed, and in those instances the content automatically preloads. Sustainability is very important to us, and we look to honour that with every touchpoint of our brand, even the unexpected ones."}]]}],["$","p","6d1ffeb1e472",{"className":"hasPadding","children":[["$","span","0849087606bf0",{"children":"At the heart of House Captain is purposeful play. ‘Cause it makes us all better. And it’s good for us, too. German philosopher Friedrich Schiller knew this way back in 1795, explaining that “"}],["$","span","0849087606bf1",{"children":["$","a",null,{"href":"https://futurice.com/blog/playful-design","target":"_blank","rel":"noreferrer","children":"we only fulfil our potential as human beings when we play”"}]}],["$","span","0849087606bf2",{"children":". Knowing that playful products and experiences are better at engaging users/clients/customers/everybody, our defining principle throughout the site build was a playful design approach."}]]}],["$","p","daecdc9bfe96",{"className":"hasPadding","children":[["$","span","14f8e3a0fd100",{"children":"Because play is built into the strategic approach to our work. It isn’t an option, or a last-minute solution to an incoming client meeting for a brief that ‘logic’ (oxymoron, much?) is failing to crack. Play is part of the logic. It’s a problem-solving tool. We believe that when you balance play with rigour, you land at conclusions that are based on insight with unique and expansive storytelling potential."}]]}],null,"$Ld",null,null],"$Le"]}]]}],["$Lf"],"$L10"]}],"p":"$@11","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"slug","t":"d","k":"awwward","s":[]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+1:[["children",{"s":"logbook","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#BC3731"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":[]}]}],null]}],null]}],"p":"$@17","v":null,"s":"$9"}},"a":"$@18","u":"$@19","b":"cEYsBYBHsAM_lOu2G4hEp"}
+1a:"/house-captain-website/_next/static/chunks/1mc8hb8d51_f1.js"
+1b:I[22016,["$3","$4","$1a"],""]
+1c:I[97367,["$3","$4"],"OutletBoundary"]
+d:["$","p","4dc97b149b8c",{"className":"hasPadding","children":[["$","span","b2ad009328e7",{"children":"Our website is a reflection of our why and our how. Big shout to the team at "}],["$","span","2fa2ee96b168",{"children":["$","a",null,{"href":"https://www.awwwards.com/sites/house-captain","target":"_blank","rel":"noreferrer","children":"Awwwards"}]}],["$","span","c72618d8b02a",{"children":" for the love. We're only getting started. "}]]}]
+e:["$","$L1b",null,{"href":"/logbook","className":"entry-link","children":[["$","span",null,{"className":"arrow","aria-hidden":"true","children":"←"}],["$","span",null,{"className":"text","children":"Read another post"}]]}]
+f:["$","script","script-0",{"src":"/house-captain-website/_next/static/chunks/1mc8hb8d51_f1.js","async":true}]
+10:["$","$L1c",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@1d"}]}]
+19:true
+9:300
+1d:null
+9:C
+18:0
+b:"$undefined"
+7:"$undefined"
+17:"$undefined"
+11:"$undefined"

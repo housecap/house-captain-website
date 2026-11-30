@@ -1,0 +1,6 @@
+:HL["/house-captain-website/_next/static/chunks/1r3ca82oz90ec.css","style"]
+:HL["https://cdn.sanity.io/images/r11w86qm/production/76210074c8c87b1310458676abcbe1b736df5ff6-1500x1900.jpg","image"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"a-few-cheeky-bets-on-2024","s":[]},"h":65632,"c":"$Q3"}]]
+1:[["children",{"s":"logbook","h":131136,"c":"$Q2"}]]
+0:{"b":"cEYsBYBHsAM_lOu2G4hEp","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
