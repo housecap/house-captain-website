@@ -91,21 +91,153 @@ main.logbook-single {
     }
   }
 
-  /* —— Hero image + content column (page grid) —— */
-
-  & > .image {
-    @media screen and (min-width: 900px) {
-      grid-area: scroll;
-      grid-column: 2 / span 1;
-      grid-row: 1 / span 1;
-    }
-  }
+  /* —— Content column (page grid) —— */
 
   .content {
     @media screen and (min-width: 900px) {
       grid-column: 2 / span 1;
       grid-row: 2;
       padding-bottom: 1em;
+    }
+  }
+
+  .duo {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  /* —— Video (from Content-3a9bf0c6.css, native video variant) —— */
+
+  .video {
+    display: flex;
+    position: relative;
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: auto;
+    overflow: hidden;
+    border-radius: spacing.$brd-r;
+    background: var(--color-fg);
+    transition: 0.5s 0.5s background-color;
+    -webkit-transform: translateZ(0);
+    -webkit-mask-image: -webkit-radial-gradient(circle, white 100%, black 100%);
+  }
+
+  .video-cover {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    opacity: 1;
+    pointer-events: none;
+    transform: scale(1);
+    transition:
+      filter 0.15s,
+      0.5s transform cubic-bezier(0, 0.79, 0.27, 1);
+
+    &::after {
+      content: "";
+      display: block;
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      -webkit-backdrop-filter: var(--filter);
+      backdrop-filter: var(--filter);
+      opacity: 1;
+      transition: -webkit-backdrop-filter 0.15s, backdrop-filter 0.15s, opacity 0.15s;
+    }
+  }
+
+  .video-src,
+  .video-play {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  video.video-src {
+    object-fit: contain;
+    object-position: center;
+  }
+
+  .video-play {
+    appearance: none;
+    border: none;
+    background: transparent;
+    box-shadow: none;
+    -webkit-tap-highlight-color: transparent;
+
+    svg {
+      width: 3.5em;
+      height: 3.5em;
+      transform: scale(1);
+      transition: 0.15s 0.05s transform;
+
+      path {
+        fill: currentColor;
+        transition: 0.15s fill;
+      }
+    }
+  }
+
+  .video--ready {
+    background: transparent;
+
+    .video-src,
+    .video-cover {
+      opacity: 1;
+    }
+
+    .video-cover::after {
+      opacity: 0 !important;
+      transition-duration: 0.75s;
+      transition-delay: 0.25s;
+    }
+
+    &:hover {
+      .video-cover {
+        filter: var(--filter);
+        transform: scale(1.05);
+      }
+
+      .video-play svg {
+        transform: scale(1.15);
+
+        path {
+          fill: var(--color-hl);
+        }
+      }
+    }
+
+    &:active {
+      .video-cover {
+        transform: scale(1.025);
+      }
+
+      .video-play svg {
+        transform: scale(1.05);
+
+        path {
+          fill: var(--color-fg);
+        }
+      }
+    }
+  }
+
+  .video--started .video-cover {
+    opacity: 0;
+  }
+
+  .video--playing .video-play {
+    display: none;
+  }
+
+  @media screen and (min-width: 900px) {
+    .video-play svg {
+      width: 5em;
+      height: 5em;
     }
   }
 
@@ -304,10 +436,41 @@ main.logbook-single {
       transition-delay: 0.25s;
     }
   }
+
+  /* Outer .image is a layout shell only (must follow .image rules to win cascade). */
+
+  & > .image {
+    display: block;
+    position: relative;
+    flex: none;
+    width: 100%;
+    height: auto;
+    overflow: visible;
+    border-radius: 0;
+    background: transparent;
+    aspect-ratio: unset;
+    -webkit-mask-image: none;
+    mask-image: none;
+    transition: none;
+
+    @media screen and (min-width: 900px) {
+      grid-area: scroll;
+      grid-column: 2 / span 1;
+      grid-row: 1 / span 1;
+    }
+  }
 }
 
 .theme-yellow main.logbook-single {
   .content p {
     color: var(--color-fg);
+  }
+
+  .video-play svg path {
+    fill: var(--color-bg);
+  }
+
+  .video--ready:active .video-play svg path {
+    fill: var(--color-bg);
   }
 }
