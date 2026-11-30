@@ -1,0 +1,766 @@
+{
+  "author": "HC!",
+  "content": [
+    {
+      "_key": "70d035dd8c16",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "c2a38116ca26",
+          "_type": "span",
+          "marks": [],
+          "text": "The Strat Tape Vol.1 is our very first insights report. It's 100% grass-fed cultural insight and consumer analysis.  "
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "blockquote"
+    },
+    {
+      "_key": "060dce016850",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "393b371a18f7",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "f80d95969db0",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "b6b9a42f4b11",
+          "_type": "span",
+          "marks": [
+            "strong",
+            "f38f5b11519a"
+          ],
+          "text": "Secure your free copy here"
+        },
+        {
+          "_key": "8858f431d63e",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": ". "
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "f38f5b11519a",
+          "_type": "link",
+          "href": "https://www.dropbox.com/scl/fi/ltsgfbepgpjy966twxpzo/TheStratTape_Vol1.pdf?rlkey=d8vxhwyi6tzug4x22wfoct75p&dl=0"
+        }
+      ],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "64cbd27d72b4",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "ae60788d88a7",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "a79d813e0877",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "b55960ea3124",
+          "_type": "span",
+          "marks": [],
+          "text": "In the report, we span the whole consumer landscape, plucking it apart through our lens of inventive authenticity to unearth insights that can produce the winning cultural thought dish of the day. For House Captain, strategy is the key architecture from which you can then build intelligent, culturally relevant and inspiring work. \n\nThe studio was founded on that belief, tired of rudderless briefs from clients who prioritised what the work looked like before the idea. At the heart of any good idea is an insight. A reason to believe. A reason to act. An interesting set of consumer and market behaviours to build briefs and work from, or to reconceptualise altogether. Across Vol.1's eight sections, we cover: "
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "7a5d8b82a848",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "2026ff2fe101",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "0936ff2a6dac",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "7d09a7751660",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Section_02: The Splintered Consumer"
+        },
+        {
+          "_key": "8c50a5d5c55d",
+          "_type": "span",
+          "marks": [],
+          "text": " (Consumer behaviour analysis & Gen Z consumer behaviour insights)"
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "a7f6da896dec",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "8afdb53bf618",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "f0df3a42296a",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "f01ee4e14e95",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Section_03: The Throne Is Free, So Take Free Throws"
+        },
+        {
+          "_key": "db6356d3a53b",
+          "_type": "span",
+          "marks": [],
+          "text": " (Challenger brand & product insight)"
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "0fac199d3c1b",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "d9e95fef3840",
+          "_type": "span",
+          "marks": [],
+          "text": "\n"
+        },
+        {
+          "_key": "2cff1b4a1486",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Section_04: Customer Experience Is A Cheat Code"
+        },
+        {
+          "_key": "8329cb9b3840",
+          "_type": "span",
+          "marks": [],
+          "text": " (CX analysis & Gen Z culture marketing insights)"
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "59d90240c608",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "b9544f1bddf0",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "a1f433d66f1d",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "86f0b8a122c7",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Section_05: Hard Seltzers: The Tonic To Our Times? "
+        },
+        {
+          "_key": "14c0c04df327",
+          "_type": "span",
+          "marks": [],
+          "text": "(Product-led market analysis & consumer insights)"
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "1a3767c61811",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "7ee428a37a55",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "a143d4602172",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "fb39003f6301",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Section_06: The Megaphone vs The AirPod "
+        },
+        {
+          "_key": "20b2af1b3a4a",
+          "_type": "span",
+          "marks": [],
+          "text": "(Comparative marketing/consumer analysis)"
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "1be9659acdd8",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "b6cfa9bf461c",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "b549406c84b1",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "4269445ed466",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Section_07: Brand-supported communities are the next phase in collaborative culture "
+        },
+        {
+          "_key": "d1d5ec827d14",
+          "_type": "span",
+          "marks": [],
+          "text": "(Market & consumer insight)"
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "678e8c6f8148",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "a08bc174d361",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "1c3c2a17c99d",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "316e136ae9ce",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Section_08: Physical Space is the new sneaker drop "
+        },
+        {
+          "_key": "c3653cada2dc",
+          "_type": "span",
+          "marks": [],
+          "text": "(Market insight & trend forecasting)"
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "29b7c8f93199",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "4f711030f891",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "4f0721069e91",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "a05e0edc3497",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Section_09: The emergence of the women’s sneaker space is driving innovation across the industry "
+        },
+        {
+          "_key": "a3216f057a57",
+          "_type": "span",
+          "marks": [],
+          "text": "(Market insight & trend forecasting)"
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "4841301b5bac",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "9e8d25193142",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "25be97d9f7b0",
+      "_type": "image",
+      "aspectRatio": null,
+      "asset": {
+        "_ref": "image-eba96e3b8383ed81961d720f290328171c077c9e-600x600-gif",
+        "_type": "reference",
+        "url": "https://cdn.sanity.io/images/r11w86qm/production/eba96e3b8383ed81961d720f290328171c077c9e-600x600.gif"
+      },
+      "srcMp4": null,
+      "srcWebm": null
+    },
+    {
+      "_key": "c37e0a650e2c",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "35bbb9ac2237",
+          "_type": "span",
+          "marks": [],
+          "text": "It's a deep dive into the contemporary cultural and commercial landscape of 2023, using both macro and micro lenses, developed through ethnographic and market research methods, then contextualised by commercial and, in some cases, academic sources."
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "4976a8fef211",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "517b9d93d938",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "b6c636f7a44d",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "3c0b5bc929f0",
+          "_type": "span",
+          "marks": [],
+          "text": "It's a lot more fun than that sounds, though. Vol.1 is designed to spin the idea of what market research or consumer analysis can look and read like. We took inspiration from the works of Richard Turley, Bloomberg Businessweek and OG FADER Magazine editorial design. It's visually subversive, irreverent and witty. In typical House Captain fashion. "
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "24b1347553e4",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "3ffc7097cece",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "42107b26defe",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "0059a3f9d1ac",
+          "_type": "span",
+          "marks": [],
+          "text": "It's like a Hot Wheels car with a Bugatti Veyron SuperSport engine. "
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "adc0b6099144",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "ce3d4d5a2ee2",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "7ad6a8137bd9",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "8403138336ed0",
+          "_type": "span",
+          "marks": [],
+          "text": "The Strat Tape Vol.1 is a first look at how we, as a studio, view the consumer landscape and analyse consumers, brands, products, people and the whole confluence of things that make up the world we create for and create from. We're super excited to share it with you. Please be sure to credit House Captain if you, your brand or your agency use any of our insights!"
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "5be0540b5ce1",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "38d958b6c04f",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "23c84644b53f",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "feae5ad44b56",
+          "_type": "span",
+          "marks": [],
+          "text": "100% pure, grass-fed cultural insight and consumer analysis. The adage is wrong: pigs don't fly, cows do. "
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "661c910740d9",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "6e6597b25292",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "0f28c20c57ec",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "03cfa6a5ba86",
+          "_type": "span",
+          "marks": [
+            "strong",
+            "98042fad539e"
+          ],
+          "text": "Secure your free copy here"
+        },
+        {
+          "_key": "230f26a3dc43",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "98042fad539e",
+          "_type": "link",
+          "href": "https://www.dropbox.com/scl/fi/ltsgfbepgpjy966twxpzo/TheStratTape_Vol1.pdf?rlkey=d8vxhwyi6tzug4x22wfoct75p&dl=0"
+        }
+      ],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "73e5babc4863",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "d13918cc7bf1",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "e54f2bb6565a",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "3675b75cedd5",
+          "_type": "span",
+          "marks": [],
+          "text": "⚠️ The report is best experienced on a desktop or tablet. ⚠️\n\n\n 🐄🌱🐄🌱🐄🌱🐄🌱🐄🌱🐄🌱🐄🌱🐄🌱🐄🌱🐄🌱🐄🌱🐄🌱🐄🌱🐄🌱🐄🌱"
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "25bff11a0f28",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "189ec0ef5ef8",
+          "_type": "span",
+          "marks": [],
+          "text": "\n"
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "3823c2655a41",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "e9217f424b0e",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "14357d447b34",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "6ea9c6e5248f",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    }
+  ],
+  "date": "2023-11-06",
+  "description": "A strategic report featuring macro and micro consumer trends, Gen Z consumer insight, cultural insight and market analysis from 2023. ",
+  "image": {
+    "alt": null,
+    "aspectRatio": 0.7366666666666667,
+    "asset": {
+      "_ref": "image-1236873626ac9d70524787a352b14e5333178d49-1326x1800-jpg",
+      "_type": "reference",
+      "url": "https://cdn.sanity.io/images/r11w86qm/production/1236873626ac9d70524787a352b14e5333178d49-1326x1800.jpg"
+    },
+    "url": "https://cdn.sanity.io/images/r11w86qm/production/1236873626ac9d70524787a352b14e5333178d49-1326x1800.jpg"
+  },
+  "intro": "House Captain's very first insights report. Happy birthday, report.",
+  "seoImage": null,
+  "title": "The Strat Tape Vol.1 by House Captain",
+  "slug": "strattape"
+}

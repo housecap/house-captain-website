@@ -1,0 +1,125 @@
+{
+  "author": "HC!",
+  "content": [
+    {
+      "_key": "6db6879a4433",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "515b449490710",
+          "_type": "span",
+          "marks": [],
+          "text": "We're excited to introduce Civic Discourse, one of our new community pillars for House Captain.\n\nFeaturing monthly, expansive, additive events and activations, Civic Discourse reflects how House Captain practically approaches the world. It acts like a monthly school trip for creatives, thinkers and those interested in being inspired and challenged. We're presenting a collision of places, mediums and people, to create symmetries and breakthroughs through sight, sound and space as a community. \n\nFor some months, the idea for Civic Discourse has been bubbling. We have been trying to identify how we want to present our ideas to the community and beyond. \n\nA discourse presents a flat structure: it's simply about participation. No aesthetic agendas, no clout, no metrics, no surface-level posturing. Civic Discourse is about fostering spaces for the community to learn, linger, vibe out and ask questions about the world around us. As we begin a new chapter for the studio, we wanted to launch something that felt true to House Captain's core mission, and this is it. \n"
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "90efb4647ece",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "c28e73e559ef",
+          "_type": "span",
+          "marks": [],
+          "text": "For early details on our launch discourse, "
+        },
+        {
+          "_key": "0c6edaa3ab2a",
+          "_type": "span",
+          "marks": [
+            "em"
+          ],
+          "text": "Discourse1"
+        },
+        {
+          "_key": "107c80cf7de3",
+          "_type": "span",
+          "marks": [],
+          "text": ", "
+        },
+        {
+          "_key": "aa0de1c163c6",
+          "_type": "span",
+          "marks": [
+            "76c7a6efe98d"
+          ],
+          "text": "join our mailing list here."
+        },
+        {
+          "_key": "946d1cb27b2c",
+          "_type": "span",
+          "marks": [],
+          "text": "\n"
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "76c7a6efe98d",
+          "_type": "link",
+          "href": "https://tally.so/r/mZZJJe"
+        }
+      ],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "00d1a57214d7",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "33023d3dfa14",
+          "_type": "span",
+          "marks": [],
+          "text": "Otherwise, stay tuned. It's gonna get lively! ©️🏴‍☠️"
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "0a1ee3764219",
+      "_type": "image",
+      "aspectRatio": null,
+      "asset": {
+        "_ref": "image-49b716a21ffb50dc9b33c691ad39f2dbd985fc8a-2400x2400-png",
+        "_type": "reference",
+        "url": "https://cdn.sanity.io/images/r11w86qm/production/49b716a21ffb50dc9b33c691ad39f2dbd985fc8a-2400x2400.png"
+      },
+      "srcMp4": null,
+      "srcWebm": null
+    }
+  ],
+  "date": "2025-02-18",
+  "description": null,
+  "image": {
+    "alt": null,
+    "aspectRatio": 1,
+    "asset": {
+      "_ref": "image-956e660d8166b47dd7eb3e821150282ede862606-2400x2400-png",
+      "_type": "reference",
+      "url": "https://cdn.sanity.io/images/r11w86qm/production/956e660d8166b47dd7eb3e821150282ede862606-2400x2400.png"
+    },
+    "url": "https://cdn.sanity.io/images/r11w86qm/production/956e660d8166b47dd7eb3e821150282ede862606-2400x2400.png"
+  },
+  "intro": "🚨 We're mad excited to present our new community pillar, Civic Discourse 🚨\n\n\nCivic Discourse is a free, monthly series for the growing House Captain community. It features expansive, additive cultural events and activations. With an exclusive focus on the outdoors, Civic Discourse reflects how House Captains practically approach the world. It will act like a monthly school trip for creatives, thinkers, and those interested in being inspired and challenged. ",
+  "seoImage": {
+    "asset": {
+      "_ref": "image-2fb70f9386860540004ce16491695cd2167a5875-2400x2400-png",
+      "_type": "reference",
+      "url": "https://cdn.sanity.io/images/r11w86qm/production/2fb70f9386860540004ce16491695cd2167a5875-2400x2400.png"
+    },
+    "url": "https://cdn.sanity.io/images/r11w86qm/production/2fb70f9386860540004ce16491695cd2167a5875-2400x2400.png"
+  },
+  "title": "Introducing: Civic Discourse",
+  "slug": "civicdiscourse"
+}

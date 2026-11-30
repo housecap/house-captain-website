@@ -1,0 +1,246 @@
+{
+  "author": "HC!",
+  "content": [
+    {
+      "_key": "f6edecc75a3f",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "f24525adda30",
+          "_type": "span",
+          "marks": [],
+          "text": "To the first of many. "
+        },
+        {
+          "_key": "ab362fe47690",
+          "_type": "span",
+          "marks": [
+            "fdfaf26d9f7a"
+          ],
+          "text": "Our superb site, built by the talented folk over at noko, got featured on the Awwwards homepage "
+        },
+        {
+          "_key": "0bf1fb1b3a5e",
+          "_type": "span",
+          "marks": [],
+          "text": "across Instagram (200k+ followers), LinkedIn (200k+ followers) and, of course, the gazillions of design enthusiasts who frequent Awwwards.com. Then, on 23 August, they gave us an Honorable Mention for our site's epic build."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "fdfaf26d9f7a",
+          "_type": "link",
+          "href": "https://www.awwwards.com/sites/house-captain"
+        }
+      ],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "blockquote"
+    },
+    {
+      "_key": "6e6939f39b18",
+      "_type": "image",
+      "aspectRatio": null,
+      "asset": {
+        "_ref": "image-e223c73c5b795629ce97eebd8d8f6018386149ec-1179x1749-jpg",
+        "_type": "reference",
+        "url": "https://cdn.sanity.io/images/r11w86qm/production/e223c73c5b795629ce97eebd8d8f6018386149ec-1179x1749.jpg"
+      },
+      "srcMp4": null,
+      "srcWebm": null
+    },
+    {
+      "_key": "d66b55c355d2",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "5252fa9ad5df",
+          "_type": "span",
+          "marks": [],
+          "text": "An honor to be honoured, your honor. - Hank Logan"
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "blockquote"
+    },
+    {
+      "_key": "4a04b80a3f78",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "38123883285d",
+          "_type": "span",
+          "marks": [],
+          "text": "\nOur site was built to be minimal and ultra-lightweight in form, but heavy on interactivity and playfulness in function, from the dynamic theming and blur-based transitions to the ‘choose your house’ theme button, which lets users choose the colours they experience our site in. It’s also a very green website, by design. Things only load when needed, and in those instances the content automatically preloads. Sustainability is very important to us, and we look to honour that with every touchpoint of our brand, even the unexpected ones."
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "6d1ffeb1e472",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "0849087606bf0",
+          "_type": "span",
+          "marks": [],
+          "text": "At the heart of House Captain is purposeful play. ‘Cause it makes us all better. And it’s good for us, too. German philosopher Friedrich Schiller knew this way back in 1795, explaining that “"
+        },
+        {
+          "_key": "0849087606bf1",
+          "_type": "span",
+          "marks": [
+            "9caa7bb84c84"
+          ],
+          "text": "we only fulfil our potential as human beings when we play”"
+        },
+        {
+          "_key": "0849087606bf2",
+          "_type": "span",
+          "marks": [],
+          "text": ". Knowing that playful products and experiences are better at engaging users/clients/customers/everybody, our defining principle throughout the site build was a playful design approach."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "9caa7bb84c84",
+          "_type": "link",
+          "href": "https://futurice.com/blog/playful-design"
+        }
+      ],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "daecdc9bfe96",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "14f8e3a0fd100",
+          "_type": "span",
+          "marks": [],
+          "text": "Because play is built into the strategic approach to our work. It isn’t an option, or a last-minute solution to an incoming client meeting for a brief that ‘logic’ (oxymoron, much?) is failing to crack. Play is part of the logic. It’s a problem-solving tool. We believe that when you balance play with rigour, you land at conclusions that are based on insight with unique and expansive storytelling potential."
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "e4979bd3720d",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "acb23d98edd4",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "4dc97b149b8c",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "b2ad009328e7",
+          "_type": "span",
+          "marks": [],
+          "text": "Our website is a reflection of our why and our how. Big shout to the team at "
+        },
+        {
+          "_key": "2fa2ee96b168",
+          "_type": "span",
+          "marks": [
+            "11f354dd6ff3"
+          ],
+          "text": "Awwwards"
+        },
+        {
+          "_key": "c72618d8b02a",
+          "_type": "span",
+          "marks": [],
+          "text": " for the love. We're only getting started. "
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "11f354dd6ff3",
+          "_type": "link",
+          "href": "https://www.awwwards.com/sites/house-captain"
+        }
+      ],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "9ce5b844da4b",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "1ffb2e828229",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    },
+    {
+      "_key": "5d8abfc1bc3e",
+      "_type": "block",
+      "aspectRatio": null,
+      "children": [
+        {
+          "_key": "231112faf1e8",
+          "_type": "span",
+          "marks": [],
+          "text": ""
+        }
+      ],
+      "markDefs": [],
+      "srcMp4": null,
+      "srcWebm": null,
+      "style": "normal"
+    }
+  ],
+  "date": "2023-08-30",
+  "description": "House Captain wins an award for its excellent web design.",
+  "image": {
+    "alt": null,
+    "aspectRatio": 1,
+    "asset": {
+      "_ref": "image-8f7684e86a2f6f08fbb72e821919c21c7086b945-400x400-png",
+      "_type": "reference",
+      "url": "https://cdn.sanity.io/images/r11w86qm/production/8f7684e86a2f6f08fbb72e821919c21c7086b945-400x400.png"
+    },
+    "url": "https://cdn.sanity.io/images/r11w86qm/production/8f7684e86a2f6f08fbb72e821919c21c7086b945-400x400.png"
+  },
+  "intro": null,
+  "seoImage": null,
+  "title": "House Captain won an Awwward!",
+  "slug": "awwward"
+}
