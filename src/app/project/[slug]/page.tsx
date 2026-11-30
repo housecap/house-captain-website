@@ -1,4 +1,4 @@
-import ProjectVideo from "@/components/ProjectVideo";
+import { contentBlock } from "@/lib/entries-content";
 import { assetUrl, getProject, projectSlugs } from "@/lib/projects";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -7,111 +7,6 @@ export const dynamicParams = false;
 
 export function generateStaticParams() {
   return projectSlugs().map((slug) => ({ slug }));
-}
-
-function spans(children: any[] = [], markDefs: any[] = []) {
-  return children.map((child) => {
-    let node: React.ReactNode = child.text;
-
-    for (const mark of child.marks ?? []) {
-      if (mark === "strong") node = <strong>{node}</strong>;
-      else if (mark === "em") node = <em>{node}</em>;
-      else if (mark === "strike-through") node = <s>{node}</s>;
-      else {
-        const def = markDefs.find((item) => item._key === mark);
-        if (def?._type === "link" && def.href) {
-          node = (
-            <a href={def.href} target="_blank" rel="noreferrer">
-              {node}
-            </a>
-          );
-        }
-      }
-    }
-
-    return <span key={child._key}>{node}</span>;
-  });
-}
-
-function block(item: any) {
-  if (item._type === "block") {
-    const text = (item.children ?? []).map((c: any) => c.text).join("").trim();
-    if (!text) return null;
-    const className =
-      item.style === "blockquote" ? "intro hasPadding" : "hasPadding";
-    return (
-      <p key={item._key} className={className}>
-        {spans(item.children, item.markDefs)}
-      </p>
-    );
-  }
-
-  if (item._type === "blockVideo" && item.srcMp4) {
-    const poster = assetUrl(item.cover?.asset);
-    if (!poster) return null;
-    return (
-      <ProjectVideo
-        key={item._key}
-        src={item.srcMp4}
-        poster={poster}
-        ratio={item.aspectRatio ?? 16 / 9}
-      />
-    );
-  }
-
-  if (item._type === "blockVideoEmbed" && item.url) {
-    const match = /vimeo\.com\/(?:video\/)?(\d+)/i.exec(item.url);
-    const ratio = item.aspectRatio ?? 16 / 9;
-    if (!match) return null;
-    return (
-      <div
-        key={item._key}
-        className="video video--ready video--embed"
-        style={{ "--ratio": ratio }}
-      >
-        <div
-          className="image image--ready image--hasAspect"
-          style={{ "--ratio": ratio }}
-        >
-          <iframe
-            className="image-src"
-            src={`https://player.vimeo.com/video/${match[1]}`}
-            title={item.alt ?? "Project video"}
-            allow="autoplay; fullscreen; picture-in-picture"
-            allowFullScreen
-          />
-        </div>
-      </div>
-    );
-  }
-
-  if (item._type === "image") {
-    const src = assetUrl(item.asset);
-    if (!src) return null;
-    return (
-      <div key={item._key} className="image image--ready">
-        <img className="image-src" src={src} alt="" />
-      </div>
-    );
-  }
-
-  if (item._type === "blockDuoImage") {
-    return (
-      <div key={item._key} className="duo">
-        {(item.source ?? []).map((entry: any) => {
-          const src = assetUrl(entry.source?.asset);
-          if (!src) return null;
-          return (
-            <div key={entry._key} className="image image--ready">
-              <img className="image-src" src={src} alt="" />
-            </div>
-          );
-        })}
-      </div>
-    );
-  }
-
-  return null;
 }
 
 export default async function ProjectPage({
@@ -143,7 +38,7 @@ export default async function ProjectPage({
         </div>
 
         <div className="content" id="scroll-target">
-          {(project.content ?? []).map(block)}
+          {(project.content ?? []).map(contentBlock)}
 
           <dl className="content-footer">
             <dt>Client</dt>
