@@ -52,6 +52,7 @@ It’s important not to output any CSS in the first 2 layers.
 @use '05-ui-parts/pages/home';
 @use '05-ui-parts/pages/about';
 @use '05-ui-parts/pages/logbook';
+@use '05-ui-parts/pages/logbook-single';
 @use '05-ui-parts/pages/project-single';
 
 /** 06 Utilities
