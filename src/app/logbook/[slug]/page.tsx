@@ -1,13 +1,12 @@
 import { contentBlock } from "@/lib/entries-content";
-import { getLogbookEntry, logbookSlugs } from "@/lib/logbook";
-import { assetUrl } from "@/lib/projects";
+import { assetUrl, contentSlugs, getContent } from "@/lib/helpers";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return logbookSlugs().map((slug) => ({ slug }));
+  return contentSlugs("logbook").map((slug) => ({ slug }));
 }
 
 export default async function LogbookEntryPage({
@@ -16,7 +15,7 @@ export default async function LogbookEntryPage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  const entry = getLogbookEntry(slug);
+  const entry = getContent("logbook", slug);
   if (!entry) notFound();
 
   const hero = assetUrl(entry.image?.asset) ?? entry.image?.url;

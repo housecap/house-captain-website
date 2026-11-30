@@ -1,5 +1,5 @@
 import ProjectVideo from "@/components/ProjectVideo";
-import { assetUrl } from "@/lib/projects";
+import { assetUrl } from "@/lib/helpers";
 import type { ReactNode } from "react";
 
 type MediaAsset = { url?: string | null; _ref?: string } | null;

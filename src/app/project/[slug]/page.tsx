@@ -1,12 +1,12 @@
 import { contentBlock } from "@/lib/entries-content";
-import { assetUrl, getProject, projectSlugs } from "@/lib/projects";
+import { assetUrl, contentSlugs, getContent } from "@/lib/helpers";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return projectSlugs().map((slug) => ({ slug }));
+  return contentSlugs("projects").map((slug) => ({ slug }));
 }
 
 export default async function ProjectPage({
@@ -15,7 +15,7 @@ export default async function ProjectPage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  const project = getProject(slug);
+  const project = getContent("projects", slug);
   if (!project) notFound();
 
   const nextImage = assetUrl(project.next?.image?.asset);
