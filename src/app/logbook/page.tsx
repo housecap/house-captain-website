@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export default function Logbook() {
   return (
     <main className="logbook">
@@ -19,7 +21,7 @@ export default function Logbook() {
                 <h3 className="entry-meta">2026-05-05</h3>
                 <h3 className="entry-meta">HC!</h3>
               </div>
-              <a href="/logbook/row-z" aria-label="Read article">
+              <Link href="/logbook/row-z" aria-label="Read article">
                 <div className="entry-image">
                   <div className="image image--hasAspect" style={{ "--ratio": 0.75 }}>
                     <img className="image-src" src="https://cdn.sanity.io/images/r11w86qm/production/366929fbdb330f57eb4372fafafca5a601cbb0ca-1080x1440.jpg?w=1200&auto=format" alt="" />
@@ -29,7 +31,7 @@ export default function Logbook() {
                   <span className="text">Read</span>
                   <span className="arrow" aria-hidden="true">→</span>
                 </div>
-              </a>
+              </Link>
             </div>
           </li>
           <li className="entries-item">
@@ -39,7 +41,7 @@ export default function Logbook() {
                 <h3 className="entry-meta">2025-02-18</h3>
                 <h3 className="entry-meta">HC!</h3>
               </div>
-              <a href="/logbook/civicdiscourse" aria-label="Read article">
+              <Link href="/logbook/civicdiscourse" aria-label="Read article">
                 <div className="entry-image">
                   <div className="image image--hasAspect" style={{ "--ratio": 1 }}>
                     <img className="image-src" src="https://cdn.sanity.io/images/r11w86qm/production/956e660d8166b47dd7eb3e821150282ede862606-2400x2400.png?w=1200&auto=format" alt="" />
@@ -49,7 +51,7 @@ export default function Logbook() {
                   <span className="text">Read</span>
                   <span className="arrow" aria-hidden="true">→</span>
                 </div>
-              </a>
+              </Link>
             </div>
           </li>
           <li className="entries-item">
@@ -59,7 +61,7 @@ export default function Logbook() {
                 <h3 className="entry-meta">2024-01-26</h3>
                 <h3 className="entry-meta">HC!</h3>
               </div>
-              <a href="/logbook/modern-running" aria-label="Read article">
+              <Link href="/logbook/modern-running" aria-label="Read article">
                 <div className="entry-image">
                   <div className="image image--hasAspect" style={{ "--ratio": 0.8058783321941216 }}>
                     <img className="image-src" src="https://cdn.sanity.io/images/r11w86qm/production/f66c1b15f2108209af74d7b4345d2c18b3824284-1179x1463.jpg?w=1200&auto=format" alt="" />
@@ -69,7 +71,7 @@ export default function Logbook() {
                   <span className="text">Read</span>
                   <span className="arrow" aria-hidden="true">→</span>
                 </div>
-              </a>
+              </Link>
             </div>
           </li>
           <li className="entries-item">
@@ -79,7 +81,7 @@ export default function Logbook() {
                 <h3 className="entry-meta">2024-01-12</h3>
                 <h3 className="entry-meta">HC!</h3>
               </div>
-              <a href="/logbook/a-few-cheeky-bets-on-2024" aria-label="Read article">
+              <Link href="/logbook/a-few-cheeky-bets-on-2024" aria-label="Read article">
                 <div className="entry-image">
                   <div className="image image--hasAspect" style={{ "--ratio": 0.7894736842105263 }}>
                     <img className="image-src" src="https://cdn.sanity.io/images/r11w86qm/production/76210074c8c87b1310458676abcbe1b736df5ff6-1500x1900.jpg?w=1200&auto=format" alt="" />
@@ -89,7 +91,7 @@ export default function Logbook() {
                   <span className="text">Read</span>
                   <span className="arrow" aria-hidden="true">→</span>
                 </div>
-              </a>
+              </Link>
             </div>
           </li>
           <li className="entries-item">
@@ -99,7 +101,7 @@ export default function Logbook() {
                 <h3 className="entry-meta">2023-11-06</h3>
                 <h3 className="entry-meta">HC!</h3>
               </div>
-              <a href="/logbook/strattape" aria-label="Read article">
+              <Link href="/logbook/strattape" aria-label="Read article">
                 <div className="entry-image">
                   <div className="image image--hasAspect" style={{ "--ratio": 0.7366666666666667 }}>
                     <img className="image-src" src="https://cdn.sanity.io/images/r11w86qm/production/1236873626ac9d70524787a352b14e5333178d49-1326x1800.jpg?w=1200&auto=format" alt="" />
@@ -109,7 +111,7 @@ export default function Logbook() {
                   <span className="text">Read</span>
                   <span className="arrow" aria-hidden="true">→</span>
                 </div>
-              </a>
+              </Link>
             </div>
           </li>
           <li className="entries-item">
@@ -119,7 +121,7 @@ export default function Logbook() {
                 <h3 className="entry-meta">2023-08-30</h3>
                 <h3 className="entry-meta">HC!</h3>
               </div>
-              <a href="/logbook/awwward" aria-label="Read article">
+              <Link href="/logbook/awwward" aria-label="Read article">
                 <div className="entry-image">
                   <div className="image image--hasAspect" style={{ "--ratio": 1 }}>
                     <img className="image-src" src="https://cdn.sanity.io/images/r11w86qm/production/8f7684e86a2f6f08fbb72e821919c21c7086b945-400x400.png?w=1200&auto=format" alt="" />
@@ -129,7 +131,7 @@ export default function Logbook() {
                   <span className="text">Read</span>
                   <span className="arrow" aria-hidden="true">→</span>
                 </div>
-              </a>
+              </Link>
             </div>
           </li>
           <li className="entries-item">
@@ -139,7 +141,7 @@ export default function Logbook() {
                 <h3 className="entry-meta">2023-08-11</h3>
                 <h3 className="entry-meta">HC!</h3>
               </div>
-              <a href="/logbook/the-word-captain-in-every-language-and-counting" aria-label="Read article">
+              <Link href="/logbook/the-word-captain-in-every-language-and-counting" aria-label="Read article">
                 <div className="entry-image">
                   <div className="image image--hasAspect" style={{ "--ratio": 1.4553191489361703 }}>
                     <img className="image-src" src="https://cdn.sanity.io/images/r11w86qm/production/1305db8de2d754dc765bc7079fd9baeabee03da1-2052x1410.png?w=1200&auto=format" alt="" />
@@ -149,7 +151,7 @@ export default function Logbook() {
                   <span className="text">Read</span>
                   <span className="arrow" aria-hidden="true">→</span>
                 </div>
-              </a>
+              </Link>
             </div>
           </li>
         </ul>

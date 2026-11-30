@@ -2,10 +2,12 @@
  * Fonts — registered from /public/fonts
  */
 
+$base-path: "" !default;
+
 // AUTHENTIC Sans 90
 @font-face {
   font-family: 'AUTHENTIC Sans 90';
-  src: url('/fonts/aus-90.woff2') format('woff2');
+  src: url('#{$base-path}/fonts/aus-90.woff2') format('woff2');
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -14,7 +16,7 @@
 // AUTHENTIC Sans 130
 @font-face {
   font-family: 'AUTHENTIC Sans 130';
-  src: url('/fonts/aus-130.woff2') format('woff2');
+  src: url('#{$base-path}/fonts/aus-130.woff2') format('woff2');
   font-weight: 600;
   font-style: normal;
   font-display: swap;
@@ -23,7 +25,7 @@
 // AUTHENTIC Sans Condensed 90
 @font-face {
   font-family: 'AUTHENTIC Sans Condensed 90';
-  src: url('/fonts/aus-condensed-90.woff2') format('woff2');
+  src: url('#{$base-path}/fonts/aus-condensed-90.woff2') format('woff2');
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -32,7 +34,7 @@
 // AUTHENTIC Sans Condensed 130
 @font-face {
   font-family: 'AUTHENTIC Sans Condensed 130';
-  src: url('/fonts/aus-condensed-130.woff2') format('woff2');
+  src: url('#{$base-path}/fonts/aus-condensed-130.woff2') format('woff2');
   font-weight: 600;
   font-style: normal;
   font-display: swap;
@@ -41,7 +43,7 @@
 // FK Raster Grotesk Compact Blended
 @font-face {
   font-family: 'FK Raster Grotesk Compact Blended';
-  src: url('/fonts/fkr-blended.woff2') format('woff2');
+  src: url('#{$base-path}/fonts/fkr-blended.woff2') format('woff2');
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -50,7 +52,7 @@
 // Pardon 4x4
 @font-face {
   font-family: 'Pardon 4x4';
-  src: url('/fonts/pardon.woff2') format('woff2');
+  src: url('#{$base-path}/fonts/pardon.woff2') format('woff2');
   font-weight: 300;
   font-style: normal;
   font-display: swap;
