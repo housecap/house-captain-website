@@ -25,7 +25,7 @@ export default function Logbook() {
                     <img className="image-src" src="https://cdn.sanity.io/images/r11w86qm/production/366929fbdb330f57eb4372fafafca5a601cbb0ca-1080x1440.jpg?w=1200&auto=format" alt="" />
                   </div>
                 </div>
-                <div className="entry-link">
+                <div className="btn-lg btn-lg--arrow">
                   <span className="text">Read</span>
                   <span className="arrow" aria-hidden="true">→</span>
                 </div>
@@ -45,7 +45,7 @@ export default function Logbook() {
                     <img className="image-src" src="https://cdn.sanity.io/images/r11w86qm/production/956e660d8166b47dd7eb3e821150282ede862606-2400x2400.png?w=1200&auto=format" alt="" />
                   </div>
                 </div>
-                <div className="entry-link">
+                <div className="btn-lg btn-lg--arrow">
                   <span className="text">Read</span>
                   <span className="arrow" aria-hidden="true">→</span>
                 </div>
@@ -65,7 +65,7 @@ export default function Logbook() {
                     <img className="image-src" src="https://cdn.sanity.io/images/r11w86qm/production/f66c1b15f2108209af74d7b4345d2c18b3824284-1179x1463.jpg?w=1200&auto=format" alt="" />
                   </div>
                 </div>
-                <div className="entry-link">
+                <div className="btn-lg btn-lg--arrow">
                   <span className="text">Read</span>
                   <span className="arrow" aria-hidden="true">→</span>
                 </div>
@@ -85,7 +85,7 @@ export default function Logbook() {
                     <img className="image-src" src="https://cdn.sanity.io/images/r11w86qm/production/76210074c8c87b1310458676abcbe1b736df5ff6-1500x1900.jpg?w=1200&auto=format" alt="" />
                   </div>
                 </div>
-                <div className="entry-link">
+                <div className="btn-lg btn-lg--arrow">
                   <span className="text">Read</span>
                   <span className="arrow" aria-hidden="true">→</span>
                 </div>
@@ -105,7 +105,7 @@ export default function Logbook() {
                     <img className="image-src" src="https://cdn.sanity.io/images/r11w86qm/production/1236873626ac9d70524787a352b14e5333178d49-1326x1800.jpg?w=1200&auto=format" alt="" />
                   </div>
                 </div>
-                <div className="entry-link">
+                <div className="btn-lg btn-lg--arrow">
                   <span className="text">Read</span>
                   <span className="arrow" aria-hidden="true">→</span>
                 </div>
@@ -125,7 +125,7 @@ export default function Logbook() {
                     <img className="image-src" src="https://cdn.sanity.io/images/r11w86qm/production/8f7684e86a2f6f08fbb72e821919c21c7086b945-400x400.png?w=1200&auto=format" alt="" />
                   </div>
                 </div>
-                <div className="entry-link">
+                <div className="btn-lg btn-lg--arrow">
                   <span className="text">Read</span>
                   <span className="arrow" aria-hidden="true">→</span>
                 </div>
@@ -145,7 +145,7 @@ export default function Logbook() {
                     <img className="image-src" src="https://cdn.sanity.io/images/r11w86qm/production/1305db8de2d754dc765bc7079fd9baeabee03da1-2052x1410.png?w=1200&auto=format" alt="" />
                   </div>
                 </div>
-                <div className="entry-link">
+                <div className="btn-lg btn-lg--arrow">
                   <span className="text">Read</span>
                   <span className="arrow" aria-hidden="true">→</span>
                 </div>

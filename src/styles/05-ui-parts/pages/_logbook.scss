@@ -3,11 +3,9 @@
 
 main.logbook {
   grid-template-columns: minmax(0, 1fr);
-  background-image: linear-gradient(
-    to right,
-    transparent 50%,
-    var(--color-fg) 0%
-  );
+  background-image: linear-gradient(to right,
+      transparent 50%,
+      var(--color-fg) 0%);
   background-position: bottom;
   background-size: 0.4rem #{spacing.$brd-w};
   background-repeat: repeat-x;
@@ -108,11 +106,9 @@ main.logbook {
   .entry {
     display: flex;
     flex-direction: column;
-    background-image: linear-gradient(
-      to right,
-      var(--color-fg) 50%,
-      transparent 0%
-    );
+    background-image: linear-gradient(to right,
+        var(--color-fg) 50%,
+        transparent 0%);
     background-position: top left;
     background-size: 0.4rem #{spacing.$brd-w};
     background-repeat: repeat-x;
@@ -121,10 +117,6 @@ main.logbook {
 
     @media screen and (min-width: 900px) {
       padding-bottom: 3em;
-    }
-
-    a {
-      -webkit-tap-highlight-color: transparent;
     }
 
     &:hover {
@@ -198,34 +190,11 @@ main.logbook {
     }
   }
 
-  .entry-link {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
+  .btn-lg{
     align-items: flex-start;
     overflow: hidden;
-    padding: spacing.$spc-s spacing.$spc;
-    border: solid #{spacing.$brd-w} var(--color-fg);
-    border-radius: 2rem;
-    font-family: typography.$font-fkr;
-    font-size: 1.35rem;
-    letter-spacing: 0.05em;
-    line-height: 1em;
-    transition: 0.5s filter;
-
-    .text {
-      position: relative;
-      transition: 0.5s transform cubic-bezier(0, 0.79, 0.27, 1);
-    }
 
     .arrow {
-      position: relative;
-      top: -0.1em;
-      width: auto;
-      height: 0.66em;
-      font-size: 1.1em;
-      transition: 0.6s transform cubic-bezier(0, 0.79, 0.27, 1);
-
       &::before {
         content: "\2192";
         position: absolute;
@@ -233,31 +202,27 @@ main.logbook {
         color: var(--color-bg);
         opacity: 1;
       }
+
+      &::after {
+        content: "";
+      }
+
     }
 
     &:hover {
-      background: var(--color-fg);
-      color: var(--color-bg);
-      filter: blur(1px);
-      transition-duration: 0.15s;
-
       .text {
         transform: translate(0.15em);
       }
 
       .arrow {
         transform: translate(108%);
-        color: rgba(var(--color-bg-rgba), 0);
       }
     }
 
     &:active {
-      filter: blur(2px);
-
       .text {
         transform: translate(0.25em);
       }
-
       .arrow {
         transform: translate(125%);
       }
