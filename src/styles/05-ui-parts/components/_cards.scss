@@ -29,12 +29,14 @@
     }
   }
 
-  &:hover &__title span {
+  &:hover &__title span,
+  &--active &__title span {
     transform: translateY(-0.15rem);
     transition-duration: 0.15s;
   }
 
-  &:hover &__image {
+  &:hover &__image,
+  &--active &__image {
     img {
       transform: scale(1.05);
     }
@@ -46,11 +48,13 @@
     }
   }
 
-  &:active &__image img {
+  &:active &__image img,
+  &--active:active &__image img {
     transform: scale(1.025);
   }
 
-  &:active &__title span {
+  &:active &__title span,
+  &--active:active &__title span {
     transform: translateY(-0.25rem);
   }
 
@@ -169,7 +173,8 @@
     padding-bottom: 3em;
   }
 
-  &:hover &__image {
+  &:hover &__image,
+  &--active &__image {
     img {
       transform: scale(1.05);
     }
@@ -179,7 +184,8 @@
     }
   }
 
-  &:hover a:active &__image img {
+  &:hover a:active &__image img,
+  &--active a:active &__image img {
     transform: scale(1.025);
   }
 

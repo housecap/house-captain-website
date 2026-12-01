@@ -1,0 +1,53 @@
+@use "../../01-settings/z-index";
+
+.cursor {
+  display: flex;
+  position: fixed;
+  top: 0;
+  pointer-events: none;
+  will-change: transform;
+  z-index: z-index.$z-cursor;
+
+  &-src {
+    width: 0;
+    height: 0;
+    margin-bottom: auto;
+    position: relative;
+    transform: translate(0.5rem, 0.25rem);
+    transition:
+      0.15s height,
+      0.15s width,
+      0.15s opacity,
+      0.1s filter;
+    filter: blur(4px);
+
+    &.read,
+    &.open {
+      display: none;
+    }
+
+    .shield {
+      fill: var(--color-fg);
+    }
+
+    .type path {
+      fill: var(--color-bg);
+    }
+  }
+
+  &.read .read,
+  &.open .open {
+    display: block;
+  }
+
+  &--visible .cursor-src {
+    filter: blur(0);
+    width: 4.5rem;
+    height: 4rem;
+    transition:
+      0.15s height,
+      0.15s width,
+      0.15s opacity,
+      0.5s filter;
+  }
+}

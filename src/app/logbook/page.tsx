@@ -1,4 +1,6 @@
+import CursorTrigger from "@/components/CursorTrigger";
 import MediaRevealImage from "@/components/MediaRevealImage";
+
 export default function Logbook() {
   return (
     <main className="logbook o-main">
@@ -14,7 +16,13 @@ export default function Logbook() {
         </div>
         <ul className="logbook-cards o-grid__lt">
           <li className="logbook-cards__item">
-            <div className="logbook-card">
+            <CursorTrigger
+              className="logbook-card"
+              mode="read"
+              activeClass="logbook-card--active"
+              listenSelector="a"
+              activeOnRoot
+            >
               <div className="logbook-card__content">
                 <h2 className="logbook-card__title">The View From Row Z: Brand Intelligence for World Cup 2026</h2>
                 <h3 className="logbook-card__meta txt-meta">2026-05-05</h3>
@@ -29,10 +37,16 @@ export default function Logbook() {
                   <span className="arrow" aria-hidden="true">→</span>
                 </div>
               </a>
-            </div>
+            </CursorTrigger>
           </li>
           <li className="logbook-cards__item">
-            <div className="logbook-card">
+            <CursorTrigger
+              className="logbook-card"
+              mode="read"
+              activeClass="logbook-card--active"
+              listenSelector="a"
+              activeOnRoot
+            >
               <div className="logbook-card__content">
                 <h2 className="logbook-card__title">Introducing: Civic Discourse</h2>
                 <h3 className="logbook-card__meta txt-meta">2025-02-18</h3>
@@ -47,10 +61,16 @@ export default function Logbook() {
                   <span className="arrow" aria-hidden="true">→</span>
                 </div>
               </a>
-            </div>
+            </CursorTrigger>
           </li>
           <li className="logbook-cards__item">
-            <div className="logbook-card">
+            <CursorTrigger
+              className="logbook-card"
+              mode="read"
+              activeClass="logbook-card--active"
+              listenSelector="a"
+              activeOnRoot
+            >
               <div className="logbook-card__content">
                 <h2 className="logbook-card__title">Modern Running: Performance Art?</h2>
                 <h3 className="logbook-card__meta txt-meta">2024-01-26</h3>
@@ -65,10 +85,16 @@ export default function Logbook() {
                   <span className="arrow" aria-hidden="true">→</span>
                 </div>
               </a>
-            </div>
+            </CursorTrigger>
           </li>
           <li className="logbook-cards__item">
-            <div className="logbook-card">
+            <CursorTrigger
+              className="logbook-card"
+              mode="read"
+              activeClass="logbook-card--active"
+              listenSelector="a"
+              activeOnRoot
+            >
               <div className="logbook-card__content">
                 <h2 className="logbook-card__title">A Few Cheeky Bets on 2024's Biggest Trends</h2>
                 <h3 className="logbook-card__meta txt-meta">2024-01-12</h3>
@@ -83,10 +109,16 @@ export default function Logbook() {
                   <span className="arrow" aria-hidden="true">→</span>
                 </div>
               </a>
-            </div>
+            </CursorTrigger>
           </li>
           <li className="logbook-cards__item">
-            <div className="logbook-card">
+            <CursorTrigger
+              className="logbook-card"
+              mode="read"
+              activeClass="logbook-card--active"
+              listenSelector="a"
+              activeOnRoot
+            >
               <div className="logbook-card__content">
                 <h2 className="logbook-card__title">The Strat Tape Vol.1 by House Captain</h2>
                 <h3 className="logbook-card__meta txt-meta">2023-11-06</h3>
@@ -101,10 +133,16 @@ export default function Logbook() {
                   <span className="arrow" aria-hidden="true">→</span>
                 </div>
               </a>
-            </div>
+            </CursorTrigger>
           </li>
           <li className="logbook-cards__item">
-            <div className="logbook-card">
+            <CursorTrigger
+              className="logbook-card"
+              mode="read"
+              activeClass="logbook-card--active"
+              listenSelector="a"
+              activeOnRoot
+            >
               <div className="logbook-card__content">
                 <h2 className="logbook-card__title">House Captain won an Awwward!</h2>
                 <h3 className="logbook-card__meta txt-meta">2023-08-30</h3>
@@ -119,10 +157,16 @@ export default function Logbook() {
                   <span className="arrow" aria-hidden="true">→</span>
                 </div>
               </a>
-            </div>
+            </CursorTrigger>
           </li>
           <li className="logbook-cards__item">
-            <div className="logbook-card">
+            <CursorTrigger
+              className="logbook-card"
+              mode="read"
+              activeClass="logbook-card--active"
+              listenSelector="a"
+              activeOnRoot
+            >
               <div className="logbook-card__content">
                 <h2 className="logbook-card__title">The Word ‘Captain’ in Every Language (and Counting)</h2>
                 <h3 className="logbook-card__meta txt-meta">2023-08-11</h3>
@@ -137,7 +181,7 @@ export default function Logbook() {
                   <span className="arrow" aria-hidden="true">→</span>
                 </div>
               </a>
-            </div>
+            </CursorTrigger>
           </li>
         </ul>
       </div>

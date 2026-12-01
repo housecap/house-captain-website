@@ -1,3 +1,4 @@
+import CursorTrigger from "@/components/CursorTrigger";
 import IntroLogo from "@/components/IntroLogo";
 import ProjectCardReveal from "@/components/ProjectCardReveal";
 import Link from "next/link";
@@ -73,11 +74,17 @@ export default function Home() {
           <ul className="project-cards" id="scroll-target" aria-label="Projects">
             {projects.map((project) => (
               <li key={project.href}>
-                <ProjectCardReveal
-                  href={project.href}
-                  title={project.title}
-                  src={project.src}
-                />
+                <CursorTrigger
+                  mode="open"
+                  activeClass="project-card--active"
+                  listenSelector=".project-card"
+                >
+                  <ProjectCardReveal
+                    href={project.href}
+                    title={project.title}
+                    src={project.src}
+                  />
+                </CursorTrigger>
               </li>
             ))}
             <li>
