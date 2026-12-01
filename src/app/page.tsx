@@ -69,14 +69,17 @@ export default function Home() {
         </section>
         <section className="o-grid__lt">
           <IntroLogo />
-          <ul className="projects" id="scroll-target" aria-label="Projects">
+          <ul className="project-cards" id="scroll-target" aria-label="Projects">
             {projects.map((project) => (
               <li key={project.href}>
-                <Link href={project.href} className="project project--ready">
-                  <h2 className="project-title txt-display">
+                <Link
+                  href={project.href}
+                  className="project-card project-card--ready"
+                >
+                  <h2 className="project-card__title txt-display">
                     <span>{project.title}</span>
                   </h2>
-                  <div className="project-image">
+                  <div className="project-card__image">
                     <div className="image">
                       <img className="image-src" src={project.src} alt="" />
                     </div>
@@ -85,7 +88,7 @@ export default function Home() {
               </li>
             ))}
             <li>
-              <span className="dummy">
+              <span className="project-card__dummy">
                 <h3>Coming soon</h3>
               </span>
             </li>

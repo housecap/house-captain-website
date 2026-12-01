@@ -1,0 +1,267 @@
+@use "../../01-settings/spacing";
+@use "../../01-settings/typography";
+@use "../../02-tools/mediaqueries";
+
+/* —— Project cards (home list) —— */
+
+.project-card {
+  position: relative;
+  display: flex;
+  overflow: hidden;
+  border-radius: spacing.$brd-r;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-touch-callout: none;
+
+  &--ready &__title {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  &--ready &__image {
+    img {
+      transform: scale(1);
+    }
+
+    &::after {
+      opacity: 0;
+      transition-duration: 0.75s;
+      transition-delay: 0.25s;
+    }
+  }
+
+  &:hover &__title span {
+    transform: translateY(-0.15rem);
+    transition-duration: 0.15s;
+  }
+
+  &:hover &__image {
+    img {
+      transform: scale(1.05);
+    }
+
+    &::after {
+      opacity: 1;
+      transition-delay: 0s;
+      transition-duration: 0.15s;
+    }
+  }
+
+  &:active &__image img {
+    transform: scale(1.025);
+  }
+
+  &:active &__title span {
+    transform: translateY(-0.25rem);
+  }
+
+  &__title {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    z-index: 2;
+    width: 100%;
+    padding: spacing.$spc;
+    padding-bottom: spacing.$spc-l;
+    border-bottom-left-radius: spacing.$brd-r;
+    border-bottom-right-radius: spacing.$brd-r;
+    background: linear-gradient(
+      to top,
+      rgba(0, 0, 0, 0.4) 20%,
+      rgba(0, 0, 0, 0)
+    );
+    color: var(--color-hl);
+    font-size: 2.5rem;
+    letter-spacing: 0.015em;
+    opacity: 0;
+    transform: translateY(spacing.$spc-ss);
+    transition: 0.3s 0.1s opacity, 0.5s 0.1s transform;
+
+    span {
+      position: relative;
+      display: block;
+      max-width: 13ch;
+      word-break: normal;
+      transition: 0.5s transform;
+    }
+
+    @include mediaqueries.mq("medium") {
+      font-size: clamp(2rem, 5.5vw, 4.5rem);
+    }
+  }
+
+  &__image {
+    display: flex;
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    border-radius: spacing.$brd-r;
+    pointer-events: none;
+    -webkit-mask-image: -webkit-radial-gradient(circle, white 100%, black 100%);
+
+    .image {
+      border-radius: 0;
+    }
+
+    &::after {
+      content: "";
+      display: block;
+      position: absolute;
+      top: 0;
+      left: 0;
+      z-index: 1;
+      width: 100%;
+      height: 100%;
+      -webkit-backdrop-filter: blur(12px);
+      backdrop-filter: blur(12px);
+      opacity: 1;
+      pointer-events: none;
+      transition: -webkit-backdrop-filter 0.15s, backdrop-filter 0.15s, opacity 0.15s;
+    }
+
+    img {
+      transform: scale(1.05);
+    }
+  }
+
+  &__dummy {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    aspect-ratio: 1 / 1.25;
+    margin-bottom: calc(#{spacing.$brd-w} * -1);
+    padding: spacing.$spc-l;
+    border: solid #{spacing.$brd-w} var(--color-fg);
+    border-radius: spacing.$brd-r;
+    font-family: typography.$font-pardon;
+    font-size: 2em;
+
+    h3 {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 100%;
+      height: 100%;
+      border: dashed #{spacing.$brd-w} var(--color-fg);
+      border-radius: calc(#{spacing.$brd-r} * 0.65);
+      text-align: center;
+    }
+  }
+}
+
+/* —— Logbook cards —— */
+
+.logbook-card {
+  display: flex;
+  flex-direction: column;
+  background-image: linear-gradient(
+    to right,
+    var(--color-fg) 50%,
+    transparent 0%
+  );
+  background-position: top left;
+  background-size: 0.4rem #{spacing.$brd-w};
+  background-repeat: repeat-x;
+  padding-bottom: 2.5em;
+  margin-top: 0.5em;
+
+  @include mediaqueries.mq("medium") {
+    padding-bottom: 3em;
+  }
+
+  &:hover &__image {
+    img {
+      transform: scale(1.05);
+    }
+
+    &::after {
+      opacity: 1;
+    }
+  }
+
+  &:hover a:active &__image img {
+    transform: scale(1.025);
+  }
+
+  &__content {
+    padding: spacing.$spc spacing.$spc-s;
+
+    @include mediaqueries.mq("medium") {
+      padding: spacing.$spc 0;
+    }
+  }
+
+  &__title {
+    max-width: 28ch;
+    margin-bottom: 2em;
+    font-family: typography.$font-aus-con-bold;
+    font-size: 1.25em;
+    line-height: 1.2em;
+
+    @include mediaqueries.mq("medium") {
+      font-size: 1.5em;
+    }
+  }
+
+  &__image {
+    display: flex;
+    position: relative;
+    overflow: hidden;
+    border-radius: spacing.$brd-r;
+    -webkit-transform: translateZ(0);
+    -webkit-mask-image: -webkit-radial-gradient(circle, white 100%, black 100%);
+
+    .image {
+      border-radius: 0;
+    }
+
+    &::after {
+      content: "";
+      display: block;
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      -webkit-backdrop-filter: blur(12px);
+      backdrop-filter: blur(12px);
+      opacity: 0;
+      transition: -webkit-backdrop-filter 0.15s, backdrop-filter 0.15s, opacity 0.15s;
+    }
+  }
+}
+
+/* List-card media chrome */
+
+.image {
+  display: flex;
+  position: relative;
+  flex: 1 1 auto;
+  width: 100%;
+  overflow: hidden;
+  border-radius: spacing.$brd-r;
+  background-color: var(--color-fg);
+  aspect-ratio: 5 / 6;
+  -webkit-mask-image: -webkit-radial-gradient(circle, white 100%, black 100%);
+
+  &-src {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    opacity: 1;
+    transition: 0.5s transform cubic-bezier(0, 0.79, 0.27, 1);
+  }
+
+  &--hasAspect {
+    aspect-ratio: unset;
+    min-height: unset;
+    height: 0;
+    padding-top: calc(100% / var(--ratio));
+
+    .image-src {
+      position: absolute;
+      top: 0;
+    }
+  }
+}
