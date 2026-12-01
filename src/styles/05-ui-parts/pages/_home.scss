@@ -11,7 +11,6 @@
     }
 
     &-text {
-      top: spacing.$hdr-hg;
       font-family: typography.$font-aus-con-reg;
       font-size: clamp(1.5rem, 8.85vw, 5vh);
       line-height: 1.1em;

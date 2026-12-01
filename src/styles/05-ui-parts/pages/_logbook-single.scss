@@ -21,13 +21,16 @@ main.logbook-single {
   min-height: 100vh;
 
   @media screen and (min-width: 900px) {
+    display: grid;
     grid-template-columns: 1fr 1fr;
     grid-template-areas: "sticky scroll";
+    padding-bottom: 2em;
   }
 
   /* —— Left info column —— */
 
   .info {
+    align-self: stretch;
 
     @media screen and (max-width: 899px) {
       background-image: linear-gradient(to right,

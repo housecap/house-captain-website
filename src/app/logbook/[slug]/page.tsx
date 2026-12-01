@@ -22,7 +22,7 @@ export default async function LogbookEntryPage({
   const heroRatio = entry.image?.aspectRatio;
 
   return (
-    <main className="logbook-single o-grid o-main">
+    <main className="logbook-single">
       {hero ? (
         <div className="image">
           <div

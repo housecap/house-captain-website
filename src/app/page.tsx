@@ -53,7 +53,7 @@ export default function Home() {
   return (
     <>
       <main className="home o-main o-grid">
-        <section className="o-main__rt">
+        <section className="o-grid__rt o-grid__rt--sticky">
           <div className="intro">
             <h1
               className="intro-text"
@@ -62,13 +62,13 @@ export default function Home() {
               <span className="text" aria-hidden="true">
                 Welcome to House Captain. A London-based strategy studio. We fuse
                 cultural insight, research and storytelling to help unlock your brand
-                brain's missing pieces.
+                brain&apos;s missing pieces.
               </span>
             </h1>
           </div>
         </section>
-        <section className="o-main__lt">
-        <IntroLogo />
+        <section className="o-grid__lt">
+          <IntroLogo />
           <ul className="projects" id="scroll-target" aria-label="Projects">
             {projects.map((project) => (
               <li key={project.href}>
@@ -78,11 +78,7 @@ export default function Home() {
                   </h2>
                   <div className="project-image">
                     <div className="image">
-                      <img
-                        className="image-src"
-                        src={project.src}
-                        alt=""
-                      />
+                      <img className="image-src" src={project.src} alt="" />
                     </div>
                   </div>
                 </Link>

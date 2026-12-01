@@ -22,8 +22,8 @@ export default async function ProjectPage({
 
   return (
     <>
-      <main className="project-single">
-        <div className="info">
+      <main className="project-single o-main o-grid">
+        <section className="info o-grid__rt">
           <div className="info-content">
             <div className="info-meta">
               <h1 className="info-title">{project.name}</h1>
@@ -35,9 +35,9 @@ export default async function ProjectPage({
               </div>
             ) : null}
           </div>
-        </div>
+        </section>
 
-        <div className="content" id="scroll-target">
+        <section className="content o-grid__lt" id="scroll-target">
           {(project.content ?? []).map(contentBlock)}
 
           <dl className="content-footer">
@@ -68,7 +68,7 @@ export default async function ProjectPage({
               </>
             ) : null}
           </dl>
-        </div>
+        </section>
       </main>
 
       {project.next?.slug && nextImage ? (

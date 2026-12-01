@@ -5,8 +5,6 @@
 * General objects - pending to structure
 **/
 
-// Objects relative to theme
-
 .o-grid {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
@@ -17,12 +15,13 @@
     min-height: 30vh;
     padding: 0 spacing.$spc-s;
 
-    @media screen and (min-width: 900px) {
-      position: sticky;
-      top: spacing.$hdr-hg;
+    &--sticky {
+      @media screen and (min-width: 900px) {
+        position: sticky;
+        top: spacing.$hdr-hg;
+      }
     }
   }
-
 
   &__lt {
     padding-bottom: spacing.$spc-l;
@@ -30,16 +29,11 @@
     @media screen and (min-width: 900px) {
       padding: 0 0 spacing.$spc-l;
     }
-
   }
 }
 
-
-// Text
 .o-text {
-
-  @include mediaqueries.mq('medium') {
-  
+  @include mediaqueries.mq("medium") {
   }
 }
 

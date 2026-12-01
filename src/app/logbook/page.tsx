@@ -8,10 +8,10 @@ export default function Logbook() {
       </header>
 
       <div className="content o-grid" id="scroll-target">
-        <div className="content-title" aria-hidden="true">
+        <div className="content-title o-grid__rt" aria-hidden="true">
           <h3 className="content-title-src title"><span>L</span><span>o</span><span>g</span><span>b</span><span>o</span><span>o</span><span>k</span></h3>
         </div>
-        <ul className="entries">
+        <ul className="entries o-grid__lt">
           <li className="entries-item">
             <div className="entry">
               <div className="entry-content">
