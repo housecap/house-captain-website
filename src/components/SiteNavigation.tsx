@@ -36,6 +36,7 @@ export default function SiteNavigation(): ReactElement {
         onNavOpen={openNav}
       />
       <Nav
+        pathname={pathname}
         isNavOpen={isNavOpen}
         onNavClose={closeNav}
       />

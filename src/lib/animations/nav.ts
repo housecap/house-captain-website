@@ -314,18 +314,32 @@ export function initNav({
       themeToggle.classList.toggle("active", themeOpen);
     }
 
-    if (homeButton) {
-      homeButton.classList.toggle("active", path === "/");
-    }
-
-    nav.querySelectorAll<HTMLAnchorElement>(".section a.pill").forEach((link) => {
-      const href = link.getAttribute("href") || "";
-      if (href === "/" || href === "") {
-        link.classList.toggle("active", path === "/");
-        return;
+    function pathMatchesHref(href: string): boolean {
+      if (href === "/" || href === "") return path === "/";
+      if (href === "/about") {
+        return path === "/about" || path.startsWith("/about/");
+      }
+      if (href === "/logbook") {
+        return path === "/logbook" || path.startsWith("/logbook/");
       }
       const token = href.replace(/^\/project\//, "").replace(/^\//, "");
-      link.classList.toggle("active", Boolean(token) && path.includes(token));
+      return Boolean(token) && path.includes(token);
+    }
+
+    nav
+      .querySelectorAll<HTMLAnchorElement>(":scope > ul > li > a.pill")
+      .forEach((link) => {
+        link.classList.toggle(
+          "active",
+          pathMatchesHref(link.getAttribute("href") || ""),
+        );
+      });
+
+    nav.querySelectorAll<HTMLAnchorElement>(".section a.pill").forEach((link) => {
+      link.classList.toggle(
+        "active",
+        pathMatchesHref(link.getAttribute("href") || ""),
+      );
     });
   }
 

@@ -11,6 +11,7 @@ import Link from "next/link";
 import { useEffect, useRef, useState, type ReactElement } from "react";
 
 type NavProps = {
+  pathname: string;
   isNavOpen: boolean;
   onNavClose: () => void;
 };
@@ -41,6 +42,7 @@ function ThemeShieldIcon(): ReactElement {
 }
 
 export default function Nav({
+  pathname,
   isNavOpen,
   onNavClose,
 }: NavProps): ReactElement {
@@ -83,6 +85,10 @@ export default function Nav({
   }, []);
 
   useEffect(() => {
+    controllerRef.current?.syncActive();
+  }, [pathname]);
+
+  useEffect(() => {
     if (!isNavOpen) {
       void controllerRef.current?.close();
       return;
@@ -110,7 +116,7 @@ export default function Nav({
 
       <ul aria-label="Pages">
         <li>
-          <Link href="/" className="pill top active" id="btn-home">
+          <Link href="/" className="pill top" id="btn-home">
             <span>Home</span>
           </Link>
         </li>
@@ -125,7 +131,7 @@ export default function Nav({
           <div className="section">
             <ul aria-label="Projects">
               <li>
-                <Link href="/" className="pill active">
+                <Link href="/" className="pill">
                   <span>All</span>
                 </Link>
               </li>
