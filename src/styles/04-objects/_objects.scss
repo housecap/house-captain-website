@@ -6,27 +6,40 @@
 **/
 
 // Objects relative to theme
-.o-main {
-  display: flex;
-  flex-direction: column;
+
+.o-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: start;
+
+  &__rt {
+    align-self: start;
+    min-height: 30vh;
+    padding: 0 spacing.$spc-s;
+
+    @media screen and (min-width: 900px) {
+      position: sticky;
+      top: spacing.$hdr-hg;
+    }
+  }
+
+
+  &__lt {
+    padding-bottom: spacing.$spc-l;
+
+    @media screen and (min-width: 900px) {
+      padding: 0 0 spacing.$spc-l;
+    }
+
+  }
 }
-
-
-
 
 
 // Text
 .o-text {
-  padding: 48px 0 108px 0;
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-  max-width: 600px;
 
   @include mediaqueries.mq('medium') {
-    padding: 82px 0 172px 0;
-    gap: 24px;
-    max-width: spacing.$maxw-txt-dk;
+  
   }
 }
 

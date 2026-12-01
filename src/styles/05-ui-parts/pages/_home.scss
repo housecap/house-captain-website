@@ -1,9 +1,8 @@
 @use "../../01-settings/spacing";
 @use "../../01-settings/typography";
 
-main.home {
+.o-main.home {
   .intro {
-    align-self: stretch;
 
     @media screen and (max-width: 899px) {
       display: flex;
@@ -12,29 +11,18 @@ main.home {
     }
 
     &-text {
-      display: flex;
-      flex-wrap: wrap;
-      align-content: flex-start;
-      position: sticky;
       top: spacing.$hdr-hg;
       font-family: typography.$font-aus-con-reg;
-      font-weight: unset;
       font-size: clamp(1.5rem, 8.85vw, 5vh);
       line-height: 1.1em;
-      width: auto;
-      margin-left: spacing.$spc-s;
-      margin-bottom: 1rem;
-      min-height: 50vh;
-      max-width: 13.5ch;
+      max-width: 13ch;
       padding-top: spacing.$spc-s;
-      padding-bottom: spacing.$spc-ll;
+      padding-bottom: spacing.$spc-ll + 1rem;
 
       @media screen and (min-width: 900px) {
         font-size: clamp(1.5rem, 3.5vw, 8.33vh);
         padding-top: 0;
-        padding-right: spacing.$spc-s;
         line-height: 1em;
-        max-width: 14ch;
       }
 
       .text {
@@ -78,7 +66,7 @@ main.home {
   }
 
   @media screen and (min-width: 900px) {
-    top: spacing.$hdr-hg;
+    top: 0;
   }
 }
 

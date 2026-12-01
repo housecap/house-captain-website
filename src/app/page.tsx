@@ -52,47 +52,51 @@ const projects = [
 export default function Home() {
   return (
     <>
-      <main className="home">
-        <div className="intro">
-          <IntroLogo />
-          <h1
-            className="intro-text"
-            aria-label="Welcome to House Captain. A London-based strategy studio. We fuse cultural insight, research and storytelling to help unlock your brand brain's missing pieces."
-          >
-            <span className="text" aria-hidden="true">
-              Welcome to House Captain. A London-based strategy studio. We fuse
-              cultural insight, research and storytelling to help unlock your brand
-              brain's missing pieces.
-            </span>
-          </h1>
-        </div>
-        <ul className="projects" id="scroll-target" aria-label="Projects">
-          {projects.map((project) => (
-            <li key={project.href}>
-              <Link href={project.href} className="project project--ready">
-                <h2 className="project-title">
-                  <span>{project.title}</span>
-                </h2>
-                <div className="project-image">
-                  <div className="image">
-                    <img
-                      className="image-src"
-                      src={project.src}
-                      alt=""
-                    />
+      <main className="home o-main o-grid">
+        <section className="o-main__rt">
+          <div className="intro">
+            <h1
+              className="intro-text"
+              aria-label="Welcome to House Captain. A London-based strategy studio. We fuse cultural insight, research and storytelling to help unlock your brand brain's missing pieces."
+            >
+              <span className="text" aria-hidden="true">
+                Welcome to House Captain. A London-based strategy studio. We fuse
+                cultural insight, research and storytelling to help unlock your brand
+                brain's missing pieces.
+              </span>
+            </h1>
+          </div>
+        </section>
+        <section className="o-main__lt">
+        <IntroLogo />
+          <ul className="projects" id="scroll-target" aria-label="Projects">
+            {projects.map((project) => (
+              <li key={project.href}>
+                <Link href={project.href} className="project project--ready">
+                  <h2 className="project-title">
+                    <span>{project.title}</span>
+                  </h2>
+                  <div className="project-image">
+                    <div className="image">
+                      <img
+                        className="image-src"
+                        src={project.src}
+                        alt=""
+                      />
+                    </div>
                   </div>
-                </div>
-              </Link>
+                </Link>
+              </li>
+            ))}
+            <li>
+              <span className="dummy">
+                <h3>Coming soon</h3>
+              </span>
             </li>
-          ))}
-          <li>
-            <span className="dummy">
-              <h3>Coming soon</h3>
-            </span>
-          </li>
-        </ul>
+          </ul>
+        </section>
       </main>
-      <aside className="blog-cta">
+      <aside>
         <Link className="btn btn--xxl btn-arrow" href="/logbook">
           <span className="text">Logbook</span>
           <span className="arrow" aria-hidden="true">

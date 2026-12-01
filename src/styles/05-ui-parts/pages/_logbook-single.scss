@@ -21,23 +21,18 @@ main.logbook-single {
   min-height: 100vh;
 
   @media screen and (min-width: 900px) {
-    display: grid;
     grid-template-columns: 1fr 1fr;
     grid-template-areas: "sticky scroll";
-    padding-bottom: 2em;
   }
 
   /* —— Left info column —— */
 
   .info {
-    align-self: stretch;
 
     @media screen and (max-width: 899px) {
-      background-image: linear-gradient(
-        to right,
-        transparent 50%,
-        var(--color-fg) 0%
-      );
+      background-image: linear-gradient(to right,
+          transparent 50%,
+          var(--color-fg) 0%);
       background-position: bottom;
       background-size: 0.4rem #{spacing.$brd-w};
       background-repeat: repeat-x;
@@ -48,46 +43,47 @@ main.logbook-single {
       grid-row: span 2;
       height: 100%;
     }
-  }
 
-  .info-title {
-    margin-bottom: 1.5em;
-    font-family: typography.$font-fkr;
-    font-size: clamp(1.5em, 12vw, 5em);
-    letter-spacing: 0.05em;
-    line-height: 1em;
 
-    @media screen and (min-width: 900px) {
-      padding-right: spacing.$spc;
-      font-size: clamp(1.5em, 6vw, 5em);
+    &-title {
+      margin-bottom: 1.5em;
+      font-family: typography.$font-fkr;
+      font-size: clamp(1.5em, 12vw, 5em);
+      letter-spacing: 0.05em;
+      line-height: 1em;
+
+      @media screen and (min-width: 900px) {
+        padding-right: spacing.$spc;
+        font-size: clamp(1.5em, 6vw, 5em);
+      }
     }
-  }
 
-  .info-meta {
-    padding-bottom: spacing.$spc-s;
-    color: var(--color-fg);
-    font-family: typography.$font-aus-con-reg;
-    letter-spacing: -0.02em;
-    line-height: 1.2em;
-    animation: blur-in 0.7s 0.3s backwards;
+    &-meta {
+      padding-bottom: spacing.$spc-s;
+      color: var(--color-fg);
+      font-family: typography.$font-aus-con-reg;
+      letter-spacing: -0.02em;
+      line-height: 1.2em;
+      animation: blur-in 0.7s 0.3s backwards;
 
-    @media screen and (min-width: 900px) {
-      font-size: 1.1em;
+      @media screen and (min-width: 900px) {
+        font-size: 1.1em;
+      }
     }
-  }
 
-  .info-content {
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    min-height: 30vh;
-    padding: spacing.$spc spacing.$spc-s;
+    &-content {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 30vh;
+      padding: spacing.$spc spacing.$spc-s;
 
-    @media screen and (min-width: 900px) {
-      position: sticky;
-      top: spacing.$hdr-hg;
-      height: calc(100vh - #{spacing.$hdr-hg});
-      padding: 0 spacing.$spc-s;
+      @media screen and (min-width: 900px) {
+        position: sticky;
+        top: spacing.$hdr-hg;
+        height: calc(100vh - #{spacing.$hdr-hg});
+        padding: 0 spacing.$spc-s;
+      }
     }
   }
 
@@ -268,7 +264,7 @@ main.logbook-single {
       padding: spacing.$spc-m spacing.$spc-s;
     }
 
-    &.hasPadding + p {
+    &.hasPadding+p {
       padding-top: 0;
     }
 
@@ -364,7 +360,7 @@ main.logbook-single {
 
   /* Outer .image is a layout shell only (must follow .image rules to win cascade). */
 
-  & > .image {
+  &>.image {
     display: block;
     position: relative;
     flex: none;

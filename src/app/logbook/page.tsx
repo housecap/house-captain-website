@@ -1,13 +1,13 @@
 export default function Logbook() {
   return (
-    <main className="logbook">
-      <div className="lb-header">
+    <main className="logbook o-main">
+      <header className="logbook__hdr">
         <h1 className="title anim-title" aria-label="Logbook">
           <span aria-hidden="true">L</span><span aria-hidden="true">o</span><span aria-hidden="true">g</span><span aria-hidden="true">b</span><span aria-hidden="true">o</span><span aria-hidden="true">o</span><span aria-hidden="true">k</span>
         </h1>
-      </div>
+      </header>
 
-      <div className="content" id="scroll-target">
+      <div className="content o-grid" id="scroll-target">
         <div className="content-title" aria-hidden="true">
           <h3 className="content-title-src title"><span>L</span><span>o</span><span>g</span><span>b</span><span>o</span><span>o</span><span>k</span></h3>
         </div>

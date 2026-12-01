@@ -1,8 +1,7 @@
 @use "../../01-settings/spacing";
 @use "../../01-settings/typography";
 
-main.logbook {
-  grid-template-columns: minmax(0, 1fr);
+.o-main.logbook {
   background-image: linear-gradient(to right,
       transparent 50%,
       var(--color-fg) 0%);
@@ -15,13 +14,10 @@ main.logbook {
     margin-bottom: 3em;
   }
 
-  .lb-header,
-  .content {
-    min-width: 0;
-  }
-
-  .lb-header {
+ 
+  .logbook__hdr {
     min-height: 45vh;
+    min-width: 0;
 
     @media screen and (min-width: 900px) {
       min-height: initial;
@@ -64,8 +60,6 @@ main.logbook {
     padding-bottom: 2em;
 
     @media screen and (min-width: 900px) {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
       padding-bottom: 1em;
     }
   }
@@ -190,8 +184,5 @@ main.logbook {
     }
   }
 
-  .btn {
-    align-items: flex-start;
-  }
 
 }
