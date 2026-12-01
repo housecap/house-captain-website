@@ -29,7 +29,7 @@ main.logbook-single {
 
   /* —— Left info column —— */
 
-  .info {
+  .entry-info {
     align-self: stretch;
 
     @media screen and (max-width: 899px) {
@@ -46,53 +46,52 @@ main.logbook-single {
       grid-row: span 2;
       height: 100%;
     }
+  }
 
+  .entry-info__title {
+    margin-bottom: 1.5em;
+    font-family: typography.$font-fkr;
+    font-size: clamp(1.5em, 12vw, 5em);
+    letter-spacing: 0.05em;
+    line-height: 1em;
 
-    &-title {
-      margin-bottom: 1.5em;
-      font-family: typography.$font-fkr;
-      font-size: clamp(1.5em, 12vw, 5em);
-      letter-spacing: 0.05em;
-      line-height: 1em;
-
-      @media screen and (min-width: 900px) {
-        padding-right: spacing.$spc;
-        font-size: clamp(1.5em, 6vw, 5em);
-      }
+    @media screen and (min-width: 900px) {
+      padding-right: spacing.$spc;
+      font-size: clamp(1.5em, 6vw, 5em);
     }
+  }
 
-    &-meta {
-      padding-bottom: spacing.$spc-s;
-      color: var(--color-fg);
-      font-family: typography.$font-aus-con-reg;
-      letter-spacing: -0.02em;
-      line-height: 1.2em;
-      animation: blur-in 0.7s 0.3s backwards;
+  .entry-info__meta {
+    padding-bottom: spacing.$spc-s;
+    color: var(--color-fg);
+    font-family: typography.$font-aus-con-reg;
+    letter-spacing: -0.02em;
+    line-height: 1.2em;
+    animation: blur-in 0.7s 0.3s backwards;
 
-      @media screen and (min-width: 900px) {
-        font-size: 1.1em;
-      }
+    @media screen and (min-width: 900px) {
+      font-size: 1.1em;
     }
+  }
 
-    &-content {
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      min-height: 30vh;
-      padding: spacing.$spc spacing.$spc-s;
+  .entry-info__content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 30vh;
+    padding: spacing.$spc spacing.$spc-s;
 
-      @media screen and (min-width: 900px) {
-        position: sticky;
-        top: spacing.$hdr-hg;
-        height: calc(100vh - #{spacing.$hdr-hg});
-        padding: 0 spacing.$spc-s;
-      }
+    @media screen and (min-width: 900px) {
+      position: sticky;
+      top: spacing.$hdr-hg;
+      height: calc(100vh - #{spacing.$hdr-hg});
+      padding: 0 spacing.$spc-s;
     }
   }
 
   /* —— Content column (page grid) —— */
 
-  .content {
+  .entry-content {
     @media screen and (min-width: 900px) {
       grid-column: 2 / span 1;
       grid-row: 2;
@@ -100,301 +99,11 @@ main.logbook-single {
     }
   }
 
-  .duo {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-  }
-
-  /* —— Video (from Content-3a9bf0c6.css, native video variant) —— */
-
-  .video {
-    display: flex;
-    position: relative;
-    flex-grow: 1;
-    flex-shrink: 1;
-    flex-basis: auto;
-    overflow: hidden;
-    border-radius: spacing.$brd-r;
-    background: var(--color-fg);
-    transition: 0.5s 0.5s background-color;
-    -webkit-transform: translateZ(0);
-    -webkit-mask-image: -webkit-radial-gradient(circle, white 100%, black 100%);
-  }
-
-  .video-cover {
-    display: flex;
-    width: 100%;
-    height: 100%;
-    opacity: 1;
-    pointer-events: none;
-    transform: scale(1);
-    transition:
-      filter 0.15s,
-      0.5s transform cubic-bezier(0, 0.79, 0.27, 1);
-
-    &::after {
-      content: "";
-      display: block;
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      -webkit-backdrop-filter: var(--filter);
-      backdrop-filter: var(--filter);
-      opacity: 1;
-      transition: -webkit-backdrop-filter 0.15s, backdrop-filter 0.15s, opacity 0.15s;
-    }
-  }
-
-  .video-src,
-  .video-play {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-  }
-
-  video.video-src {
-    object-fit: contain;
-    object-position: center;
-  }
-
-  .video-play {
-    appearance: none;
-    border: none;
-    background: transparent;
-    box-shadow: none;
-    -webkit-tap-highlight-color: transparent;
-
-    svg {
-      width: 3.5em;
-      height: 3.5em;
-      transform: scale(1);
-      transition: 0.15s 0.05s transform;
-
-      path {
-        fill: currentColor;
-        transition: 0.15s fill;
-      }
-    }
-  }
-
-  .video--ready {
-    background: transparent;
-
-    .video-src,
-    .video-cover {
-      opacity: 1;
-    }
-
-    .video-cover::after {
-      opacity: 0 !important;
-      transition-duration: 0.75s;
-      transition-delay: 0.25s;
-    }
-
-    &:hover {
-      .video-cover {
-        filter: var(--filter);
-        transform: scale(1.05);
-      }
-
-      .video-play svg {
-        transform: scale(1.15);
-
-        path {
-          fill: var(--color-hl);
-        }
-      }
-    }
-
-    &:active {
-      .video-cover {
-        transform: scale(1.025);
-      }
-
-      .video-play svg {
-        transform: scale(1.05);
-
-        path {
-          fill: var(--color-fg);
-        }
-      }
-    }
-  }
-
-  .video--started .video-cover {
-    opacity: 0;
-  }
-
-  .video--playing .video-play {
-    display: none;
-  }
-
-  @media screen and (min-width: 900px) {
-    .video-play svg {
-      width: 5em;
-      height: 5em;
-    }
-  }
-
-  /* —— Content prose (from Content-3a9bf0c6.css) —— */
-
-  .content p {
-    color: var(--color-hl);
-    font-family: typography.$font-aus-reg;
-    letter-spacing: -0.02em;
-    line-height: 1.2em;
-
-    strong {
-      font-family: typography.$font-aus-bold;
-    }
-
-    em {
-      font-style: italic;
-    }
-
-    &.intro {
-      color: var(--color-fg);
-      font-family: typography.$font-aus-con-reg;
-      font-size: 1.5em;
-      line-height: 1.1em;
-    }
-
-    &.hasPadding {
-      padding: spacing.$spc-m spacing.$spc-s;
-    }
-
-    &.hasPadding+p {
-      padding-top: 0;
-    }
-
-    a {
-      color: inherit;
-      text-decoration: underline;
-    }
-
-    @media screen and (min-width: 900px) {
-      width: 50%;
-      min-width: 28ch;
-      max-width: 100%;
-
-      &.hasPadding {
-        padding: spacing.$spc-l 0;
-      }
-
-      &.intro {
-        min-width: 24ch;
-      }
-    }
-  }
-
-  /* —— Image (from Image-523caa19.css) —— */
-
-  .image {
-    display: flex;
-    position: relative;
-    flex-grow: 1;
-    flex-shrink: 1;
-    flex-basis: auto;
-    width: 100%;
-    overflow: hidden;
-    border-radius: spacing.$brd-r;
-    background-color: var(--color-fg);
-    aspect-ratio: 5 / 6;
-    transition: 0.5s 0.5s background-color;
-    -webkit-mask-image: -webkit-radial-gradient(circle, white 100%, black 100%);
-  }
-
-  .image-src {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center;
-    opacity: 0;
-    transition:
-      0.3s 0.05s opacity,
-      0.5s transform cubic-bezier(0, 0.79, 0.27, 1);
-  }
-
-  .image--hasAspect {
-    aspect-ratio: unset;
-    min-height: unset;
-    height: 0;
-    padding-top: calc(100% / var(--ratio));
-
-    .image-src {
-      position: absolute;
-      top: 0;
-    }
-  }
-
-  .image--observed::after {
-    content: "";
-    display: block;
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    -webkit-backdrop-filter: var(--filter);
-    backdrop-filter: var(--filter);
-    opacity: 1;
-    pointer-events: none;
-    transition: -webkit-backdrop-filter 0.15s, backdrop-filter 0.15s, opacity 0.15s;
-  }
-
-  .image--ready {
-    background: transparent;
-
-    .image-src {
-      opacity: 1;
-    }
-
-    &::after {
-      opacity: 0;
-      pointer-events: none;
-      transition-duration: 0.75s;
-      transition-delay: 0.25s;
-    }
-  }
-
-  /* Outer .image is a layout shell only (must follow .image rules to win cascade). */
-
-  &>.image {
-    display: block;
-    position: relative;
-    flex: none;
-    width: 100%;
-    height: auto;
-    overflow: visible;
-    border-radius: 0;
-    background: transparent;
-    aspect-ratio: unset;
-    -webkit-mask-image: none;
-    mask-image: none;
-    transition: none;
-
+  .entry-hero {
     @media screen and (min-width: 900px) {
       grid-area: scroll;
       grid-column: 2 / span 1;
       grid-row: 1 / span 1;
     }
-  }
-}
-
-.theme-yellow main.logbook-single {
-  .content p {
-    color: var(--color-fg);
-  }
-
-  .video-play svg path {
-    fill: var(--color-bg);
-  }
-
-  .video--ready:active .video-play svg path {
-    fill: var(--color-bg);
   }
 }

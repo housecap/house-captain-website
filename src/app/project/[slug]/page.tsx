@@ -23,24 +23,24 @@ export default async function ProjectPage({
   return (
     <>
       <main className="project-single o-main o-grid">
-        <section className="info o-grid__rt">
-          <div className="info-content">
-            <div className="info-meta">
-              <h1 className="info-title">{project.name}</h1>
-              <h2 className="info-client">{project.client}</h2>
+        <section className="info entry-info o-grid__rt">
+          <div className="info-content entry-info__content">
+            <div className="info-meta entry-info__meta">
+              <h1 className="info-title entry-info__title">{project.name}</h1>
+              <h2 className="info-client entry-info__sub">{project.client}</h2>
             </div>
             {project.intro ? (
-              <div className="info-intro">
-                <p className="intro">{project.intro}</p>
+              <div className="info-intro entry-info__lead">
+                <p className="intro entry-content__lead">{project.intro}</p>
               </div>
             ) : null}
           </div>
         </section>
 
-        <section className="content o-grid__lt" id="scroll-target">
+        <section className="content entry-content o-grid__lt" id="scroll-target">
           {(project.content ?? []).map(contentBlock)}
 
-          <dl className="content-footer">
+          <dl className="content-footer entry-content__footer">
             <dt>Client</dt>
             <dd>
               <span aria-hidden="true">→</span> {project.client}

@@ -15,7 +15,7 @@ export default function About() {
       </section>
 
       <section className="o-grid__lt">
-        <div className="content" id="scroll-target">
+        <div className="content entry-content" id="scroll-target">
           <p className="hasPadding">
             Welcome to House Captain. The brand brain&apos;s missing piece.
           </p>

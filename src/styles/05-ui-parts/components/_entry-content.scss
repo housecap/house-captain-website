@@ -1,0 +1,317 @@
+@use "../../01-settings/spacing";
+@use "../../01-settings/typography";
+
+/* Shared entry body — from Content-3a9bf0c6.css / Image-523caa19.css */
+
+/* —— Content prose —— */
+
+.entry-content,
+.entry-info__lead {
+  p {
+    color: var(--color-hl);
+    font-family: typography.$font-aus-reg;
+    letter-spacing: -0.02em;
+    line-height: 1.2em;
+
+    strong {
+      font-family: typography.$font-aus-bold;
+    }
+
+    em {
+      font-style: italic;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: underline;
+    }
+
+    &.intro,
+    &.entry-content__lead {
+      color: var(--color-fg);
+      font-family: typography.$font-aus-con-reg;
+      font-size: 1.5em;
+      line-height: 1.1em;
+    }
+
+    &.hasPadding {
+      padding: spacing.$spc-m 0;
+    }
+
+    &.hasPadding + p {
+      padding-top: 0;
+    }
+
+    @media screen and (min-width: 900px) {
+      width: 50%;
+      min-width: 28ch;
+      max-width: 100%;
+
+      &.hasPadding {
+        padding: spacing.$spc-l 0;
+      }
+
+      &.intro,
+      &.entry-content__lead {
+        min-width: 24ch;
+      }
+    }
+  }
+}
+
+.entry-content {
+  .duo {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* —— Video (native + embed) —— */
+/* .video* class names kept until play/pause JS migrates */
+
+.entry-content {
+  .video {
+    display: flex;
+    position: relative;
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: auto;
+    overflow: hidden;
+    border-radius: spacing.$brd-r;
+    background: var(--color-fg);
+    transition: 0.5s 0.5s background-color;
+    -webkit-transform: translateZ(0);
+    -webkit-mask-image: -webkit-radial-gradient(circle, white 100%, black 100%);
+  }
+
+  .video-cover {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    opacity: 1;
+    pointer-events: none;
+    transform: scale(1);
+    transition:
+      filter 0.15s,
+      0.5s transform cubic-bezier(0, 0.79, 0.27, 1);
+
+    &::after {
+      content: "";
+      display: block;
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      -webkit-backdrop-filter: var(--filter);
+      backdrop-filter: var(--filter);
+      opacity: 1;
+      transition: -webkit-backdrop-filter 0.15s, backdrop-filter 0.15s, opacity 0.15s;
+    }
+  }
+
+  .video-src,
+  .video-play {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  video.video-src {
+    object-fit: contain;
+    object-position: center;
+  }
+
+  .video-play {
+    appearance: none;
+    border: none;
+    background: transparent;
+    box-shadow: none;
+    -webkit-tap-highlight-color: transparent;
+
+    svg {
+      width: 3.5em;
+      height: 3.5em;
+      transform: scale(1);
+      transition: 0.15s 0.05s transform;
+
+      path {
+        fill: currentColor;
+        transition: 0.15s fill;
+      }
+    }
+  }
+
+  .video--ready {
+    background: transparent;
+
+    .video-src,
+    .video-cover {
+      opacity: 1;
+    }
+
+    .video-cover::after {
+      opacity: 0 !important;
+      transition-duration: 0.75s;
+      transition-delay: 0.25s;
+    }
+
+    &:hover {
+      .video-cover {
+        filter: var(--filter);
+        transform: scale(1.05);
+      }
+
+      .video-play svg {
+        transform: scale(1.15);
+
+        path {
+          fill: var(--color-hl);
+        }
+      }
+    }
+
+    &:active {
+      .video-cover {
+        transform: scale(1.025);
+      }
+
+      .video-play svg {
+        transform: scale(1.05);
+
+        path {
+          fill: var(--color-fg);
+        }
+      }
+    }
+  }
+
+  .video--started .video-cover {
+    opacity: 0;
+  }
+
+  .video--playing .video-play {
+    display: none;
+  }
+
+  .video--embed {
+    iframe {
+      border: 0;
+    }
+  }
+
+  @media screen and (min-width: 900px) {
+    .video-play svg {
+      width: 5em;
+      height: 5em;
+    }
+  }
+}
+
+/* —— Image —— */
+/* .image* class names kept until media JS migrates */
+
+.entry-content,
+.entry-hero {
+  .image {
+    display: flex;
+    position: relative;
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: auto;
+    width: 100%;
+    overflow: hidden;
+    border-radius: spacing.$brd-r;
+    background-color: var(--color-fg);
+    aspect-ratio: 5 / 6;
+    transition: 0.5s 0.5s background-color;
+    -webkit-mask-image: -webkit-radial-gradient(circle, white 100%, black 100%);
+  }
+
+  .image-src {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    opacity: 0;
+    transition:
+      0.3s 0.05s opacity,
+      0.5s transform cubic-bezier(0, 0.79, 0.27, 1);
+  }
+
+  .image--hasAspect {
+    aspect-ratio: unset;
+    min-height: unset;
+    height: 0;
+    padding-top: calc(100% / var(--ratio));
+
+    .image-src {
+      position: absolute;
+      top: 0;
+    }
+  }
+
+  .image--observed::after {
+    content: "";
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    -webkit-backdrop-filter: var(--filter);
+    backdrop-filter: var(--filter);
+    opacity: 1;
+    pointer-events: none;
+    transition: -webkit-backdrop-filter 0.15s, backdrop-filter 0.15s, opacity 0.15s;
+  }
+
+  .image--ready {
+    background: transparent;
+
+    .image-src {
+      opacity: 1;
+    }
+
+    &::after {
+      opacity: 0;
+      pointer-events: none;
+      transition-duration: 0.75s;
+      transition-delay: 0.25s;
+    }
+  }
+}
+
+/* Outer hero shell (logbook single) */
+
+.entry-hero {
+  display: block;
+  position: relative;
+  flex: none;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+  border-radius: 0;
+  background: transparent;
+  aspect-ratio: unset;
+  -webkit-mask-image: none;
+  mask-image: none;
+  transition: none;
+}
+
+.theme-yellow {
+  .entry-content p,
+  .entry-info__lead p {
+    color: var(--color-fg);
+  }
+
+  .entry-content .video-play svg path {
+    fill: var(--color-bg);
+  }
+
+  .entry-content .video--ready:active .video-play svg path {
+    fill: var(--color-bg);
+  }
+}

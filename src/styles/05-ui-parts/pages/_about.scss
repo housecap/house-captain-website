@@ -1,4 +1,3 @@
-@use "../../01-settings/spacing";
 @use "../../01-settings/typography";
 
 .o-main.about {
@@ -27,48 +26,4 @@
       font-size: clamp(2.5rem, 6.5vw, 8rem);
     }
   }
-
-  .content {
-    p {
-      font-family: typography.$font-aus-reg;
-      line-height: 1.2em;
-      letter-spacing: -0.02em;
-      color: var(--color-hl);
-
-      strong {
-        font-family: typography.$font-aus-bold;
-      }
-
-      em {
-        font-style: italic;
-      }
-
-      a {
-        color: inherit;
-        text-decoration: underline;
-      }
-
-      &.hasPadding {
-        padding: spacing.$spc-m spacing.$spc-s;
-      }
-
-      &.hasPadding + p {
-        padding-top: 0;
-      }
-
-      @media screen and (min-width: 900px) {
-        width: 50%;
-        min-width: 28ch;
-        max-width: 100%;
-
-        &.hasPadding {
-          padding: spacing.$spc-l 0;
-        }
-      }
-    }
-  }
-}
-
-.theme-yellow main.about .content p {
-  color: var(--color-fg);
 }

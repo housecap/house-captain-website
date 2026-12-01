@@ -24,7 +24,7 @@ export default async function LogbookEntryPage({
   return (
     <main className="logbook-single">
       {hero ? (
-        <div className="image">
+        <div className="image entry-hero">
           <div
             className={
               heroRatio
@@ -42,17 +42,17 @@ export default async function LogbookEntryPage({
         </div>
       ) : null}
 
-      <div className="info" id="scroll-target">
-        <div className="info-content">
-          <h1 className="info-title">{entry.title}</h1>
-          <div className="info-meta">
+      <div className="info entry-info" id="scroll-target">
+        <div className="info-content entry-info__content">
+          <h1 className="info-title entry-info__title">{entry.title}</h1>
+          <div className="info-meta entry-info__meta">
             {entry.date ? <p>{entry.date}</p> : null}
             {entry.author ? <p>{entry.author}</p> : null}
           </div>
         </div>
       </div>
 
-      <div className="content">
+      <div className="content entry-content">
         {(entry.content ?? []).map(contentBlock)}
         <Link
           href="/logbook"

@@ -24,7 +24,7 @@
   }
 
   &__lt {
-    padding-bottom: spacing.$spc-l;
+    padding: 0 spacing.$spc-s spacing.$spc-l;
 
     @media screen and (min-width: 900px) {
       padding: 0 0 spacing.$spc-l;

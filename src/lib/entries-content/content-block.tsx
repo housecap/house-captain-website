@@ -51,7 +51,9 @@ export function contentBlock(item: ContentBlock): ReactNode {
     const text = (item.children ?? []).map((c) => c.text).join("").trim();
     if (!text) return null;
     const className =
-      item.style === "blockquote" ? "intro hasPadding" : "hasPadding";
+      item.style === "blockquote"
+        ? "intro hasPadding entry-content__lead"
+        : "hasPadding";
     return (
       <p key={item._key} className={className}>
         {spans(item.children, item.markDefs)}
