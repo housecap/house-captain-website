@@ -1,6 +1,14 @@
 "use client";
 
-import { useRef, useState, type MouseEvent, type ReactElement } from "react";
+import { initVideo } from "@/lib/media-reveal";
+import {
+  useEffect,
+  useRef,
+  useState,
+  type CSSProperties,
+  type MouseEvent,
+  type ReactElement,
+} from "react";
 
 type ProjectVideoProps = {
   src: string;
@@ -13,9 +21,19 @@ export default function ProjectVideo({
   poster,
   ratio,
 }: ProjectVideoProps): ReactElement {
+  const rootRef = useRef<HTMLDivElement | null>(null);
   const videoRef = useRef<HTMLVideoElement>(null);
   const [playing, setPlaying] = useState(false);
   const [started, setStarted] = useState(false);
+
+  useEffect(() => {
+    const root = rootRef.current;
+    if (!root) return;
+    return initVideo(root, {
+      srcMp4: src,
+      managePlayback: false,
+    });
+  }, [src]);
 
   function togglePlayback(): void {
     const video = videoRef.current;
@@ -44,7 +62,6 @@ export default function ProjectVideo({
 
   const className = [
     "video",
-    "video--ready",
     started ? "video--started" : "",
     playing ? "video--playing" : "",
   ]
@@ -53,8 +70,10 @@ export default function ProjectVideo({
 
   return (
     <div
+      ref={rootRef}
       className={className}
-      style={{ "--ratio": ratio }}
+      data-src-mp4={src}
+      style={{ "--ratio": ratio } as CSSProperties}
       onClick={togglePlayback}
     >
       <div className="video-src">
@@ -65,16 +84,15 @@ export default function ProjectVideo({
           playsInline
           onEnded={handleEnded}
         >
-          <source src={src} type="video/mp4" />
           <track kind="captions" />
         </video>
       </div>
       <div className="video-cover">
         <div
-          className="image image--ready image--hasAspect"
-          style={{ "--ratio": ratio }}
+          className="image image--hasAspect"
+          style={{ "--ratio": ratio } as CSSProperties}
         >
-          <img className="image-src" src={poster} alt="" />
+          <img className="image-src" data-src={poster} alt="" />
         </div>
       </div>
       <button

@@ -1,3 +1,4 @@
+import MediaRevealImage from "@/components/MediaRevealImage";
 import { contentBlock } from "@/lib/entries-content";
 import { assetUrl, contentSlugs, getContent } from "@/lib/helpers";
 import Link from "next/link";
@@ -25,20 +26,11 @@ export default async function LogbookEntryPage({
     <main className="logbook-single">
       {hero ? (
         <div className="image entry-hero">
-          <div
-            className={
-              heroRatio
-                ? "image image--ready image--hasAspect"
-                : "image image--ready"
-            }
-            style={heroRatio ? { "--ratio": heroRatio } : undefined}
-          >
-            <img
-              className="image-src"
-              src={hero}
-              alt={entry.image?.alt ?? ""}
-            />
-          </div>
+          <MediaRevealImage
+            src={hero}
+            alt={entry.image?.alt ?? ""}
+            ratio={heroRatio}
+          />
         </div>
       ) : null}
 

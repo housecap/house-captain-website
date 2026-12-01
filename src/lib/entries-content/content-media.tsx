@@ -1,6 +1,7 @@
+import MediaRevealImage from "@/components/MediaRevealImage";
 import ProjectVideo from "@/components/ProjectVideo";
 import { assetUrl } from "@/lib/helpers";
-import type { ReactNode } from "react";
+import type { CSSProperties, ReactNode } from "react";
 
 type MediaAsset = { url?: string | null; _ref?: string } | null;
 
@@ -41,11 +42,11 @@ export function contentMedia(item: MediaBlock): ReactNode {
       <div
         key={item._key}
         className="video video--ready video--embed"
-        style={{ "--ratio": ratio }}
+        style={{ "--ratio": ratio } as CSSProperties}
       >
         <div
           className="image image--ready image--hasAspect"
-          style={{ "--ratio": ratio }}
+          style={{ "--ratio": ratio } as CSSProperties}
         >
           <iframe
             className="image-src"
@@ -62,11 +63,7 @@ export function contentMedia(item: MediaBlock): ReactNode {
   if (item._type === "image") {
     const src = assetUrl(item.asset);
     if (!src) return null;
-    return (
-      <div key={item._key} className="image image--ready">
-        <img className="image-src" src={src} alt="" />
-      </div>
-    );
+    return <MediaRevealImage key={item._key} src={src} />;
   }
 
   if (item._type === "blockDuoImage") {
@@ -75,11 +72,7 @@ export function contentMedia(item: MediaBlock): ReactNode {
         {(item.source ?? []).map((entry) => {
           const src = assetUrl(entry.source?.asset);
           if (!src) return null;
-          return (
-            <div key={entry._key} className="image image--ready">
-              <img className="image-src" src={src} alt="" />
-            </div>
-          );
+          return <MediaRevealImage key={entry._key} src={src} />;
         })}
       </div>
     );

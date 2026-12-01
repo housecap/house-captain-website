@@ -1,4 +1,5 @@
 import IntroLogo from "@/components/IntroLogo";
+import ProjectCardReveal from "@/components/ProjectCardReveal";
 import Link from "next/link";
 
 const projects = [
@@ -72,19 +73,11 @@ export default function Home() {
           <ul className="project-cards" id="scroll-target" aria-label="Projects">
             {projects.map((project) => (
               <li key={project.href}>
-                <Link
+                <ProjectCardReveal
                   href={project.href}
-                  className="project-card project-card--ready"
-                >
-                  <h2 className="project-card__title txt-display">
-                    <span>{project.title}</span>
-                  </h2>
-                  <div className="project-card__image">
-                    <div className="image">
-                      <img className="image-src" src={project.src} alt="" />
-                    </div>
-                  </div>
-                </Link>
+                  title={project.title}
+                  src={project.src}
+                />
               </li>
             ))}
             <li>
