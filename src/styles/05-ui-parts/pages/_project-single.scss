@@ -11,9 +11,6 @@ main.project-single {
     grid-template-areas: "term term term" "def def def";
     padding: spacing.$spc-l 0;
     color: var(--color-hl);
-    font-family: typography.$font-aus-con-reg;
-    letter-spacing: -0.02em;
-    line-height: 1.2em;
 
     dt {
       grid-area: term;
@@ -83,15 +80,11 @@ main.project-single {
     width: 75%;
     margin-bottom: 0;
     color: var(--color-hl);
-    font-family: typography.$font-fkr;
     font-size: 2.75em;
-    line-height: 1em;
   }
 
   .entry-info__sub {
-    font-family: typography.$font-fkr;
     font-size: 2.75em;
-    line-height: 1em;
   }
 
   .entry-info__lead {
@@ -213,10 +206,8 @@ main.project-single {
       margin-top: 0.2em;
       margin-bottom: 0.1em;
       color: var(--color-hl);
-      font-family: typography.$font-fkr;
       font-size: 1.33em;
       letter-spacing: 0;
-      line-height: 1em;
       transition: 0.3s transform;
 
       @media screen and (min-width: 900px) {

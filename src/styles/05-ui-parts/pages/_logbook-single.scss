@@ -1,5 +1,4 @@
 @use "../../01-settings/spacing";
-@use "../../01-settings/typography";
 
 /*
   Logbook single page — from _page-76a7dc3d.css
@@ -50,10 +49,8 @@ main.logbook-single {
 
   .entry-info__title {
     margin-bottom: 1.5em;
-    font-family: typography.$font-fkr;
     font-size: clamp(1.5em, 12vw, 5em);
     letter-spacing: 0.05em;
-    line-height: 1em;
 
     @media screen and (min-width: 900px) {
       padding-right: spacing.$spc;
@@ -64,9 +61,6 @@ main.logbook-single {
   .entry-info__meta {
     padding-bottom: spacing.$spc-s;
     color: var(--color-fg);
-    font-family: typography.$font-aus-con-reg;
-    letter-spacing: -0.02em;
-    line-height: 1.2em;
     animation: blur-in 0.7s 0.3s backwards;
 
     @media screen and (min-width: 900px) {

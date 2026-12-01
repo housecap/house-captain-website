@@ -26,8 +26,12 @@ export default async function ProjectPage({
         <section className="info entry-info o-grid__rt">
           <div className="info-content entry-info__content">
             <div className="info-meta entry-info__meta">
-              <h1 className="info-title entry-info__title">{project.name}</h1>
-              <h2 className="info-client entry-info__sub">{project.client}</h2>
+              <h1 className="info-title entry-info__title txt-display">
+                {project.name}
+              </h1>
+              <h2 className="info-client entry-info__sub txt-display">
+                {project.client}
+              </h2>
             </div>
             {project.intro ? (
               <div className="info-intro entry-info__lead">
@@ -40,7 +44,7 @@ export default async function ProjectPage({
         <section className="content entry-content o-grid__lt" id="scroll-target">
           {(project.content ?? []).map(contentBlock)}
 
-          <dl className="content-footer entry-content__footer">
+          <dl className="content-footer entry-content__footer txt-meta">
             <dt>Client</dt>
             <dd>
               <span aria-hidden="true">→</span> {project.client}
@@ -97,7 +101,9 @@ export default async function ProjectPage({
                 />
               </svg>
             </h4>
-            <h3 className="next-content-title">{project.next.name}</h3>
+            <h3 className="next-content-title txt-display">
+              {project.next.name}
+            </h3>
           </div>
         </Link>
       ) : null}

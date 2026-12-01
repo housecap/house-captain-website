@@ -44,8 +44,10 @@ export default async function LogbookEntryPage({
 
       <div className="info entry-info" id="scroll-target">
         <div className="info-content entry-info__content">
-          <h1 className="info-title entry-info__title">{entry.title}</h1>
-          <div className="info-meta entry-info__meta">
+          <h1 className="info-title entry-info__title txt-display">
+            {entry.title}
+          </h1>
+          <div className="info-meta entry-info__meta txt-meta">
             {entry.date ? <p>{entry.date}</p> : null}
             {entry.author ? <p>{entry.author}</p> : null}
           </div>

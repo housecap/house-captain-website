@@ -16,8 +16,8 @@ export default function Logbook() {
             <div className="entry">
               <div className="entry-content">
                 <h2 className="entry-title">The View From Row Z: Brand Intelligence for World Cup 2026</h2>
-                <h3 className="entry-meta">2026-05-05</h3>
-                <h3 className="entry-meta">HC!</h3>
+                <h3 className="entry-meta txt-meta">2026-05-05</h3>
+                <h3 className="entry-meta txt-meta">HC!</h3>
               </div>
               <a href="/logbook/row-z" aria-label="Read article">
                 <div className="entry-image">
@@ -36,8 +36,8 @@ export default function Logbook() {
             <div className="entry">
               <div className="entry-content">
                 <h2 className="entry-title">Introducing: Civic Discourse</h2>
-                <h3 className="entry-meta">2025-02-18</h3>
-                <h3 className="entry-meta">HC!</h3>
+                <h3 className="entry-meta txt-meta">2025-02-18</h3>
+                <h3 className="entry-meta txt-meta">HC!</h3>
               </div>
               <a href="/logbook/civicdiscourse" aria-label="Read article">
                 <div className="entry-image">
@@ -56,8 +56,8 @@ export default function Logbook() {
             <div className="entry">
               <div className="entry-content">
                 <h2 className="entry-title">Modern Running: Performance Art?</h2>
-                <h3 className="entry-meta">2024-01-26</h3>
-                <h3 className="entry-meta">HC!</h3>
+                <h3 className="entry-meta txt-meta">2024-01-26</h3>
+                <h3 className="entry-meta txt-meta">HC!</h3>
               </div>
               <a href="/logbook/modern-running" aria-label="Read article">
                 <div className="entry-image">
@@ -76,8 +76,8 @@ export default function Logbook() {
             <div className="entry">
               <div className="entry-content">
                 <h2 className="entry-title">A Few Cheeky Bets on 2024's Biggest Trends</h2>
-                <h3 className="entry-meta">2024-01-12</h3>
-                <h3 className="entry-meta">HC!</h3>
+                <h3 className="entry-meta txt-meta">2024-01-12</h3>
+                <h3 className="entry-meta txt-meta">HC!</h3>
               </div>
               <a href="/logbook/a-few-cheeky-bets-on-2024" aria-label="Read article">
                 <div className="entry-image">
@@ -96,8 +96,8 @@ export default function Logbook() {
             <div className="entry">
               <div className="entry-content">
                 <h2 className="entry-title">The Strat Tape Vol.1 by House Captain</h2>
-                <h3 className="entry-meta">2023-11-06</h3>
-                <h3 className="entry-meta">HC!</h3>
+                <h3 className="entry-meta txt-meta">2023-11-06</h3>
+                <h3 className="entry-meta txt-meta">HC!</h3>
               </div>
               <a href="/logbook/strattape" aria-label="Read article">
                 <div className="entry-image">
@@ -116,8 +116,8 @@ export default function Logbook() {
             <div className="entry">
               <div className="entry-content">
                 <h2 className="entry-title">House Captain won an Awwward!</h2>
-                <h3 className="entry-meta">2023-08-30</h3>
-                <h3 className="entry-meta">HC!</h3>
+                <h3 className="entry-meta txt-meta">2023-08-30</h3>
+                <h3 className="entry-meta txt-meta">HC!</h3>
               </div>
               <a href="/logbook/awwward" aria-label="Read article">
                 <div className="entry-image">
@@ -136,8 +136,8 @@ export default function Logbook() {
             <div className="entry">
               <div className="entry-content">
                 <h2 className="entry-title">The Word ‘Captain’ in Every Language (and Counting)</h2>
-                <h3 className="entry-meta">2023-08-11</h3>
-                <h3 className="entry-meta">HC!</h3>
+                <h3 className="entry-meta txt-meta">2023-08-11</h3>
+                <h3 className="entry-meta txt-meta">HC!</h3>
               </div>
               <a href="/logbook/the-word-captain-in-every-language-and-counting" aria-label="Read article">
                 <div className="entry-image">

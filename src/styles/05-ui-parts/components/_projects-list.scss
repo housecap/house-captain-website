@@ -74,10 +74,8 @@
     rgba(0, 0, 0, 0)
   );
   color: var(--color-hl);
-  font-family: typography.$font-fkr;
   font-size: 2.5rem;
   letter-spacing: 0.015em;
-  line-height: 1em;
   opacity: 0;
   transform: translateY(spacing.$spc-ss);
   transition: 0.3s 0.1s opacity, 0.5s 0.1s transform;

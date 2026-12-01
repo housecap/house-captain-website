@@ -73,7 +73,7 @@ export default function Home() {
             {projects.map((project) => (
               <li key={project.href}>
                 <Link href={project.href} className="project project--ready">
-                  <h2 className="project-title">
+                  <h2 className="project-title txt-display">
                     <span>{project.title}</span>
                   </h2>
                   <div className="project-image">
