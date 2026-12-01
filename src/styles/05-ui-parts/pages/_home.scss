@@ -1,10 +1,11 @@
 @use "../../01-settings/spacing";
 @use "../../01-settings/typography";
+@use "../../02-tools/mediaqueries";
 
 .o-main.home {
   .intro {
 
-    @media screen and (max-width: 899px) {
+    @include mediaqueries.mq-max('medium-max') {
       display: flex;
       align-items: flex-start;
       position: relative;
@@ -18,7 +19,7 @@
       padding-top: spacing.$spc-s;
       padding-bottom: spacing.$spc-ll + 1rem;
 
-      @media screen and (min-width: 900px) {
+      @include mediaqueries.mq('medium') {
         font-size: clamp(1.5rem, 3.5vw, 8.33vh);
         padding-top: 0;
         line-height: 1em;
@@ -64,7 +65,7 @@
     filter: blur(12px);
   }
 
-  @media screen and (min-width: 900px) {
+  @include mediaqueries.mq('medium') {
     top: 0;
   }
 }

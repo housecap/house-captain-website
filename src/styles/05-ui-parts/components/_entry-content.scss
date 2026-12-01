@@ -1,5 +1,6 @@
 @use "../../01-settings/spacing";
 @use "../../01-settings/typography";
+@use "../../02-tools/mediaqueries";
 
 /* Shared entry body — from Content-3a9bf0c6.css / Image-523caa19.css */
 
@@ -42,7 +43,7 @@
       padding-top: 0;
     }
 
-    @media screen and (min-width: 900px) {
+    @include mediaqueries.mq('medium') {
       width: 50%;
       min-width: 28ch;
       max-width: 100%;
@@ -202,7 +203,7 @@
     }
   }
 
-  @media screen and (min-width: 900px) {
+  @include mediaqueries.mq('medium') {
     .video-play svg {
       width: 5em;
       height: 5em;

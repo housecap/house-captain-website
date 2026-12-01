@@ -1,5 +1,6 @@
 @use "../../01-settings/spacing";
 @use "../../01-settings/typography";
+@use "../../02-tools/mediaqueries";
 
 .project {
   position: relative;
@@ -88,7 +89,7 @@
     transition: 0.5s transform;
   }
 
-  @media screen and (min-width: 900px) {
+  @include mediaqueries.mq('medium') {
     font-size: clamp(2rem, 5.5vw, 4.5rem);
   }
 }

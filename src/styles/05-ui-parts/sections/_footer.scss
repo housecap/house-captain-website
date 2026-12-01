@@ -1,5 +1,6 @@
 @use "../../01-settings/spacing";
 @use "../../01-settings/typography";
+@use "../../02-tools/mediaqueries";
 
 
 .footer {
@@ -7,7 +8,7 @@
     display: grid;
     grid-template-columns: 1fr 1fr;
 
-    @media screen and (min-width: 900px) {
+    @include mediaqueries.mq('medium') {
       grid-template-columns: 50% repeat(auto-fit, minmax(0, 1fr));
     }
   }
@@ -22,7 +23,7 @@
     font-size: 0.75em;
     font-family: typography.$font-aus-con-bold;
 
-    @media screen and (min-width: 1200px) {
+    @include mediaqueries.mq('large') {
       padding-right: spacing.$spc-l;
     }
 

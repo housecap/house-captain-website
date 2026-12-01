@@ -1,5 +1,6 @@
 @use "../../01-settings/spacing";
 @use "../../01-settings/typography";
+@use "../../02-tools/mediaqueries";
 
 /* —— Layout —— */
 
@@ -23,7 +24,7 @@ main.project-single {
       margin-bottom: spacing.$spc;
     }
 
-    @media screen and (min-width: 900px) {
+    @include mediaqueries.mq('medium') {
       display: grid;
     }
   }
@@ -91,7 +92,7 @@ main.project-single {
     padding-bottom: 6em;
   }
 
-  @media screen and (min-width: 900px) {
+  @include mediaqueries.mq('medium') {
     .entry-info__lead {
       padding-bottom: 1em;
     }
@@ -123,13 +124,13 @@ main.project-single {
   text-decoration: none;
   -webkit-tap-highlight-color: transparent;
 
-  @media screen and (min-width: 900px) {
+  @include mediaqueries.mq('medium') {
     display: grid;
     grid-template-columns: 1fr 1fr;
     aspect-ratio: 3 / 1;
   }
 
-  @media screen and (min-width: 1200px) {
+  @include mediaqueries.mq('large') {
     aspect-ratio: 4.5 / 1;
   }
 
@@ -146,7 +147,7 @@ main.project-single {
     -webkit-transform: translateZ(0);
     -webkit-mask-image: -webkit-radial-gradient(circle, white 100%, black 100%);
 
-    @media screen and (min-width: 900px) {
+    @include mediaqueries.mq('medium') {
       aspect-ratio: unset;
     }
 
@@ -179,7 +180,7 @@ main.project-single {
     border: solid #{spacing.$brd-w} var(--color-fg);
     font-size: 1.5em;
 
-    @media screen and (min-width: 900px) {
+    @include mediaqueries.mq('medium') {
       margin-bottom: calc(#{spacing.$brd-w} * -1);
     }
 
@@ -210,7 +211,7 @@ main.project-single {
       letter-spacing: 0;
       transition: 0.3s transform;
 
-      @media screen and (min-width: 900px) {
+      @include mediaqueries.mq('medium') {
         width: 100%;
         margin-top: 0;
         padding: spacing.$spc-s 0;

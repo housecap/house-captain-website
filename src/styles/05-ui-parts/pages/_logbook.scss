@@ -1,5 +1,6 @@
 @use "../../01-settings/spacing";
 @use "../../01-settings/typography";
+@use "../../02-tools/mediaqueries";
 
 .o-main.logbook {
   background-image: linear-gradient(to right,
@@ -10,7 +11,7 @@
   background-repeat: repeat-x;
   margin-bottom: 2.5em;
 
-  @media screen and (min-width: 900px) {
+  @include mediaqueries.mq('medium') {
     margin-bottom: 3em;
   }
 
@@ -19,7 +20,7 @@
     min-height: 45vh;
     min-width: 0;
 
-    @media screen and (min-width: 900px) {
+    @include mediaqueries.mq('medium') {
       min-height: initial;
     }
   }
@@ -43,15 +44,15 @@
       }
     }
 
-    @media screen and (min-width: 480px) {
+    @include mediaqueries.mq('small') {
       font-size: 21.5vw;
     }
 
-    @media screen and (min-width: 900px) {
+    @include mediaqueries.mq('medium') {
       font-size: 22.15vw;
     }
 
-    @media screen and (min-width: 1200px) {
+    @include mediaqueries.mq('large') {
       font-size: 22.4vw;
     }
   }
@@ -59,7 +60,7 @@
   .content {
     padding-bottom: 2em;
 
-    @media screen and (min-width: 900px) {
+    @include mediaqueries.mq('medium') {
       padding-bottom: 1em;
     }
   }
@@ -67,7 +68,7 @@
   .content-title {
     display: none;
 
-    @media screen and (min-width: 900px) {
+    @include mediaqueries.mq('medium') {
       display: flex;
       align-items: flex-end;
       align-content: flex-start;
@@ -79,7 +80,7 @@
   }
 
   .content-title-src {
-    @media screen and (min-width: 900px) {
+    @include mediaqueries.mq('medium') {
       flex-grow: 0;
       position: sticky;
       bottom: 0;
@@ -92,7 +93,7 @@
   }
 
   .entries {
-    @media screen and (min-width: 900px) {
+    @include mediaqueries.mq('medium') {
       grid-column: 2;
     }
   }
@@ -109,7 +110,7 @@
     padding-bottom: 2.5em;
     margin-top: 0.5em;
 
-    @media screen and (min-width: 900px) {
+    @include mediaqueries.mq('medium') {
       padding-bottom: 3em;
     }
 
@@ -135,7 +136,7 @@
   .entry-content {
     padding: spacing.$spc spacing.$spc-s;
 
-    @media screen and (min-width: 900px) {
+    @include mediaqueries.mq('medium') {
       padding: spacing.$spc 0;
     }
   }
@@ -147,7 +148,7 @@
     font-size: 1.25em;
     line-height: 1.2em;
 
-    @media screen and (min-width: 900px) {
+    @include mediaqueries.mq('medium') {
       font-size: 1.5em;
     }
   }

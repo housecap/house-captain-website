@@ -1,5 +1,6 @@
 @use "../../01-settings/spacing";
 @use "../../01-settings/typography";
+@use "../../02-tools/mediaqueries";
 
 @mixin font-fkr-lg {
   font-family: typography.$font-fkr;
@@ -52,11 +53,11 @@ button {
     line-height: 1em;
     text-transform: uppercase;
 
-    @media screen and (min-width: 480px) {
+    @include mediaqueries.mq('small') {
       font-size: 14vw;
     }
 
-    @media screen and (min-width: 900px) {
+    @include mediaqueries.mq('medium') {
       font-size: 9vw;
     }
   }
@@ -65,7 +66,7 @@ button {
     display: none;
   }
 
-  @media screen and (min-width: 900px) {
+  @include mediaqueries.mq('medium') {
     span.short {
       display: none;
     }

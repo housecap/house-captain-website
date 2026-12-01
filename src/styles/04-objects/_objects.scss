@@ -10,7 +10,7 @@
   grid-template-columns: minmax(0, 1fr);
   align-items: start;
 
-  @media screen and (min-width: 900px) {
+  @include mediaqueries.mq('medium') {
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   }
 
@@ -20,7 +20,7 @@
     padding: 0 spacing.$spc-s;
 
     &--sticky {
-      @media screen and (min-width: 900px) {
+      @include mediaqueries.mq('medium') {
         position: sticky;
         top: spacing.$hdr-hg;
       }
@@ -30,7 +30,7 @@
   &__lt {
     padding: 0 spacing.$spc-s spacing.$spc-l;
 
-    @media screen and (min-width: 900px) {
+    @include mediaqueries.mq('medium') {
       padding: 0 0 spacing.$spc-l;
     }
   }
