@@ -62,6 +62,7 @@ main.logbook-single {
   .entry-info__meta {
     padding-bottom: spacing.$spc-s;
     color: var(--color-fg);
+    padding-bottom: spacing.$spc-s;
     animation: blur-in 0.7s 0.3s backwards;
 
     @include mediaqueries.mq('medium') {

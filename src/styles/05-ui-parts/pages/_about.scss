@@ -1,5 +1,6 @@
 @use "../../01-settings/typography";
 @use "../../02-tools/mediaqueries";
+@use "../../01-settings/spacing";
 
 .o-main.about {
   .title {
@@ -26,5 +27,9 @@
     @include mediaqueries.mq('medium') {
       font-size: clamp(2.5rem, 6.5vw, 8rem);
     }
+  }
+
+  .entry-content {
+    padding-bottom: spacing.$spc-l;
   }
 }

@@ -45,6 +45,8 @@ main.project-single {
     order: 2;
     margin-top: auto;
     font-size: clamp(0.75em, 1.2vw, 2em);
+    padding-bottom: spacing.$spc-s;
+
 
     .entry-info__title,
     .entry-info__sub {

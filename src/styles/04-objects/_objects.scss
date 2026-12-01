@@ -31,7 +31,7 @@
     padding: 0 spacing.$spc-s spacing.$spc-l;
 
     @include mediaqueries.mq('medium') {
-      padding: 0 0 spacing.$spc-l;
+      padding: 0 0;
     }
   }
 }
