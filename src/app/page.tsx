@@ -93,8 +93,8 @@ export default function Home() {
         </ul>
       </main>
       <aside className="blog-cta">
-        <Link href="/logbook">
-          <span className="title">Logbook</span>
+        <Link className="btn btn--xxl btn-arrow" href="/logbook">
+          <span className="text">Logbook</span>
           <span className="arrow" aria-hidden="true">
             →
           </span>

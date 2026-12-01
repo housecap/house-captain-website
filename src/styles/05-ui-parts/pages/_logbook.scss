@@ -190,43 +190,8 @@ main.logbook {
     }
   }
 
-  .btn-lg{
+  .btn {
     align-items: flex-start;
-    overflow: hidden;
-
-    .arrow {
-      &::before {
-        content: "\2192";
-        position: absolute;
-        right: 100%;
-        color: var(--color-bg);
-        opacity: 1;
-      }
-
-      &::after {
-        content: "";
-      }
-
-    }
-
-    &:hover {
-      .text {
-        transform: translate(0.15em);
-      }
-
-      .arrow {
-        transform: translate(108%);
-      }
-    }
-
-    &:active {
-      .text {
-        transform: translate(0.25em);
-      }
-      .arrow {
-        transform: translate(125%);
-      }
-    }
   }
 
 }

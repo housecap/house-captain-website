@@ -54,7 +54,10 @@ export default async function LogbookEntryPage({
 
       <div className="content">
         {(entry.content ?? []).map(contentBlock)}
-        <Link href="/logbook" className="btn-lg btn-lg--arrow">
+        <Link
+          href="/logbook"
+          className="btn btn--lg btn-arrow btn-arrow--back"
+        >
           <span className="arrow" aria-hidden="true">
             ←
           </span>

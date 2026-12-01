@@ -6,7 +6,7 @@ export default function Footer(): ReactElement {
     <footer className="footer">
       <ul className="footer-links" aria-label="Contact information">
         <li>
-          <a className="btn-lg" href="mailto:info@housecaptain.co">
+          <a className="btn btn--lg" href="mailto:info@housecaptain.co">
             <span className="short">Email</span>
             <span className="full">info@housecaptain.co</span>
           </a>
@@ -14,7 +14,7 @@ export default function Footer(): ReactElement {
         <li>
           <a
             href="https://www.linkedin.com/company/house-captain"
-            className="btn-lg"
+            className="btn btn--lg"
             target="_blank"
             rel="noreferrer"
           >
@@ -24,7 +24,7 @@ export default function Footer(): ReactElement {
         <li>
           <a
             href="https://instagram.com/houseccaptain"
-            className="btn-lg"
+            className="btn btn--lg"
             target="_blank"
             rel="noreferrer"
           >
