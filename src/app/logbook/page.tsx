@@ -1,9 +1,11 @@
 import CursorTrigger from "@/components/CursorTrigger";
+import LogbookTitleMotion from "@/components/LogbookTitleMotion";
 import MediaRevealImage from "@/components/MediaRevealImage";
 
 export default function Logbook() {
   return (
     <main className="logbook o-main">
+      <LogbookTitleMotion />
       <header className="logbook__hdr">
         <h1 className="title anim-title" aria-label="Logbook">
           <span aria-hidden="true">L</span><span aria-hidden="true">o</span><span aria-hidden="true">g</span><span aria-hidden="true">b</span><span aria-hidden="true">o</span><span aria-hidden="true">o</span><span aria-hidden="true">k</span>

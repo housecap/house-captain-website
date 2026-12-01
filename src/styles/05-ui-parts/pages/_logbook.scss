@@ -45,6 +45,10 @@
       }
     }
 
+    &.anim-title span {
+      opacity: 0;
+    }
+
     @include mediaqueries.mq("small") {
       font-size: 21.5vw;
     }
@@ -71,12 +75,14 @@
 
     @include mediaqueries.mq("medium") {
       display: flex;
+      align-self: stretch;
       align-items: flex-end;
       align-content: flex-start;
       justify-content: flex-start;
       width: 100%;
       min-width: 0;
-      overflow: hidden;
+      min-height: 0;
+      padding: 0;
     }
   }
 
@@ -90,6 +96,10 @@
       line-height: 1em;
       white-space: nowrap;
       visibility: hidden;
+
+      span {
+        opacity: 0;
+      }
     }
   }
 
