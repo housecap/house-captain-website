@@ -2,6 +2,7 @@
 
 import { initNav, type NavController } from "@/lib/animations/nav";
 import {
+  ensureTheme,
   initTheme,
   setTheme,
   THEMES,
@@ -58,6 +59,10 @@ export default function Nav({
   useEffect(() => {
     setThemeState(initTheme());
   }, []);
+
+  useEffect(() => {
+    ensureTheme();
+  }, [pathname]);
 
   useEffect(() => {
     const nav = navRef.current;

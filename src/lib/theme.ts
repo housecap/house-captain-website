@@ -56,6 +56,10 @@ export function applyTheme(theme: Theme): void {
 let activeTheme: Theme | null = null;
 let didInit = false;
 
+export function getActiveTheme(): Theme | null {
+  return activeTheme;
+}
+
 export function setTheme(
   theme?: Theme | null,
   keepExact = false,
@@ -68,8 +72,18 @@ export function setTheme(
   return next;
 }
 
+export function ensureTheme(): Theme | null {
+  if (!activeTheme) return null;
+  applyTheme(activeTheme);
+  return activeTheme;
+}
+
 export function initTheme(): Theme {
-  if (didInit && activeTheme) return activeTheme;
+  if (didInit && activeTheme) {
+    applyTheme(activeTheme);
+    return activeTheme;
+  }
+
   didInit = true;
   const stored = readStoredTheme();
   return stored ? setTheme(stored, false) : setTheme(undefined, false);

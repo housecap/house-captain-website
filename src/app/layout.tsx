@@ -16,7 +16,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body className="theme-none">
+      <body className="theme-none" suppressHydrationWarning>
         <ScrollProvider>
           <SiteNavigation />
           {children}
