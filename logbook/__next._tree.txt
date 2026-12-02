@@ -1,4 +1,4 @@
 :HL["/house-captain-website/_next/static/chunks/3-v4qd__umqkt.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"logbook","h":64,"c":"$Q2"}]]
-0:{"b":"fdPJ7PYXauAVfGRMKLbx6","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"BlkPghPyZg_olxJyZx7qb","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
