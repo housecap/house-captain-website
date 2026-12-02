@@ -1,4 +1,7 @@
+@use "../01-settings/typography";
 @use "../02-tools/mediaqueries";
+
+$font-size-base: typography.$font-size-base;
 
 fieldset {
   margin: 0;
@@ -22,8 +25,8 @@ select {
     }
   }
 
-  @include mediaqueries.mq('small') {
-    // font-size: typography.$font-size-base;
+  @include mediaqueries.mq("small") {
+    font-size: $font-size-base;
   }
 }
 

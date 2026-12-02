@@ -1,5 +1,6 @@
 import "@/styles/main.scss";
 import Footer from "@/components/Footer";
+import SiteCursor from "@/components/SiteCursor";
 import { ScrollProvider } from "@/context/ScrollContext";
 import SiteNavigation from "@/components/SiteNavigation";
 import type { Viewport } from "next";
@@ -15,11 +16,12 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body className="theme-none">
+      <body className="theme-none" suppressHydrationWarning>
         <ScrollProvider>
           <SiteNavigation />
           {children}
           <Footer />
+          <SiteCursor />
         </ScrollProvider>
       </body>
     </html>

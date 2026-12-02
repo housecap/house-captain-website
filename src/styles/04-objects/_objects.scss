@@ -5,28 +5,39 @@
 * General objects - pending to structure
 **/
 
-// Objects relative to theme
-.o-main {
-  display: flex;
-  flex-direction: column;
-}
-
-
-
-
-
-// Text
-.o-text {
-  padding: 48px 0 108px 0;
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-  max-width: 600px;
+.o-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
 
   @include mediaqueries.mq('medium') {
-    padding: 82px 0 172px 0;
-    gap: 24px;
-    max-width: spacing.$maxw-txt-dk;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+
+  &__rt {
+    align-self: start;
+    min-height: 30vh;
+    padding: 0 spacing.$spc-s;
+
+    &--sticky {
+      @include mediaqueries.mq('medium') {
+        position: sticky;
+        top: spacing.$hdr-hg;
+      }
+    }
+  }
+
+  &__lt {
+    padding: 0 spacing.$spc-s spacing.$spc-l;
+
+    @include mediaqueries.mq('medium') {
+      padding: 0 0;
+    }
+  }
+}
+
+.o-text {
+  @include mediaqueries.mq("medium") {
   }
 }
 

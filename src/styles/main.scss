@@ -37,10 +37,12 @@ It’s important not to output any CSS in the first 2 layers.
 - specific UI components. This is where most of our work takes place. We often compose UI components of Objects and Components
 */
 // Components
-@use '05-ui-parts/components/mixed';
 @use '05-ui-parts/components/buttons';
-@use '05-ui-parts/components/intro-logo';
-@use '05-ui-parts/components/projects-list';
+@use '05-ui-parts/components/media-reveal';
+@use '05-ui-parts/components/cards';
+@use '05-ui-parts/components/cursor';
+@use '05-ui-parts/components/entry-content';
+@use '05-ui-parts/components/theme-picker';
 
 //sections
 @use '05-ui-parts/sections/header';
@@ -48,7 +50,6 @@ It’s important not to output any CSS in the first 2 layers.
 @use '05-ui-parts/sections/footer';
 
 //pages
-@use '05-ui-parts/pages/page';
 @use '05-ui-parts/pages/home';
 @use '05-ui-parts/pages/about';
 @use '05-ui-parts/pages/logbook';

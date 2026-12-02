@@ -28,7 +28,7 @@ body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 
-  @media screen and (min-width: 480px) {
+  @include mediaqueries.mq('small') {
     font-size: 1rem;
   }
 }
@@ -36,9 +36,6 @@ body {
 main {
   padding-top: spacing.$hdr-hg;
   min-height: 100vh;
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  align-items: flex-start;
 }
 
 

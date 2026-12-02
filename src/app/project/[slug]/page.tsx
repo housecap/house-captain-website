@@ -1,117 +1,12 @@
-import ProjectVideo from "@/components/ProjectVideo";
-import { assetUrl, getProject, projectSlugs } from "@/lib/projects";
+import { contentBlock } from "@/lib/entries-content";
+import { assetUrl, contentSlugs, getContent } from "@/lib/helpers";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return projectSlugs().map((slug) => ({ slug }));
-}
-
-function spans(children: any[] = [], markDefs: any[] = []) {
-  return children.map((child) => {
-    let node: React.ReactNode = child.text;
-
-    for (const mark of child.marks ?? []) {
-      if (mark === "strong") node = <strong>{node}</strong>;
-      else if (mark === "em") node = <em>{node}</em>;
-      else if (mark === "strike-through") node = <s>{node}</s>;
-      else {
-        const def = markDefs.find((item) => item._key === mark);
-        if (def?._type === "link" && def.href) {
-          node = (
-            <a href={def.href} target="_blank" rel="noreferrer">
-              {node}
-            </a>
-          );
-        }
-      }
-    }
-
-    return <span key={child._key}>{node}</span>;
-  });
-}
-
-function block(item: any) {
-  if (item._type === "block") {
-    const text = (item.children ?? []).map((c: any) => c.text).join("").trim();
-    if (!text) return null;
-    const className =
-      item.style === "blockquote" ? "intro hasPadding" : "hasPadding";
-    return (
-      <p key={item._key} className={className}>
-        {spans(item.children, item.markDefs)}
-      </p>
-    );
-  }
-
-  if (item._type === "blockVideo" && item.srcMp4) {
-    const poster = assetUrl(item.cover?.asset);
-    if (!poster) return null;
-    return (
-      <ProjectVideo
-        key={item._key}
-        src={item.srcMp4}
-        poster={poster}
-        ratio={item.aspectRatio ?? 16 / 9}
-      />
-    );
-  }
-
-  if (item._type === "blockVideoEmbed" && item.url) {
-    const match = /vimeo\.com\/(?:video\/)?(\d+)/i.exec(item.url);
-    const ratio = item.aspectRatio ?? 16 / 9;
-    if (!match) return null;
-    return (
-      <div
-        key={item._key}
-        className="video video--ready video--embed"
-        style={{ "--ratio": ratio }}
-      >
-        <div
-          className="image image--ready image--hasAspect"
-          style={{ "--ratio": ratio }}
-        >
-          <iframe
-            className="image-src"
-            src={`https://player.vimeo.com/video/${match[1]}`}
-            title={item.alt ?? "Project video"}
-            allow="autoplay; fullscreen; picture-in-picture"
-            allowFullScreen
-          />
-        </div>
-      </div>
-    );
-  }
-
-  if (item._type === "image") {
-    const src = assetUrl(item.asset);
-    if (!src) return null;
-    return (
-      <div key={item._key} className="image image--ready">
-        <img className="image-src" src={src} alt="" />
-      </div>
-    );
-  }
-
-  if (item._type === "blockDuoImage") {
-    return (
-      <div key={item._key} className="duo">
-        {(item.source ?? []).map((entry: any) => {
-          const src = assetUrl(entry.source?.asset);
-          if (!src) return null;
-          return (
-            <div key={entry._key} className="image image--ready">
-              <img className="image-src" src={src} alt="" />
-            </div>
-          );
-        })}
-      </div>
-    );
-  }
-
-  return null;
+  return contentSlugs("projects").map((slug) => ({ slug }));
 }
 
 export default async function ProjectPage({
@@ -120,32 +15,36 @@ export default async function ProjectPage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  const project = getProject(slug);
+  const project = getContent("projects", slug);
   if (!project) notFound();
 
   const nextImage = assetUrl(project.next?.image?.asset);
 
   return (
     <>
-      <main className="project-single">
-        <div className="info">
-          <div className="info-content">
-            <div className="info-meta">
-              <h1 className="info-title">{project.name}</h1>
-              <h2 className="info-client">{project.client}</h2>
+      <main className="project-single o-main o-grid">
+        <section className="info entry-info o-grid__rt">
+          <div className="info-content entry-info__content">
+            <div className="info-meta entry-info__meta">
+              <h1 className="info-title entry-info__title txt-display">
+                {project.name}
+              </h1>
+              <h2 className="info-client entry-info__sub txt-display">
+                {project.client}
+              </h2>
             </div>
             {project.intro ? (
-              <div className="info-intro">
-                <p className="intro">{project.intro}</p>
+              <div className="info-intro entry-info__lead">
+                <p className="intro entry-content__lead">{project.intro}</p>
               </div>
             ) : null}
           </div>
-        </div>
+        </section>
 
-        <div className="content" id="scroll-target">
-          {(project.content ?? []).map(block)}
+        <section className="content entry-content o-grid__lt" id="scroll-target">
+          {(project.content ?? []).map(contentBlock)}
 
-          <dl className="content-footer">
+          <dl className="content-footer entry-content__footer txt-meta">
             <dt>Client</dt>
             <dd>
               <span aria-hidden="true">→</span> {project.client}
@@ -173,7 +72,7 @@ export default async function ProjectPage({
               </>
             ) : null}
           </dl>
-        </div>
+        </section>
       </main>
 
       {project.next?.slug && nextImage ? (
@@ -202,7 +101,9 @@ export default async function ProjectPage({
                 />
               </svg>
             </h4>
-            <h3 className="next-content-title">{project.next.name}</h3>
+            <h3 className="next-content-title txt-display">
+              {project.next.name}
+            </h3>
           </div>
         </Link>
       ) : null}

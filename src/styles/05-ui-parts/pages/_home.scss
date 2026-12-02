@@ -1,40 +1,28 @@
 @use "../../01-settings/spacing";
 @use "../../01-settings/typography";
+@use "../../02-tools/mediaqueries";
 
-main.home {
+.o-main.home {
   .intro {
-    align-self: stretch;
 
-    @media screen and (max-width: 899px) {
+    @include mediaqueries.mq-max('medium-max') {
       display: flex;
       align-items: flex-start;
       position: relative;
     }
 
     &-text {
-      display: flex;
-      flex-wrap: wrap;
-      align-content: flex-start;
-      position: sticky;
-      top: spacing.$hdr-hg;
       font-family: typography.$font-aus-con-reg;
-      font-weight: unset;
       font-size: clamp(1.5rem, 8.85vw, 5vh);
       line-height: 1.1em;
-      width: auto;
-      margin-left: spacing.$spc-s;
-      margin-bottom: 1rem;
-      min-height: 50vh;
-      max-width: 13.5ch;
+      max-width: 13ch;
       padding-top: spacing.$spc-s;
-      padding-bottom: spacing.$spc-ll;
+      padding-bottom: spacing.$spc-ll + 1rem;
 
-      @media screen and (min-width: 900px) {
+      @include mediaqueries.mq('medium') {
         font-size: clamp(1.5rem, 3.5vw, 8.33vh);
         padding-top: 0;
-        padding-right: spacing.$spc-s;
         line-height: 1em;
-        max-width: 14ch;
       }
 
       .text {
@@ -50,103 +38,45 @@ main.home {
   }
 }
 
-// LOGBOOK CTA
-.blog-cta {
+// Intro logo
+@keyframes blur-in {
+  0% {
+    opacity: 0;
+    filter: blur(5px);
+  }
+}
+
+.intro-logo {
+  top: 100%;
+  right: 0;
+  position: absolute;
+  z-index: 2;
+  width: 6rem;
+  margin: spacing.$spc spacing.$spc-s;
+  color: var(--color-hl);
+  animation: blur-in 0.5s 0.3s backwards;
+  filter: blur(0);
+  transform: scale(1.0001);
+  transition: 0.5s opacity, 0.5s transform cubic-bezier(0, 0.79, 0.27, 1), 0.3s filter;
+
+  &--scrolled {
+    opacity: 0;
+    transform: scale(0.95);
+    filter: blur(12px);
+  }
+
+  @include mediaqueries.mq('medium') {
+    top: 0;
+  }
+}
+
+.logo {
   display: flex;
-  margin-bottom: calc(#{spacing.$brd-w} * -1);
-  font-family: typography.$font-fkr;
-  font-size: 13vw;
-  letter-spacing: 0;
+  width: 100%;
+  height: auto;
+  color: inherit;
 
-  @media screen and (min-width: 480px) {
-    font-size: 14vw;
-  }
-
-  @media screen and (min-width: 900px) {
-    font-size: 9vw;
-
-    .arrow {
-      margin-right: 0;
-    }
-  }
-
-  a {
-    display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    align-items: baseline;
-    width: 100%;
-    overflow: hidden;
-    padding: spacing.$spc;
-    border: solid #{spacing.$brd-w} var(--color-fg);
-    border-radius: 2rem;
-    font-size: 1em;
-    text-transform: uppercase;
-    -webkit-tap-highlight-color: transparent;
-    transition: 0.5s filter;
-
-    &:focus-visible {
-      outline: none;
-      background: var(--color-fg);
-      color: var(--color-bg);
-    }
-  }
-
-  .title {
-    transform: translate(0);
-    transition: 0.5s transform cubic-bezier(0, 0.79, 0.27, 1);
-  }
-
-  .arrow {
-    position: relative;
-    margin-left: auto;
-    overflow: visible;
-    font-size: 1.1em;
-    transition: 0.6s transform cubic-bezier(0, 0.79, 0.27, 1);
-
-    &::before {
-      content: "\2192";
-      position: absolute;
-      right: 100%;
-      color: var(--color-bg);
-      opacity: 0;
-    }
-  }
-
-  &:hover {
-    a {
-      background: var(--color-fg);
-      color: var(--color-bg);
-      filter: blur(2px);
-      transition-duration: 0.15s;
-    }
-
-    .title {
-      transform: translate(0.1em);
-    }
-
-    .arrow {
-      transform: translate(108%);
-      color: rgba(var(--color-bg-rgba), 0);
-
-      &::before {
-        opacity: 1;
-      }
-    }
-  }
-
-  &:active {
-    a {
-      filter: blur(4px);
-    }
-
-    .title {
-      transform: translate(0.15em);
-    }
-
-    .arrow {
-      transform: translate(110%);
-    }
+  path {
+    fill: currentColor;
   }
 }

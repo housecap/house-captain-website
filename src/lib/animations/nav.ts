@@ -6,127 +6,7 @@
  * Theme tray open/close is wired here; theme apply lives in src/lib/theme.ts.
  */
 
-function cubic(bezier: number[]): string {
-  return `cubic-bezier(${bezier.join(",")})`;
-}
-
-function easeIn(t: number): number {
-  return t * t;
-}
-
-function stagger(
-  interval: number,
-  {
-    start = 0,
-    from = "first",
-    easing,
-  }: {
-    start?: number;
-    from?: "first" | "last";
-    easing?: "ease-in";
-  } = {},
-): (i: number, total: number) => number {
-  return (i, total) => {
-    const fromIndex = from === "last" ? total - 1 : 0;
-    const distance = Math.abs(fromIndex - i);
-
-    let delaySec: number;
-    if (easing && total > 1) {
-      const progress = distance / (total - 1);
-      const eased = easing === "ease-in" ? easeIn(progress) : progress;
-      delaySec = start + eased * interval * (total - 1);
-    } else {
-      delaySec = start + distance * interval;
-    }
-
-    return delaySec * 1000;
-  };
-}
-
-type AnimateTarget =
-  | string
-  | Element
-  | Element[]
-  | NodeListOf<Element>
-  | HTMLElement[];
-
-type MotionKeyframes = Record<string, unknown>;
-
-type AnimateOptions = {
-  duration?: number;
-  delay?: number | ((index: number, total: number) => number);
-  easing?: string | number[];
-};
-
-function toElements(target: AnimateTarget): Element[] {
-  if (typeof target === "string") return [...document.querySelectorAll(target)];
-  if (target instanceof Element) return [target];
-  return [...target];
-}
-
-function cancelAnimations(target: AnimateTarget | null | undefined): void {
-  if (target == null) return;
-  toElements(target).forEach((el) => {
-    el.getAnimations().forEach((animation) => {
-      animation.cancel();
-    });
-  });
-}
-
-function normalizeKeyframes(kf: MotionKeyframes): Keyframe[] {
-  const keys = Object.keys(kf);
-  const first = kf[keys[0]];
-  const len = Array.isArray(first) ? first.length : 1;
-
-  return Array.from({ length: len }, (_, i) => {
-    const frame: Keyframe = {};
-    for (const key of keys) {
-      const val = Array.isArray(kf[key]) ? (kf[key] as unknown[])[i] : kf[key];
-      if (key === "scale") {
-        frame.transform = `scale(${val})`;
-      } else if (key === "height") {
-        if (val == null) continue;
-        frame.height = typeof val === "number" ? `${val}px` : String(val);
-      } else if (val != null) {
-        frame[key] = val as string | number;
-      }
-    }
-    return frame;
-  });
-}
-
-function animate(
-  target: AnimateTarget,
-  keyframes: MotionKeyframes,
-  options: AnimateOptions = {},
-): { finished: Promise<void>; animations: Animation[] } {
-  const elements = toElements(target);
-  const { duration = 0.3, delay = 0, easing = "ease" } = options;
-  const durationMs = duration * 1000;
-  const easingCss = Array.isArray(easing) ? cubic(easing) : easing;
-  const frames = normalizeKeyframes(keyframes);
-
-  cancelAnimations(elements);
-
-  const animations = elements.map((el, i) => {
-    const d =
-      typeof delay === "function" ? delay(i, elements.length) : delay * 1000;
-
-    return el.animate(frames, {
-      duration: durationMs,
-      delay: d,
-      easing: easingCss,
-      fill: "forwards",
-    });
-  });
-
-  return {
-    finished: Promise.all(
-      animations.map((a) => a.finished.catch(() => undefined)),
-    ).then(() => undefined),
-    animations,
-  };
-}
+import { animate, cancelAnimations, stagger } from "./motion";
 
 function clearInline(el: HTMLElement): void {
   el.style.cssText = "";
@@ -314,18 +194,32 @@ export function initNav({
       themeToggle.classList.toggle("active", themeOpen);
     }
 
-    if (homeButton) {
-      homeButton.classList.toggle("active", path === "/");
-    }
-
-    nav.querySelectorAll<HTMLAnchorElement>(".section a.pill").forEach((link) => {
-      const href = link.getAttribute("href") || "";
-      if (href === "/" || href === "") {
-        link.classList.toggle("active", path === "/");
-        return;
+    function pathMatchesHref(href: string): boolean {
+      if (href === "/" || href === "") return path === "/";
+      if (href === "/about") {
+        return path === "/about" || path.startsWith("/about/");
+      }
+      if (href === "/logbook") {
+        return path === "/logbook" || path.startsWith("/logbook/");
       }
       const token = href.replace(/^\/project\//, "").replace(/^\//, "");
-      link.classList.toggle("active", Boolean(token) && path.includes(token));
+      return Boolean(token) && path.includes(token);
+    }
+
+    nav
+      .querySelectorAll<HTMLAnchorElement>(":scope > ul > li > a.pill")
+      .forEach((link) => {
+        link.classList.toggle(
+          "active",
+          pathMatchesHref(link.getAttribute("href") || ""),
+        );
+      });
+
+    nav.querySelectorAll<HTMLAnchorElement>(".section a.pill").forEach((link) => {
+      link.classList.toggle(
+        "active",
+        pathMatchesHref(link.getAttribute("href") || ""),
+      );
     });
   }
 

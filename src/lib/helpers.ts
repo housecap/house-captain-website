@@ -1,17 +1,21 @@
 import fs from "node:fs";
 import path from "node:path";
 
-const DIR = path.join(process.cwd(), "src/content/projects");
+type ContentCollection = "logbook" | "projects";
 
-export function projectSlugs(): string[] {
+function contentDir(collection: ContentCollection) {
+  return path.join(process.cwd(), "src/content", collection);
+}
+
+export function contentSlugs(collection: ContentCollection): string[] {
   return fs
-    .readdirSync(DIR)
+    .readdirSync(contentDir(collection))
     .filter((file) => file.endsWith(".json"))
     .map((file) => file.replace(/\.json$/, ""));
 }
 
-export function getProject(slug: string) {
-  const file = path.join(DIR, `${slug}.json`);
+export function getContent(collection: ContentCollection, slug: string) {
+  const file = path.join(contentDir(collection), `${slug}.json`);
   if (!fs.existsSync(file)) return null;
   return JSON.parse(fs.readFileSync(file, "utf8"));
 }

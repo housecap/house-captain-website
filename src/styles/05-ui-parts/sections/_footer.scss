@@ -1,120 +1,69 @@
 @use "../../01-settings/spacing";
 @use "../../01-settings/typography";
+@use "../../02-tools/mediaqueries";
 
-.footer-links {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
 
-  @media screen and (min-width: 900px) {
-    grid-template-columns: 50% repeat(auto-fit, minmax(0, 1fr));
-  }
-}
+.footer {
+  &-links {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
 
-.footer-link {
-  display: flex;
-  font-family: typography.$font-fkr;
-  text-decoration: none;
-  font-size: 1.35rem;
-  text-align: center;
-  justify-content: center;
-  letter-spacing: 0.05em;
-  width: 100%;
-  border-radius: 2rem;
-  border: solid #{spacing.$brd-w} var(--color-fg);
-  padding: spacing.$spc-s;
-  margin-bottom: calc(#{spacing.$brd-w} * -1);
-  -webkit-tap-highlight-color: transparent;
-  transition: 0.5s filter;
-
-  span.full {
-    display: none;
-  }
-
-  @media screen and (min-width: 900px) {
-    span.short {
-      display: none;
-    }
-
-    span.full {
-      display: flex;
+    @include mediaqueries.mq('medium') {
+      grid-template-columns: 50% repeat(auto-fit, minmax(0, 1fr));
     }
   }
 
-  &:hover,
-  &:active,
-  &:focus-visible {
-    background: var(--color-fg);
-    color: var(--color-bg);
-    transition-duration: 0.15s;
-  }
+  &-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    padding: spacing.$spc;
+    border: solid #{spacing.$brd-w} var(--color-fg);
+    border-radius: 1.75rem;
+    font-size: 0.75em;
+    font-family: typography.$font-aus-con-bold;
 
-  &:focus-visible {
-    outline: none;
-  }
+    @include mediaqueries.mq('large') {
+      padding-right: spacing.$spc-l;
+    }
 
-  &:hover {
-    filter: blur(2px);
-  }
+    p {
+      max-width: clamp(9rem, 60%, 46ch);
+      white-space: pre-line;
+    }
 
-  &:active {
-    filter: blur(4px);
-  }
-}
+    .logo {
+      width: 3.25rem;
+      height: 3.25rem;
 
-.footer-meta {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-end;
-  padding: spacing.$spc;
-  border: solid #{spacing.$brd-w} var(--color-fg);
-  border-radius: 1.75rem;
-  font-size: 0.75em;
-  font-family: typography.$font-aus-con-bold;
+      svg {
+        width: 100%;
+        height: auto;
+        transition: 0.15s transform;
 
-  @media screen and (min-width: 1200px) {
-    padding-right: spacing.$spc-l;
-  }
-
-  a {
-    -webkit-tap-highlight-color: transparent;
-  }
-
-  p {
-    max-width: clamp(9rem, 60%, 46ch);
-    white-space: pre-line;
-  }
-
-  .logo {
-    width: 3.25rem;
-    height: 3.25rem;
-
-    svg {
-      width: 100%;
-      height: auto;
-      transition: 0.15s transform;
-
-      path {
-        fill: transparent;
-        stroke: currentColor;
-        stroke-linecap: round;
-        stroke-width: 12;
-        transition:
-          0.5s stroke-width,
-          0.7s filter;
+        path {
+          fill: transparent;
+          stroke: currentColor;
+          stroke-linecap: round;
+          stroke-width: 12;
+          transition:
+            0.5s stroke-width,
+            0.7s filter;
+        }
       }
-    }
 
-    &:hover svg path {
-      fill: var(--color-fg);
-      filter: blur(8px);
-    }
-
-    &:active svg {
-      transform: scale(0.95);
-
-      path {
+      &:hover svg path {
+        fill: var(--color-fg);
         filter: blur(8px);
-        transition-duration: 0.15s;
+      }
+
+      &:active svg {
+        transform: scale(0.95);
+
+        path {
+          filter: blur(8px);
+          transition-duration: 0.15s;
+        }
       }
     }
   }

@@ -2,6 +2,17 @@
 
 /* Text */
 
+.txt-meta {
+  font-family: typography.$font-aus-con-reg;
+  letter-spacing: -0.02em;
+  line-height: 1.2em;
+}
+
+.txt-display {
+  font-family: typography.$font-fkr;
+  line-height: 1em;
+}
+
 .uppercase {
   text-transform: uppercase;
 }

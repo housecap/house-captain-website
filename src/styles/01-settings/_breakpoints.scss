@@ -1,10 +1,10 @@
 /**
  * Breakpoints
  */
- 
- $breakpoints: (
-  'small': 600px,
-  'medium': 992px,
-  'large': 1200px,
-  'xxl': 1450px
+
+$breakpoints: (
+  "small": 480px,
+  "medium": 900px,
+  "medium-max": 899px,
+  "large": 1200px,
 );

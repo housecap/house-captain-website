@@ -1,4 +1,6 @@
+import CursorTrigger from "@/components/CursorTrigger";
 import IntroLogo from "@/components/IntroLogo";
+import ProjectCardReveal from "@/components/ProjectCardReveal";
 import Link from "next/link";
 
 const projects = [
@@ -52,49 +54,50 @@ const projects = [
 export default function Home() {
   return (
     <>
-      <main className="home">
-        <span className="intro">
+      <main className="home o-main o-grid">
+        <section className="o-grid__rt o-grid__rt--sticky">
+          <div className="intro">
+            <h1
+              className="intro-text"
+              aria-label="Welcome to House Captain. A London-based strategy studio. We fuse cultural insight, research and storytelling to help unlock your brand brain's missing pieces."
+            >
+              <span className="text" aria-hidden="true">
+                Welcome to House Captain. A London-based strategy studio. We fuse
+                cultural insight, research and storytelling to help unlock your brand
+                brain&apos;s missing pieces.
+              </span>
+            </h1>
+          </div>
+        </section>
+        <section className="o-grid__lt">
           <IntroLogo />
-          <h1
-            className="intro-text"
-            aria-label="Welcome to House Captain. A London-based strategy studio. We fuse cultural insight, research and storytelling to help unlock your brand brain's missing pieces."
-          >
-            <span className="text" aria-hidden="true">
-              Welcome to House Captain. A London-based strategy studio. We fuse
-              cultural insight, research and storytelling to help unlock your brand
-              brain's missing pieces.
-            </span>
-          </h1>
-        </span>
-        <ul className="projects" id="scroll-target" aria-label="Projects">
-          {projects.map((project) => (
-            <li key={project.href}>
-              <Link href={project.href} className="project project--ready">
-                <h2 className="project-title">
-                  <span>{project.title}</span>
-                </h2>
-                <div className="project-image">
-                  <div className="image">
-                    <img
-                      className="image-src"
-                      src={project.src}
-                      alt=""
-                    />
-                  </div>
-                </div>
-              </Link>
+          <ul className="project-cards" id="scroll-target" aria-label="Projects">
+            {projects.map((project) => (
+              <li key={project.href}>
+                <CursorTrigger
+                  mode="open"
+                  activeClass="project-card--active"
+                  listenSelector=".project-card"
+                >
+                  <ProjectCardReveal
+                    href={project.href}
+                    title={project.title}
+                    src={project.src}
+                  />
+                </CursorTrigger>
+              </li>
+            ))}
+            <li>
+              <span className="project-card__dummy">
+                <h3>Coming soon</h3>
+              </span>
             </li>
-          ))}
-          <li>
-            <span className="dummy">
-              <h3>Coming soon</h3>
-            </span>
-          </li>
-        </ul>
+          </ul>
+        </section>
       </main>
-      <aside className="blog-cta">
-        <Link href="/logbook">
-          <span className="title">Logbook</span>
+      <aside>
+        <Link className="btn btn--xxl btn-arrow" href="/logbook">
+          <span className="text">Logbook</span>
           <span className="arrow" aria-hidden="true">
             →
           </span>
