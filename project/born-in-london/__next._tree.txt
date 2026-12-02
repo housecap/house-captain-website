@@ -1,10 +1,6 @@
-:HL["/house-captain-website/_next/static/chunks/1r3ca82oz90ec.css","style"]
-:HL["https://cdn.sanity.io/images/r11w86qm/production/df0da61da407b34e7962c95bcb66de693ef299c3-6240x4160.jpg","image"]
-:HL["https://cdn.sanity.io/images/r11w86qm/production/fc9ce0d3a050665c19de68bbe5948432bab1db16-4160x6240.jpg","image"]
-:HL["https://cdn.sanity.io/images/r11w86qm/production/53a8d5ab8e490e3f32af7313e61b5d5ebeb21287-6240x4160.jpg","image"]
-:HL["https://cdn.sanity.io/images/r11w86qm/production/9e9c0ff115e5eceff0c4ab70afb0d3383947ef78-6240x4160.jpg","image"]
+:HL["/house-captain-website/_next/static/chunks/3-v4qd__umqkt.css","style"]
 :HL["https://cdn.sanity.io/images/r11w86qm/production/2603b61e59a249aa1526c0eeb9bdde98e9f13417-1116x1446.png","image"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"born-in-london","s":[]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":"project","h":131136,"c":"$Q2"}]]
-0:{"b":"OuwKCTLNEOnNOrY1nUKX3","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
+0:{"b":"fdPJ7PYXauAVfGRMKLbx6","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}

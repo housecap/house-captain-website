@@ -1,11 +1,6 @@
-:HL["/house-captain-website/_next/static/chunks/1r3ca82oz90ec.css","style"]
-:HL["https://cdn.sanity.io/images/r11w86qm/production/ff8bcda178cf85bd35b861c2c3d3598a4480c9cf-4000x5000.jpg","image"]
-:HL["https://cdn.sanity.io/images/r11w86qm/production/c70489a02c31a901b8c26006542946c57b389680-4000x5000.jpg","image"]
-:HL["https://cdn.sanity.io/images/r11w86qm/production/79e0206b6e154619ca9aa248d5dd6aff3cd79648-4000x5000.jpg","image"]
-:HL["https://cdn.sanity.io/images/r11w86qm/production/b3267c707c32848f8dc57df8074b6ece37f698d1-4112x5140.jpg","image"]
-:HL["https://cdn.sanity.io/images/r11w86qm/production/f2af463b7e517bdda423a57947b63b31bfa8cb07-3930x4912.jpg","image"]
+:HL["/house-captain-website/_next/static/chunks/3-v4qd__umqkt.css","style"]
 :HL["https://cdn.sanity.io/images/r11w86qm/production/2603b61e59a249aa1526c0eeb9bdde98e9f13417-1116x1446.png","image"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"trap","s":[]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":"project","h":131136,"c":"$Q2"}]]
-0:{"b":"OuwKCTLNEOnNOrY1nUKX3","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
+0:{"b":"fdPJ7PYXauAVfGRMKLbx6","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}

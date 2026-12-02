@@ -1,7 +1,5 @@
-:HL["/house-captain-website/_next/static/chunks/1r3ca82oz90ec.css","style"]
-:HL["https://cdn.sanity.io/images/r11w86qm/production/956e660d8166b47dd7eb3e821150282ede862606-2400x2400.png","image"]
-:HL["https://cdn.sanity.io/images/r11w86qm/production/49b716a21ffb50dc9b33c691ad39f2dbd985fc8a-2400x2400.png","image"]
+:HL["/house-captain-website/_next/static/chunks/3-v4qd__umqkt.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"civicdiscourse","s":[]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":"logbook","h":131136,"c":"$Q2"}]]
-0:{"b":"OuwKCTLNEOnNOrY1nUKX3","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
+0:{"b":"fdPJ7PYXauAVfGRMKLbx6","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
