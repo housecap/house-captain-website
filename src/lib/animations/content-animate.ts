@@ -154,6 +154,7 @@ export function runEntrance(
 
   let active = true;
   const animations: Animation[] = [];
+  const promoteTimers: number[] = [];
 
   for (let i = 0; i < elements.length; i += 1) {
     const el = elements[i];
@@ -161,10 +162,20 @@ export function runEntrance(
 
     el.getAnimations().forEach((a) => a.cancel());
     el.style.opacity = "0";
-    el.style.willChange = "opacity, transform";
 
     const delay =
       delayFn != null ? delayFn(i, elements.length) : fixedDelayMs;
+
+    const promote = (): void => {
+      if (!active) return;
+      el.style.willChange = "opacity, transform";
+    };
+
+    if (delay > 0) {
+      promoteTimers.push(window.setTimeout(promote, delay));
+    } else {
+      promote();
+    }
 
     const animation = el.animate(keyframes, {
       duration: durationMs,
@@ -173,7 +184,7 @@ export function runEntrance(
       fill: "forwards",
     });
 
-    animation.finished
+    void animation.finished
       .then(() => {
         if (!active) return;
         el.style.opacity = "1";
@@ -192,6 +203,7 @@ export function runEntrance(
 
   return () => {
     active = false;
+    promoteTimers.forEach((id) => window.clearTimeout(id));
     animations.forEach((a) => a.cancel());
     elements.forEach((el) => {
       if (!(el instanceof HTMLElement)) return;
