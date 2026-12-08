@@ -13,7 +13,7 @@ type SpanChild = {
   marks?: string[];
 };
 
-type ContentBlock = {
+export type ContentBlock = {
   _key?: string;
   _type?: string;
   style?: string;

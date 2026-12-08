@@ -5,13 +5,14 @@ import { contentBlock } from "@/lib/entries-content";
 import { assetUrl } from "@/lib/helpers";
 import { client } from "@/sanity/lib/client";
 import { PROJECT_QUERY, PROJECT_SLUGS_QUERY } from "@/sanity/queries/single-project";
+import type { ProjectDetail, SlugRow } from "@/sanity/types";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
 export const dynamicParams = false;
 
 export async function generateStaticParams() {
-  const projects = await client.fetch(PROJECT_SLUGS_QUERY);
+  const projects = await client.fetch<SlugRow[]>(PROJECT_SLUGS_QUERY);
 
   return projects.map((project) => ({
     slug: project.slug,
@@ -24,7 +25,7 @@ export default async function ProjectPage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  const project = await client.fetch(PROJECT_QUERY, { slug });
+  const project = await client.fetch<ProjectDetail>(PROJECT_QUERY, { slug });
   if (!project) notFound();
 
   const nextImage = assetUrl(project.next?.image?.asset);

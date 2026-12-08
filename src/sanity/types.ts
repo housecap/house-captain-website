@@ -1,0 +1,65 @@
+import type { ContentBlock } from "@/lib/entries-content";
+
+export type SanityAsset = {
+  _id?: string | null;
+  url?: string | null;
+} | null;
+
+export type SanityImage = {
+  alt?: string | null;
+  asset?: SanityAsset;
+  aspectRatio?: number | null;
+} | null;
+
+export type ProjectCard = {
+  _id?: string | null;
+  name?: string | null;
+  slug?: string | null;
+  image?: SanityImage;
+} | null;
+
+export type PageFront = {
+  intro?: string | null;
+  selection?: ProjectCard[] | null;
+  about?: {
+    title?: string | null;
+    image?: SanityImage;
+  } | null;
+} | null;
+
+export type LogListItem = {
+  _id: string;
+  title?: string | null;
+  slug?: string | null;
+  date?: string | null;
+  author?: string | null;
+  image?: SanityImage;
+};
+
+export type SlugRow = {
+  slug: string;
+};
+
+export type ProjectDetail = {
+  name?: string | null;
+  client?: string | null;
+  slug?: string | null;
+  intro?: string | null;
+  date?: string | null;
+  services?: string[] | null;
+  content?: ContentBlock[] | null;
+  next?: {
+    name?: string | null;
+    slug?: string | null;
+    image?: SanityImage;
+  } | null;
+} | null;
+
+export type LogDetail = {
+  title?: string | null;
+  slug?: string | null;
+  date?: string | null;
+  author?: string | null;
+  image?: SanityImage;
+  content?: ContentBlock[] | null;
+} | null;

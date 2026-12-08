@@ -4,13 +4,14 @@ import { contentBlock } from "@/lib/entries-content";
 import { assetUrl } from "@/lib/helpers";
 import { client } from "@/sanity/lib/client";
 import { LOG_QUERY, LOG_SLUGS_QUERY } from "@/sanity/queries/single-logbook";
+import type { LogDetail, SlugRow } from "@/sanity/types";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
 export const dynamicParams = false;
 
 export async function generateStaticParams() {
-  const logs = await client.fetch(LOG_SLUGS_QUERY);
+  const logs = await client.fetch<SlugRow[]>(LOG_SLUGS_QUERY);
 
   return logs.map((log) => ({
     slug: log.slug,
@@ -23,7 +24,7 @@ export default async function LogbookEntryPage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  const entry = await client.fetch(LOG_QUERY, { slug });
+  const entry = await client.fetch<LogDetail>(LOG_QUERY, { slug });
   if (!entry) notFound();
 
   const hero = assetUrl(entry.image?.asset);
