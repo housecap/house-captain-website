@@ -16,6 +16,7 @@ type MediaBlock = {
   cover?: { asset?: MediaAsset } | null;
   source?: Array<{
     _key?: string;
+    alt?: string;
     source?: { asset?: MediaAsset } | null;
   }>;
 };
@@ -63,7 +64,7 @@ export function contentMedia(item: MediaBlock): ReactNode {
   if (item._type === "image") {
     const src = assetUrl(item.asset);
     if (!src) return null;
-    return <MediaRevealImage key={item._key} src={src} />;
+    return <MediaRevealImage key={item._key} src={src} alt={item.alt ?? ""} />;
   }
 
   if (item._type === "blockDuoImage") {
@@ -72,7 +73,13 @@ export function contentMedia(item: MediaBlock): ReactNode {
         {(item.source ?? []).map((entry) => {
           const src = assetUrl(entry.source?.asset);
           if (!src) return null;
-          return <MediaRevealImage key={entry._key} src={src} />;
+          return (
+            <MediaRevealImage
+              key={entry._key}
+              src={src}
+              alt={entry.alt ?? ""}
+            />
+          );
         })}
       </div>
     );
