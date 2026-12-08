@@ -33,7 +33,7 @@ export default async function ProjectPage({
     <>
       <main className="project-single o-main o-grid">
         <ProjectTitleMotion />
-        <EntranceMotion content />
+        <EntranceMotion content projectIntro />
         <section className="info entry-info o-grid__rt">
           <div className="info-content entry-info__content">
             <div className="info-meta entry-info__meta bottom">
@@ -46,7 +46,9 @@ export default async function ProjectPage({
             </div>
             {project.intro ? (
               <div className="info-intro entry-info__lead">
-                <p className="intro entry-content__lead">{project.intro}</p>
+                <p className="intro entry-content__lead anim-text">
+                  {project.intro}
+                </p>
               </div>
             ) : null}
           </div>

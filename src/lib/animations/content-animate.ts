@@ -6,7 +6,8 @@ export type EntrancePresetName =
   | "rise"
   | "fade"
   | "hero"
-  | "aboutTitle";
+  | "aboutTitle"
+  | "words";
 
 type EntranceOptions = {
   preset?: EntrancePresetName;
@@ -75,6 +76,16 @@ export const PRESETS: Record<EntrancePresetName, EntranceOptions> = {
     stagger: 0.1,
     staggerStart: 0.2,
     easing: [...EASING_TITLE],
+  },
+  words: {
+    keyframes: {
+      opacity: [0, 1],
+      filter: ["blur(8px)", "blur(0)"],
+    },
+    duration: 0.45,
+    stagger: 0.005,
+    staggerStart: 0.2,
+    easing: "ease",
   },
 };
 

@@ -40,7 +40,7 @@ export default async function Home() {
   return (
     <>
       <main className="home o-main o-grid">
-        <EntranceMotion homeProjects />
+        <EntranceMotion homeProjects homeIntro />
         <section className="o-grid__rt o-grid__rt--sticky">
           <div className="intro">
             <h1 className="intro-text" aria-label={intro}>

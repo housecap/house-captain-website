@@ -1,6 +1,10 @@
 "use client";
 
 import {
+  initHomeIntroAnimText,
+  initProjectIntroAnimText,
+} from "@/lib/animations/anim-text";
+import {
   initAboutTitleEntrance,
   initContentAnimate,
   initHomeProjectsEntrance,
@@ -15,6 +19,8 @@ type EntranceMotionProps = {
   homeProjects?: boolean;
   logbookEntry?: boolean;
   logHero?: boolean;
+  homeIntro?: boolean;
+  projectIntro?: boolean;
 };
 
 export default function EntranceMotion({
@@ -23,6 +29,8 @@ export default function EntranceMotion({
   homeProjects = false,
   logbookEntry = false,
   logHero = false,
+  homeIntro = false,
+  projectIntro = false,
 }: EntranceMotionProps): ReactElement | null {
   useEffect(() => {
     const stops: Array<() => void> = [];
@@ -32,9 +40,19 @@ export default function EntranceMotion({
     if (homeProjects) stops.push(initHomeProjectsEntrance());
     if (logbookEntry) stops.push(initLogbookEntryEntrance());
     if (logHero) stops.push(initLogHeroEntrance());
+    if (homeIntro) stops.push(initHomeIntroAnimText());
+    if (projectIntro) stops.push(initProjectIntroAnimText());
 
     return () => stops.forEach((stop) => stop());
-  }, [content, aboutTitle, homeProjects, logbookEntry, logHero]);
+  }, [
+    content,
+    aboutTitle,
+    homeProjects,
+    logbookEntry,
+    logHero,
+    homeIntro,
+    projectIntro,
+  ]);
 
   return null;
 }

@@ -92,6 +92,20 @@ main.project-single {
 
   .entry-info__lead {
     padding-bottom: 6em;
+
+    .text {
+      display: flex;
+      font-family: inherit;
+      font-size: inherit;
+      color: inherit;
+      letter-spacing: inherit;
+      flex-wrap: wrap;
+      align-content: flex-start;
+
+      > span {
+        margin-right: 0.195em;
+      }
+    }
   }
 
   @include mediaqueries.mq('medium') {
