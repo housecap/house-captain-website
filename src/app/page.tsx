@@ -1,4 +1,5 @@
 import CursorTrigger from "@/components/CursorTrigger";
+import EntranceMotion from "@/components/EntranceMotion";
 import IntroLogo from "@/components/IntroLogo";
 import ProjectCardReveal from "@/components/ProjectCardReveal";
 import { assetUrl } from "@/lib/helpers";
@@ -39,6 +40,7 @@ export default async function Home() {
   return (
     <>
       <main className="home o-main o-grid">
+        <EntranceMotion homeProjects />
         <section className="o-grid__rt o-grid__rt--sticky">
           <div className="intro">
             <h1 className="intro-text" aria-label={intro}>

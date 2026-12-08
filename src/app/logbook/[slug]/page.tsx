@@ -1,3 +1,4 @@
+import EntranceMotion from "@/components/EntranceMotion";
 import MediaRevealImage from "@/components/MediaRevealImage";
 import { contentBlock } from "@/lib/entries-content";
 import { assetUrl } from "@/lib/helpers";
@@ -30,6 +31,7 @@ export default async function LogbookEntryPage({
 
   return (
     <main className="logbook-single">
+      <EntranceMotion logHero content />
       {hero ? (
         <div className="image entry-hero">
           <MediaRevealImage

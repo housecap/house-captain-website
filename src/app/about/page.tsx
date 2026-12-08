@@ -1,3 +1,4 @@
+import EntranceMotion from "@/components/EntranceMotion";
 import { contentBlock } from "@/lib/entries-content";
 import { client } from "@/sanity/lib/client";
 import { PAGE_ABOUT_QUERY } from "@/sanity/queries/pages";
@@ -9,6 +10,7 @@ export default async function About() {
 
   return (
     <main className="about o-main o-grid">
+      <EntranceMotion aboutTitle content />
       <section className="o-grid__rt o-grid__rt--sticky">
         <div className="title">
           <h1>

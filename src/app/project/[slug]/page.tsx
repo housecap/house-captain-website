@@ -1,4 +1,5 @@
 import CursorTrigger from "@/components/CursorTrigger";
+import EntranceMotion from "@/components/EntranceMotion";
 import ProjectTitleMotion from "@/components/ProjectTitleMotion";
 import { contentBlock } from "@/lib/entries-content";
 import { assetUrl } from "@/lib/helpers";
@@ -32,6 +33,7 @@ export default async function ProjectPage({
     <>
       <main className="project-single o-main o-grid">
         <ProjectTitleMotion />
+        <EntranceMotion content />
         <section className="info entry-info o-grid__rt">
           <div className="info-content entry-info__content">
             <div className="info-meta entry-info__meta bottom">

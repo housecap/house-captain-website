@@ -1,4 +1,5 @@
 import CursorTrigger from "@/components/CursorTrigger";
+import EntranceMotion from "@/components/EntranceMotion";
 import LogbookTitleMotion from "@/components/LogbookTitleMotion";
 import MediaRevealImage from "@/components/MediaRevealImage";
 import { assetUrl } from "@/lib/helpers";
@@ -12,6 +13,7 @@ export default async function Logbook() {
   return (
     <main className="logbook o-main">
       <LogbookTitleMotion />
+      <EntranceMotion logbookEntry />
       <header className="logbook__hdr">
         <h1 className="title anim-title" aria-label="Logbook">
           <span aria-hidden="true">L</span>

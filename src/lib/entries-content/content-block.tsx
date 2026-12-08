@@ -59,18 +59,19 @@ function spans(children: SpanChild[] = [], markDefs: MarkDef[] = []) {
 export function contentBlock(item: ContentBlock): ReactNode {
   if (item._type === "block") {
     const text = (item.children ?? []).map((c) => c.text ?? "").join("");
-    const className =
-      item.style === "blockquote"
-        ? "intro hasPadding entry-content__lead"
-        : "hasPadding";
+    const isLead = item.style === "blockquote";
 
     if (!text.trim()) {
       return (
-        <p key={item._key} className={className}>
+        <p key={item._key} className="hasPadding">
           <br />
         </p>
       );
     }
+
+    const className = isLead
+      ? "content-animate intro hasPadding entry-content__lead"
+      : "content-animate hasPadding";
 
     return (
       <p key={item._key} className={className}>

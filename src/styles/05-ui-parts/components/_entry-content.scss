@@ -67,6 +67,11 @@
   }
 }
 
+/* Entrance markers — motion is WAAPI in content-animate.ts (no keyframes here) */
+.content .content-animate,
+.content .entrance {
+}
+
 /* —— Video entry interactions —— */
 
 .entry-content {
