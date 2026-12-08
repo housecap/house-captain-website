@@ -1,35 +1,39 @@
 /**
  * Colors
+ * Phase 1 house palette (accessibility contrast update).
  */
 
 // Red
-$red-dark: #BC3731;
-$red-dark-rgb: 188, 55, 49;
-$red-light: #FFD3D1;
-$red-light-rgb: 255, 211, 209;
-$red: #FF2F26;
+$red-dark: #7A0A0A;
+$red-dark-rgb: 122, 10, 10;
+$red-light: #FFDAD6;
+$red-light-rgb: 255, 218, 214;
+$red: #FF4A3D;
+$red-rgb: 255, 74, 61;
 
 // Yellow
-$yellow-dark: #E0AB43;
-$yellow-dark-rgb: 224, 171, 67;
-$yellow-light: #DFDCCA;
-$yellow-light-rgb: 223, 220, 202;
-$yellow: #FFD600;
+$yellow-dark: #FFC400;
+$yellow-dark-rgb: 255, 196, 0;
+$yellow-light: #FFF5C2;
+$yellow-light-rgb: 255, 245, 194;
+$yellow: #FFE600;
+$yellow-rgb: 255, 230, 0;
 
-// Green
-$green-dark: #33764C;
-$green-dark-rgb: 51, 118, 76;
-$green-light: #D2FFE3;
-$green-light-rgb: 210, 255, 227;
-$green: #2DE572;
+// Green — briefing note: still being refined
+$green-dark: #053D24;
+$green-dark-rgb: 5, 61, 36;
+$green-light: #E6FFC2;
+$green-light-rgb: 230, 255, 194;
+$green: #A6FF00;
+$green-rgb: 166, 255, 0;
 
 // Blue
-$blue-dark: #2B2E49;
-$blue-dark-rgb: 43, 46, 73;
-// rgba is 226, 228, 255 (#E2E4FF). Hex kept as compiled.
-$blue-light: #C7CBF5;
-$blue-light-rgb: 226, 228, 255;
-$blue: #1F36FF;
+$blue-dark: #0E1A6B;
+$blue-dark-rgb: 14, 26, 107;
+$blue-light: #D2D6FF;
+$blue-light-rgb: 210, 214, 255;
+$blue: #1A28F0;
+$blue-rgb: 26, 40, 240;
 
 // Utility map (hex only) — feeds 06-utilities make-colors mixin
 $colors: (
@@ -58,7 +62,8 @@ $palette: (
     rgb: $red-light-rgb
   ),
   'red': (
-    hex: $red
+    hex: $red,
+    rgb: $red-rgb
   ),
   'yellow-dark': (
     hex: $yellow-dark,
@@ -69,7 +74,8 @@ $palette: (
     rgb: $yellow-light-rgb
   ),
   'yellow': (
-    hex: $yellow
+    hex: $yellow,
+    rgb: $yellow-rgb
   ),
   'green-dark': (
     hex: $green-dark,
@@ -80,7 +86,8 @@ $palette: (
     rgb: $green-light-rgb
   ),
   'green': (
-    hex: $green
+    hex: $green,
+    rgb: $green-rgb
   ),
   'blue-dark': (
     hex: $blue-dark,
@@ -91,7 +98,8 @@ $palette: (
     rgb: $blue-light-rgb
   ),
   'blue': (
-    hex: $blue
+    hex: $blue,
+    rgb: $blue-rgb
   )
 ) !default;
 
@@ -124,3 +132,29 @@ $themes: (
 ) !default;
 
 $theme-default: 'red' !default;
+
+// Previous palette (pre phase-1 contrast update)
+// $red-dark: #BC3731;
+// $red-dark-rgb: 188, 55, 49;
+// $red-light: #FFD3D1;
+// $red-light-rgb: 255, 211, 209;
+// $red: #FF2F26;
+// $red-rgb: 255, 47, 38;
+// $yellow-dark: #E0AB43;
+// $yellow-dark-rgb: 224, 171, 67;
+// $yellow-light: #DFDCCA;
+// $yellow-light-rgb: 223, 220, 202;
+// $yellow: #FFD600;
+// $yellow-rgb: 255, 214, 0;
+// $green-dark: #33764C;
+// $green-dark-rgb: 51, 118, 76;
+// $green-light: #D2FFE3;
+// $green-light-rgb: 210, 255, 227;
+// $green: #2DE572;
+// $green-rgb: 45, 229, 114;
+// $blue-dark: #2B2E49;
+// $blue-dark-rgb: 43, 46, 73;
+// $blue-light: #C7CBF5;
+// $blue-light-rgb: 226, 228, 255; // compiled rgba twin was #E2E4FF
+// $blue: #1F36FF;
+// $blue-rgb: 31, 54, 255;

@@ -5,10 +5,14 @@ export type Theme = (typeof THEMES)[number];
 const STORAGE_KEY = "theme";
 
 const THEME_COLORS: Record<Theme, string> = {
-  yellow: "#E0AB43",
-  green: "#33764C",
-  blue: "#2B2E49",
-  red: "#BC3731",
+  // yellow: "#E0AB43",
+  yellow: "#FFC400",
+  // green: "#33764C",
+  green: "#053D24",
+  // blue: "#2B2E49",
+  blue: "#0E1A6B",
+  // red: "#BC3731",
+  red: "#7A0A0A",
 };
 
 function isTheme(value: unknown): value is Theme {

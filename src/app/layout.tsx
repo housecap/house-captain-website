@@ -8,7 +8,7 @@ import { LAYOUT_QUERY } from "@/sanity/queries/settings";
 import type { Viewport } from "next";
 
 export const viewport: Viewport = {
-  themeColor: "#BC3731",
+  themeColor: "#7A0A0A",
 };
 
 export default async function RootLayout({
