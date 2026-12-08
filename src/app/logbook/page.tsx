@@ -1,7 +1,7 @@
 import CursorTrigger from "@/components/CursorTrigger";
-import EntranceMotion from "@/components/EntranceMotion";
-import LogbookTitleMotion from "@/components/LogbookTitleMotion";
-import MediaRevealImage from "@/components/MediaRevealImage";
+import EntranceMotion from "@/components/motion/EntranceMotion";
+import LogbookTitleMotion from "@/components/motion/LogbookTitleMotion";
+import MediaRevealImage from "@/components/motion/MediaRevealImage";
 import { assetUrl } from "@/lib/helpers";
 import { client } from "@/sanity/lib/client";
 import { PAGE_LOGBOOK_QUERY } from "@/sanity/queries/pages";

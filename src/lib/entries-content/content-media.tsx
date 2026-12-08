@@ -1,4 +1,4 @@
-import MediaRevealImage from "@/components/MediaRevealImage";
+import MediaRevealImage from "@/components/motion/MediaRevealImage";
 import ProjectVideo from "@/components/ProjectVideo";
 import { assetUrl } from "@/lib/helpers";
 import type { CSSProperties, ReactNode } from "react";

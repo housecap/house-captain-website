@@ -1,5 +1,5 @@
-import EntranceMotion from "@/components/EntranceMotion";
-import MediaRevealImage from "@/components/MediaRevealImage";
+import EntranceMotion from "@/components/motion/EntranceMotion";
+import MediaRevealImage from "@/components/motion/MediaRevealImage";
 import { contentBlock } from "@/lib/entries-content";
 import { assetUrl } from "@/lib/helpers";
 import { client } from "@/sanity/lib/client";

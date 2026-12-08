@@ -1,7 +1,7 @@
 import CursorTrigger from "@/components/CursorTrigger";
-import EntranceMotion from "@/components/EntranceMotion";
 import IntroLogo from "@/components/IntroLogo";
-import ProjectCardReveal from "@/components/ProjectCardReveal";
+import EntranceMotion from "@/components/motion/EntranceMotion";
+import ProjectCardReveal from "@/components/motion/ProjectCardReveal";
 import { assetUrl } from "@/lib/helpers";
 import { client } from "@/sanity/lib/client";
 import { PAGE_FRONT_QUERY } from "@/sanity/queries/pages";

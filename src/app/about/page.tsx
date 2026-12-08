@@ -1,4 +1,4 @@
-import EntranceMotion from "@/components/EntranceMotion";
+import EntranceMotion from "@/components/motion/EntranceMotion";
 import { contentBlock } from "@/lib/entries-content";
 import { client } from "@/sanity/lib/client";
 import { PAGE_ABOUT_QUERY } from "@/sanity/queries/pages";
