@@ -1,7 +1,7 @@
 import { contentBlock } from "@/lib/entries-content";
 import { assetUrl } from "@/lib/helpers";
 import { client } from "@/sanity/lib/client";
-import { PROJECT_QUERY, PROJECT_SLUGS_QUERY } from "@/sanity/queries/projects";
+import { PROJECT_QUERY, PROJECT_SLUGS_QUERY } from "@/sanity/queries/single-project";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 

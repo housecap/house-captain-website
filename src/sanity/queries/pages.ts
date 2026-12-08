@@ -120,3 +120,26 @@ export const PAGE_ABOUT_QUERY = defineQuery(`
     ${contentFields}
   }
 `);
+
+export const PAGE_LOGBOOK_QUERY = defineQuery(`
+  *[_type == "log" && defined(slug.current)] | order(date desc) {
+    _id,
+    title,
+    "slug": slug.current,
+    date,
+    "author": author->name,
+    image{
+      alt,
+      asset->{
+        _id,
+        url,
+        metadata {
+          dimensions {
+            aspectRatio
+          }
+        }
+      },
+      "aspectRatio": asset->metadata.dimensions.aspectRatio
+    }
+  }
+`);

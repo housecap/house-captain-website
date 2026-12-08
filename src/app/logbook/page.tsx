@@ -3,11 +3,11 @@ import LogbookTitleMotion from "@/components/LogbookTitleMotion";
 import MediaRevealImage from "@/components/MediaRevealImage";
 import { assetUrl } from "@/lib/helpers";
 import { client } from "@/sanity/lib/client";
-import { LOGS_QUERY } from "@/sanity/queries/logbook";
+import { PAGE_LOGBOOK_QUERY } from "@/sanity/queries/pages";
 import Link from "next/link";
 
 export default async function Logbook() {
-  const logs = await client.fetch(LOGS_QUERY);
+  const logs = await client.fetch(PAGE_LOGBOOK_QUERY);
 
   return (
     <main className="logbook o-main">

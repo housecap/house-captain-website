@@ -1,13 +1,19 @@
 import MediaRevealImage from "@/components/MediaRevealImage";
 import { contentBlock } from "@/lib/entries-content";
-import { assetUrl, contentSlugs, getContent } from "@/lib/helpers";
+import { assetUrl } from "@/lib/helpers";
+import { client } from "@/sanity/lib/client";
+import { LOG_QUERY, LOG_SLUGS_QUERY } from "@/sanity/queries/single-logbook";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
 export const dynamicParams = false;
 
-export function generateStaticParams() {
-  return contentSlugs("logbook").map((slug) => ({ slug }));
+export async function generateStaticParams() {
+  const logs = await client.fetch(LOG_SLUGS_QUERY);
+
+  return logs.map((log) => ({
+    slug: log.slug,
+  }));
 }
 
 export default async function LogbookEntryPage({
@@ -16,11 +22,11 @@ export default async function LogbookEntryPage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  const entry = getContent("logbook", slug);
+  const entry = await client.fetch(LOG_QUERY, { slug });
   if (!entry) notFound();
 
-  const hero = assetUrl(entry.image?.asset) ?? entry.image?.url;
-  const heroRatio = entry.image?.aspectRatio;
+  const hero = assetUrl(entry.image?.asset);
+  const heroRatio = entry.image?.aspectRatio ?? undefined;
 
   return (
     <main className="logbook-single">
