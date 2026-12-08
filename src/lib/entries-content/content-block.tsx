@@ -1,5 +1,5 @@
 import { contentMedia } from "@/lib/entries-content/content-media";
-import type { ReactNode } from "react";
+import { Fragment, type ReactNode } from "react";
 
 type MarkDef = {
   _key?: string;
@@ -22,9 +22,19 @@ type ContentBlock = {
   [key: string]: unknown;
 };
 
+function textWithBreaks(text: string, keyPrefix: string): ReactNode[] {
+  return text.split("\n").flatMap((part, index) => {
+    const nodes: ReactNode[] = [];
+    if (index > 0) nodes.push(<br key={`${keyPrefix}-br-${index}`} />);
+    if (part) nodes.push(part);
+    return nodes;
+  });
+}
+
 function spans(children: SpanChild[] = [], markDefs: MarkDef[] = []) {
-  return children.map((child) => {
-    let node: ReactNode = child.text;
+  return children.map((child, childIndex) => {
+    const key = child._key ?? `child-${childIndex}`;
+    let node: ReactNode = textWithBreaks(child.text ?? "", key);
 
     for (const mark of child.marks ?? []) {
       if (mark === "strong") node = <strong>{node}</strong>;
@@ -42,18 +52,26 @@ function spans(children: SpanChild[] = [], markDefs: MarkDef[] = []) {
       }
     }
 
-    return <span key={child._key}>{node}</span>;
+    return <Fragment key={key}>{node}</Fragment>;
   });
 }
 
 export function contentBlock(item: ContentBlock): ReactNode {
   if (item._type === "block") {
-    const text = (item.children ?? []).map((c) => c.text).join("").trim();
-    if (!text) return null;
+    const text = (item.children ?? []).map((c) => c.text ?? "").join("");
     const className =
       item.style === "blockquote"
         ? "intro hasPadding entry-content__lead"
         : "hasPadding";
+
+    if (!text.trim()) {
+      return (
+        <p key={item._key} className={className}>
+          <br />
+        </p>
+      );
+    }
+
     return (
       <p key={item._key} className={className}>
         {spans(item.children, item.markDefs)}
