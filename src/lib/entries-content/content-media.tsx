@@ -3,7 +3,7 @@ import ProjectVideo from "@/components/ProjectVideo";
 import { assetUrl } from "@/lib/helpers";
 import type { CSSProperties, ReactNode } from "react";
 
-type MediaAsset = { url?: string | null; _ref?: string } | null;
+type MediaAsset = { url?: string | null } | null;
 
 type MediaBlock = {
   _key?: string;

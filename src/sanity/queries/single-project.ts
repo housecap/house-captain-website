@@ -106,6 +106,14 @@ export const PROJECT_SLUGS_QUERY = defineQuery(`
   }
 `);
 
+const nextProjectFields = /* groq */ `
+  name,
+  "slug": slug.current,
+  image{
+    ${imageFields}
+  }
+`;
+
 export const PROJECT_QUERY = defineQuery(`
   *[_type == "project" && slug.current == $slug][0]{
     name,
@@ -115,12 +123,13 @@ export const PROJECT_QUERY = defineQuery(`
     date,
     services,
     ${contentFields},
-    "next": nextProject->{
-      name,
-      "slug": slug.current,
-      image{
-        ${imageFields}
+    "next": coalesce(
+      nextProject->{
+        ${nextProjectFields}
+      },
+      *[_type == "project" && slug.current != $slug && defined(slug.current)] | order(date desc)[0]{
+        ${nextProjectFields}
       }
-    }
+    )
   }
 `);
