@@ -11,10 +11,25 @@ import {
 import Link from "next/link";
 import { useEffect, useRef, useState, type ReactElement } from "react";
 
+type NavProject = {
+  name?: string | null;
+  navTitle?: string | null;
+  slug?: string | null;
+};
+
+type NavSocial = {
+  _key?: string | null;
+  text?: string | null;
+  href?: string | null;
+};
+
 type NavProps = {
   pathname: string;
   isNavOpen: boolean;
   onNavClose: () => void;
+  navProjects?: NavProject[];
+  email?: string | null;
+  socials?: NavSocial[];
 };
 
 const THEME_LABELS: Record<Theme, string> = {
@@ -46,6 +61,9 @@ export default function Nav({
   pathname,
   isNavOpen,
   onNavClose,
+  navProjects = [],
+  email,
+  socials = [],
 }: NavProps): ReactElement {
   const navRef = useRef<HTMLElement | null>(null);
   const controllerRef = useRef<NavController | null>(null);
@@ -140,56 +158,19 @@ export default function Nav({
                   <span>All</span>
                 </Link>
               </li>
-              <li>
-                <Link href="/project/RTE25" className="pill">
-                  <span>RTE25</span>
-                </Link>
-              </li>
-              <li>
-                <Link href="/project/oatly-openair" className="pill">
-                  <span>Open::Air</span>
-                </Link>
-              </li>
-              <li>
-                <Link href="/project/the-strat-tape-vol-2" className="pill">
-                  <span>Strat Tape v2</span>
-                </Link>
-              </li>
-              <li>
-                <Link href="/project/trap" className="pill">
-                  <span>Nothing</span>
-                </Link>
-              </li>
-              <li>
-                <Link href="/project/5aside5k" className="pill">
-                  <span>Brooks Running</span>
-                </Link>
-              </li>
-              <li>
-                <Link href="/project/the-hoxton" className="pill">
-                  <span>The Hoxton</span>
-                </Link>
-              </li>
-              <li>
-                <Link href="/project/meta-day-festival-23" className="pill">
-                  <span>Meta</span>
-                </Link>
-              </li>
-              <li>
-                <Link href="/project/born-in-london" className="pill">
-                  <span>Born In London</span>
-                </Link>
-              </li>
-              <li>
-                <Link href="/project/captains-log" className="pill">
-                  <span>Captain&apos;s Log</span>
-                </Link>
-              </li>
-              <li>
-                <Link href="/project/home-sweet-home" className="pill">
-                  <span>Kickers</span>
-                </Link>
-              </li>
+              {navProjects.map((project) => {
+                if (!project.slug) return null;
+                const label = project.navTitle || project.name;
+                if (!label) return null;
+
+                return (
+                  <li key={project.slug}>
+                    <Link href={`/project/${project.slug}`} className="pill">
+                      <span>{label}</span>
+                    </Link>
+                  </li>
+                );
+              })}
             </ul>
           </div>
         </li>
@@ -216,36 +197,34 @@ export default function Nav({
           </button>
           <div className="section">
             <ul aria-label="Contact information">
-              <li>
-                <a
-                  href="mailto:info@housecaptain.co"
-                  className="pill"
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  <span>Email</span>
-                </a>
-              </li>
-              <li>
-                <a
-                  href="https://www.linkedin.com/company/house-captain"
-                  className="pill"
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  <span>LinkedIn</span>
-                </a>
-              </li>
-              <li>
-                <a
-                  href="https://instagram.com/houseccaptain"
-                  className="pill"
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  <span>Instagram</span>
-                </a>
-              </li>
+              {email ? (
+                <li>
+                  <a
+                    href={`mailto:${email}`}
+                    className="pill"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    <span>Email</span>
+                  </a>
+                </li>
+              ) : null}
+              {socials.map((social) => {
+                if (!social.href || !social.text) return null;
+
+                return (
+                  <li key={social._key ?? social.href}>
+                    <a
+                      href={social.href}
+                      className="pill"
+                      target="_blank"
+                      rel="noreferrer"
+                    >
+                      <span>{social.text}</span>
+                    </a>
+                  </li>
+                );
+              })}
             </ul>
           </div>
         </li>
