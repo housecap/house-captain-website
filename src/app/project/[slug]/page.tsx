@@ -1,12 +1,18 @@
 import { contentBlock } from "@/lib/entries-content";
-import { assetUrl, contentSlugs, getContent } from "@/lib/helpers";
+import { assetUrl } from "@/lib/helpers";
+import { client } from "@/sanity/lib/client";
+import { PROJECT_QUERY, PROJECT_SLUGS_QUERY } from "@/sanity/queries/projects";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
 export const dynamicParams = false;
 
-export function generateStaticParams() {
-  return contentSlugs("projects").map((slug) => ({ slug }));
+export async function generateStaticParams() {
+  const projects = await client.fetch(PROJECT_SLUGS_QUERY);
+
+  return projects.map((project) => ({
+    slug: project.slug,
+  }));
 }
 
 export default async function ProjectPage({
@@ -15,7 +21,7 @@ export default async function ProjectPage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  const project = getContent("projects", slug);
+  const project = await client.fetch(PROJECT_QUERY, { slug });
   if (!project) notFound();
 
   const nextImage = assetUrl(project.next?.image?.asset);
@@ -62,7 +68,7 @@ export default async function ProjectPage({
                 <dt>Creative</dt>
                 <dd>
                   <ul>
-                    {project.services.map((service: string) => (
+                    {project.services.map((service) => (
                       <li key={service}>
                         <span aria-hidden="true">→</span> {service}
                       </li>
