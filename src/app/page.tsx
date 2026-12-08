@@ -5,11 +5,12 @@ import ProjectCardReveal from "@/components/motion/ProjectCardReveal";
 import { assetUrl } from "@/lib/helpers";
 import { client } from "@/sanity/lib/client";
 import { PAGE_FRONT_QUERY } from "@/sanity/queries/pages";
+import type { PageFront } from "@/sanity/types";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
 export default async function Home() {
-  const page = await client.fetch(PAGE_FRONT_QUERY);
+  const page = await client.fetch<PageFront>(PAGE_FRONT_QUERY);
   if (!page) notFound();
 
   const intro = page.intro?.trim() ?? "";

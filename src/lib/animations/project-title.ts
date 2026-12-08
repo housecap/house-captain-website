@@ -2,8 +2,9 @@ const BOTTOM_VIEWPORT_FACTOR = 1.33;
 const ENTER_DELAY_MS = 250;
 
 export function initProjectTitle(root: ParentNode = document): () => void {
-  const meta = root.querySelector<HTMLElement>(".entry-info__meta");
-  if (!meta) return () => {};
+  const metaNode = root.querySelector<HTMLElement>(".entry-info__meta");
+  if (!metaNode) return () => {};
+  const meta: HTMLElement = metaNode;
 
   const nextProject = document.querySelector<HTMLElement>(".next");
   let ready = false;
