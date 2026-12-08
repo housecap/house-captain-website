@@ -1,6 +1,6 @@
-:HL["/house-captain-website/_next/static/chunks/3-v4qd__umqkt.css","style"]
-:HL["https://cdn.sanity.io/images/r11w86qm/production/2603b61e59a249aa1526c0eeb9bdde98e9f13417-1116x1446.png","image"]
+:HL["/house-captain-website/_next/static/chunks/0ga0nvd5kynfl.css","style"]
+:HL["https://cdn.sanity.io/images/r11w86qm/production/d4ed8d40c8fbf1477d0a43c494faf07b14c12ee3-3988x4984.jpg","image"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"the-hoxton","s":[]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":"project","h":131136,"c":"$Q2"}]]
-0:{"b":"BlkPghPyZg_olxJyZx7qb","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
+0:{"b":"WLQUR3UHDV3zk2PBnIj1U","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
