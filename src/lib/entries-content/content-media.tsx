@@ -1,9 +1,9 @@
-import MediaRevealImage from "@/components/MediaRevealImage";
+import MediaRevealImage from "@/components/motion/MediaRevealImage";
 import ProjectVideo from "@/components/ProjectVideo";
 import { assetUrl } from "@/lib/helpers";
 import type { CSSProperties, ReactNode } from "react";
 
-type MediaAsset = { url?: string | null; _ref?: string } | null;
+type MediaAsset = { url?: string | null } | null;
 
 type MediaBlock = {
   _key?: string;
@@ -16,6 +16,7 @@ type MediaBlock = {
   cover?: { asset?: MediaAsset } | null;
   source?: Array<{
     _key?: string;
+    alt?: string;
     source?: { asset?: MediaAsset } | null;
   }>;
 };
@@ -27,6 +28,7 @@ export function contentMedia(item: MediaBlock): ReactNode {
     return (
       <ProjectVideo
         key={item._key}
+        className="content-animate"
         src={item.srcMp4}
         poster={poster}
         ratio={item.aspectRatio ?? 16 / 9}
@@ -41,7 +43,7 @@ export function contentMedia(item: MediaBlock): ReactNode {
     return (
       <div
         key={item._key}
-        className="video video--ready video--embed"
+        className="video video--ready video--embed content-animate"
         style={{ "--ratio": ratio } as CSSProperties}
       >
         <div
@@ -63,16 +65,29 @@ export function contentMedia(item: MediaBlock): ReactNode {
   if (item._type === "image") {
     const src = assetUrl(item.asset);
     if (!src) return null;
-    return <MediaRevealImage key={item._key} src={src} />;
+    return (
+      <MediaRevealImage
+        key={item._key}
+        className="content-animate"
+        src={src}
+        alt={item.alt ?? ""}
+      />
+    );
   }
 
   if (item._type === "blockDuoImage") {
     return (
-      <div key={item._key} className="duo">
+      <div key={item._key} className="duo content-animate">
         {(item.source ?? []).map((entry) => {
           const src = assetUrl(entry.source?.asset);
           if (!src) return null;
-          return <MediaRevealImage key={entry._key} src={src} />;
+          return (
+            <MediaRevealImage
+              key={entry._key}
+              src={src}
+              alt={entry.alt ?? ""}
+            />
+          );
         })}
       </div>
     );

@@ -14,12 +14,14 @@ type ProjectVideoProps = {
   src: string;
   poster: string;
   ratio: number;
+  className?: string;
 };
 
 export default function ProjectVideo({
   src,
   poster,
   ratio,
+  className,
 }: ProjectVideoProps): ReactElement {
   const rootRef = useRef<HTMLDivElement | null>(null);
   const videoRef = useRef<HTMLVideoElement>(null);
@@ -60,8 +62,9 @@ export default function ProjectVideo({
     setStarted(false);
   }
 
-  const className = [
+  const rootClassName = [
     "video",
+    className,
     started ? "video--started" : "",
     playing ? "video--playing" : "",
   ]
@@ -71,7 +74,7 @@ export default function ProjectVideo({
   return (
     <div
       ref={rootRef}
-      className={className}
+      className={rootClassName}
       data-src-mp4={src}
       style={{ "--ratio": ratio } as CSSProperties}
       onClick={togglePlayback}

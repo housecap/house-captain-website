@@ -1,36 +1,50 @@
 import Link from "next/link";
 import type { ReactElement } from "react";
 
-export default function Footer(): ReactElement {
+type FooterSocial = {
+  _key?: string | null;
+  text?: string | null;
+  href?: string | null;
+};
+
+type FooterProps = {
+  copyright?: string | null;
+  email?: string | null;
+  socials?: FooterSocial[] | null;
+};
+
+export default function Footer({
+  copyright,
+  email,
+  socials = [],
+}: FooterProps): ReactElement {
   return (
     <footer className="footer">
       <ul className="footer-links" aria-label="Contact information">
-        <li>
-          <a className="btn btn--lg" href="mailto:info@housecaptain.co">
-            <span className="short">Email</span>
-            <span className="full">info@housecaptain.co</span>
-          </a>
-        </li>
-        <li>
-          <a
-            href="https://www.linkedin.com/company/house-captain"
-            className="btn btn--lg"
-            target="_blank"
-            rel="noreferrer"
-          >
-            LinkedIn
-          </a>
-        </li>
-        <li>
-          <a
-            href="https://instagram.com/houseccaptain"
-            className="btn btn--lg"
-            target="_blank"
-            rel="noreferrer"
-          >
-            Instagram
-          </a>
-        </li>
+        {email ? (
+          <li>
+            <a className="btn btn--lg" href={`mailto:${email}`}>
+              <span className="short">Email</span>
+              <span className="full">{email}</span>
+            </a>
+          </li>
+        ) : null}
+        {(socials ?? []).map((social) => {
+          if (!social.href || !social.text) return null;
+
+          return (
+            <li key={social._key ?? social.href}>
+              <a
+                href={social.href}
+                className="btn btn--lg"
+                target="_blank"
+                rel="noreferrer"
+              >
+                {social.text}
+              </a>
+            </li>
+          );
+        })}
       </ul>
 
       <aside className="footer-meta">
@@ -49,10 +63,7 @@ export default function Footer(): ReactElement {
             </svg>
           </div>
         </Link>
-        <p>WE ARE HOUSE CAPTAIN. A LONDON-BASED STRATEGY STUDIO. YOUR BRAND BRAIN'S MISSING PIECE.
-
-HOUSE CAPTAIN LTD is a company registered and trademarked in England and Wales (Company No.13927695).
-        </p>
+        {copyright ? <p>{copyright}</p> : null}
       </aside>
     </footer>
   );

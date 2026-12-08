@@ -21,8 +21,10 @@
 
       @include mediaqueries.mq('medium') {
         font-size: clamp(1.5rem, 3.5vw, 8.33vh);
+        max-width: 14ch;
         padding-top: 0;
         line-height: 1em;
+        padding-right: .75rem;
       }
 
       .text {
@@ -33,6 +35,10 @@
         letter-spacing: inherit;
         flex-wrap: wrap;
         align-content: flex-start;
+
+        >span {
+          margin-right: 0.195em;
+        }
       }
     }
   }

@@ -5,6 +5,24 @@ import { usePathname } from "next/navigation";
 import Header from "@/components/Header";
 import Nav from "@/components/Nav";
 
+type NavProject = {
+  name?: string | null;
+  navTitle?: string | null;
+  slug?: string | null;
+};
+
+type NavSocial = {
+  _key?: string | null;
+  text?: string | null;
+  href?: string | null;
+};
+
+type SiteNavigationProps = {
+  navProjects?: NavProject[];
+  email?: string | null;
+  socials?: NavSocial[];
+};
+
 function getHeaderTitle(pathname: string): string {
   if (pathname === "/") return "Home";
   if (pathname === "/about" || pathname.startsWith("/about/")) return "About";
@@ -15,7 +33,11 @@ function getHeaderTitle(pathname: string): string {
   return "";
 }
 
-export default function SiteNavigation(): ReactElement {
+export default function SiteNavigation({
+  navProjects = [],
+  email,
+  socials = [],
+}: SiteNavigationProps): ReactElement {
   const pathname = usePathname();
   const title = getHeaderTitle(pathname);
   const [isNavOpen, setIsNavOpen] = useState(false);
@@ -39,6 +61,9 @@ export default function SiteNavigation(): ReactElement {
         pathname={pathname}
         isNavOpen={isNavOpen}
         onNavClose={closeNav}
+        navProjects={navProjects}
+        email={email}
+        socials={socials}
       />
     </>
   );
