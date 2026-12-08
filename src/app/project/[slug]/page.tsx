@@ -1,4 +1,5 @@
 import CursorTrigger from "@/components/CursorTrigger";
+import ProjectTitleMotion from "@/components/ProjectTitleMotion";
 import { contentBlock } from "@/lib/entries-content";
 import { assetUrl } from "@/lib/helpers";
 import { client } from "@/sanity/lib/client";
@@ -30,9 +31,10 @@ export default async function ProjectPage({
   return (
     <>
       <main className="project-single o-main o-grid">
+        <ProjectTitleMotion />
         <section className="info entry-info o-grid__rt">
           <div className="info-content entry-info__content">
-            <div className="info-meta entry-info__meta">
+            <div className="info-meta entry-info__meta bottom">
               <h1 className="info-title entry-info__title txt-display">
                 {project.name}
               </h1>
