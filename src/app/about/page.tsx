@@ -22,11 +22,11 @@ export default async function About() {
         <div className="title">
           <h1>
             We are
-            <em>
+            <span className="title__brand">
               <span>House</span>
               <br />
               <span>Captain</span>
-            </em>
+            </span>
           </h1>
         </div>
       </section>

@@ -8,7 +8,7 @@
     font-family: typography.$font-fkr;
     font-size: 2.5rem;
 
-    em {
+    &__brand {
       display: block;
       white-space: nowrap;
       color: var(--color-hl);

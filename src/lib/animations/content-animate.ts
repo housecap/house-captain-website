@@ -279,6 +279,6 @@ export function initLogHeroEntrance(root: ParentNode = document): () => void {
 }
 
 export function initAboutTitleEntrance(root: ParentNode = document): () => void {
-  const spans = root.querySelectorAll(".title em span");
+  const spans = root.querySelectorAll(".title__brand > span");
   return runEntrance(spans, { preset: "aboutTitle" });
 }

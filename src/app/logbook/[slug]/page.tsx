@@ -25,8 +25,11 @@ export async function generateMetadata({
   params: Promise<{ slug: string }>;
 }): Promise<Metadata> {
   const { slug } = await params;
+  const entry = await client.fetch<LogDetail>(LOG_QUERY, { slug });
+  const title = entry?.title?.trim();
 
   return {
+    ...(title ? { title } : {}),
     alternates: {
       canonical: `/logbook/${slug}`,
     },
@@ -40,7 +43,8 @@ export default async function LogbookEntryPage({
 }) {
   const { slug } = await params;
   const entry = await client.fetch<LogDetail>(LOG_QUERY, { slug });
-  if (!entry) notFound();
+  const title = entry?.title?.trim();
+  if (!entry || !title) notFound();
 
   const hero = assetUrl(entry.image?.asset);
   const heroRatio = entry.image?.aspectRatio ?? undefined;
@@ -61,7 +65,7 @@ export default async function LogbookEntryPage({
       <div className="info entry-info" id="scroll-target">
         <div className="info-content entry-info__content">
           <h1 className="info-title entry-info__title txt-display">
-            {entry.title}
+            {title}
           </h1>
           <div className="info-meta entry-info__meta txt-meta">
             {entry.date ? <p>{entry.date}</p> : null}
