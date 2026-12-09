@@ -6,7 +6,14 @@ import { assetUrl } from "@/lib/helpers";
 import { client } from "@/sanity/lib/client";
 import { PAGE_LOGBOOK_QUERY } from "@/sanity/queries/pages";
 import type { LogListItem } from "@/sanity/types";
+import type { Metadata } from "next";
 import Link from "next/link";
+
+export const metadata: Metadata = {
+  alternates: {
+    canonical: "/logbook",
+  },
+};
 
 export default async function Logbook() {
   const logs = await client.fetch<LogListItem[]>(PAGE_LOGBOOK_QUERY);

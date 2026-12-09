@@ -6,8 +6,15 @@ import { assetUrl } from "@/lib/helpers";
 import { client } from "@/sanity/lib/client";
 import { PAGE_FRONT_QUERY } from "@/sanity/queries/pages";
 import type { PageFront } from "@/sanity/types";
+import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+
+export const metadata: Metadata = {
+  alternates: {
+    canonical: "/",
+  },
+};
 
 export default async function Home() {
   const page = await client.fetch<PageFront>(PAGE_FRONT_QUERY);

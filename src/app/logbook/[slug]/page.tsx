@@ -5,6 +5,7 @@ import { assetUrl } from "@/lib/helpers";
 import { client } from "@/sanity/lib/client";
 import { LOG_QUERY, LOG_SLUGS_QUERY } from "@/sanity/queries/single-logbook";
 import type { LogDetail, SlugRow } from "@/sanity/types";
+import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
@@ -16,6 +17,20 @@ export async function generateStaticParams() {
   return logs.map((log) => ({
     slug: log.slug,
   }));
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}): Promise<Metadata> {
+  const { slug } = await params;
+
+  return {
+    alternates: {
+      canonical: `/logbook/${slug}`,
+    },
+  };
 }
 
 export default async function LogbookEntryPage({

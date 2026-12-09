@@ -2,7 +2,14 @@ import EntranceMotion from "@/components/motion/EntranceMotion";
 import { contentBlock } from "@/lib/entries-content";
 import { client } from "@/sanity/lib/client";
 import { PAGE_ABOUT_QUERY } from "@/sanity/queries/pages";
+import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+
+export const metadata: Metadata = {
+  alternates: {
+    canonical: "/about",
+  },
+};
 
 export default async function About() {
   const page = await client.fetch(PAGE_ABOUT_QUERY);
