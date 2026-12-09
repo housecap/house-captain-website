@@ -3,6 +3,7 @@ import EntranceMotion from "@/components/motion/EntranceMotion";
 import ProjectTitleMotion from "@/components/motion/ProjectTitleMotion";
 import { contentBlock } from "@/lib/entries-content";
 import { assetUrl } from "@/lib/helpers";
+import { pageMetadata } from "@/lib/metadata";
 import { client } from "@/sanity/lib/client";
 import { PROJECT_QUERY, PROJECT_SLUGS_QUERY } from "@/sanity/queries/single-project";
 import type { ProjectDetail, SlugRow } from "@/sanity/types";
@@ -29,12 +30,10 @@ export async function generateMetadata({
   const project = await client.fetch<ProjectDetail>(PROJECT_QUERY, { slug });
   const title = project?.name?.trim();
 
-  return {
+  return pageMetadata({
+    path: `/project/${slug}`,
     ...(title ? { title } : {}),
-    alternates: {
-      canonical: `/project/${slug}`,
-    },
-  };
+  });
 }
 
 export default async function ProjectPage({

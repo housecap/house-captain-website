@@ -3,18 +3,14 @@ import IntroLogo from "@/components/IntroLogo";
 import EntranceMotion from "@/components/motion/EntranceMotion";
 import ProjectCardReveal from "@/components/motion/ProjectCardReveal";
 import { assetUrl } from "@/lib/helpers";
+import { pageMetadata } from "@/lib/metadata";
 import { client } from "@/sanity/lib/client";
 import { PAGE_FRONT_QUERY } from "@/sanity/queries/pages";
 import type { PageFront } from "@/sanity/types";
-import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
-export const metadata: Metadata = {
-  alternates: {
-    canonical: "/",
-  },
-};
+export const metadata = pageMetadata({ path: "/" });
 
 export default async function Home() {
   const page = await client.fetch<PageFront>(PAGE_FRONT_QUERY);

@@ -3,19 +3,12 @@ import Footer from "@/components/Footer";
 import SiteCursor from "@/components/SiteCursor";
 import { ScrollProvider } from "@/context/ScrollContext";
 import SiteNavigation from "@/components/SiteNavigation";
+import { rootMetadata } from "@/lib/metadata";
 import { client } from "@/sanity/lib/client";
 import { LAYOUT_QUERY } from "@/sanity/queries/settings";
-import type { Metadata, Viewport } from "next";
+import type { Viewport } from "next";
 
-const siteUrl = process.env.SITE_URL;
-
-if (!siteUrl) {
-  throw new Error("Missing environment variable: SITE_URL");
-}
-
-export const metadata: Metadata = {
-  metadataBase: new URL(siteUrl),
-};
+export const metadata = rootMetadata();
 
 export const viewport: Viewport = {
   themeColor: "#7A0A0A",

@@ -2,6 +2,7 @@ import EntranceMotion from "@/components/motion/EntranceMotion";
 import MediaRevealImage from "@/components/motion/MediaRevealImage";
 import { contentBlock } from "@/lib/entries-content";
 import { assetUrl } from "@/lib/helpers";
+import { pageMetadata } from "@/lib/metadata";
 import { client } from "@/sanity/lib/client";
 import { LOG_QUERY, LOG_SLUGS_QUERY } from "@/sanity/queries/single-logbook";
 import type { LogDetail, SlugRow } from "@/sanity/types";
@@ -27,13 +28,19 @@ export async function generateMetadata({
   const { slug } = await params;
   const entry = await client.fetch<LogDetail>(LOG_QUERY, { slug });
   const title = entry?.title?.trim();
+  const publishedTime = entry?.date?.trim();
+  const author = entry?.author?.trim();
 
-  return {
+  return pageMetadata({
+    path: `/logbook/${slug}`,
     ...(title ? { title } : {}),
-    alternates: {
-      canonical: `/logbook/${slug}`,
+    openGraph: {
+      type: "article",
+      ...(title ? { title } : {}),
+      ...(publishedTime ? { publishedTime } : {}),
+      ...(author ? { authors: [author] } : {}),
     },
-  };
+  });
 }
 
 export default async function LogbookEntryPage({
