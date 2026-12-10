@@ -2,21 +2,26 @@ import CursorTrigger from "@/components/CursorTrigger";
 import IntroLogo from "@/components/IntroLogo";
 import EntranceMotion from "@/components/motion/EntranceMotion";
 import ProjectCardReveal from "@/components/motion/ProjectCardReveal";
-import { assetUrl } from "@/lib/helpers";
+import { assetUrl, fetchSvgMarkup } from "@/lib/helpers";
 import { pageMetadata } from "@/lib/metadata";
 import { client } from "@/sanity/lib/client";
 import { PAGE_FRONT_QUERY } from "@/sanity/queries/pages";
-import type { PageFront } from "@/sanity/types";
+import { SETTINGS_LOGO_QUERY } from "@/sanity/queries/settings";
+import type { PageFront, SiteSettings } from "@/sanity/types";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
 export const metadata = pageMetadata({ path: "/" });
 
 export default async function Home() {
-  const page = await client.fetch<PageFront>(PAGE_FRONT_QUERY);
+  const [page, settings] = await Promise.all([
+    client.fetch<PageFront>(PAGE_FRONT_QUERY),
+    client.fetch<SiteSettings>(SETTINGS_LOGO_QUERY),
+  ]);
   if (!page) notFound();
 
   const intro = page.intro?.trim() ?? "";
+  const logoMarkup = await fetchSvgMarkup(assetUrl(settings?.logo?.asset));
 
   const projectCards = (page.selection ?? []).flatMap((project) => {
     if (!project?.slug || !project.name) return [];
@@ -55,7 +60,7 @@ export default async function Home() {
           </div>
         </section>
         <section className="o-grid__lt">
-          <IntroLogo />
+          <IntroLogo logoMarkup={logoMarkup} />
           <ul className="project-cards" id="scroll-target" aria-label="Projects">
             {projectCards.map((project) => (
               <li key={project.href}>

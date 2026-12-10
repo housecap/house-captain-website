@@ -21,6 +21,12 @@ const settingsSeoImageFields = /* groq */ `
   "aspectRatio": asset->metadata.dimensions.aspectRatio
 `;
 
+export const SETTINGS_LOGO_QUERY = defineQuery(`*[_type == "settings"][0]{
+  logo{
+    ${settingsFileFields}
+  }
+}`);
+
 export const LAYOUT_QUERY = defineQuery(`{
   "settings": *[_type == "settings"][0]{
     copyright,
