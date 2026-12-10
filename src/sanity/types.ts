@@ -5,10 +5,44 @@ export type SanityAsset = {
   url?: string | null;
 } | null;
 
+export type SanityFile = {
+  asset?: SanityAsset;
+} | null;
+
 export type SanityImage = {
   alt?: string | null;
   asset?: SanityAsset;
   aspectRatio?: number | null;
+} | null;
+
+export type SettingsSocial = {
+  _key?: string | null;
+  text?: string | null;
+  href?: string | null;
+};
+
+export type SettingsRedirect = {
+  _key?: string | null;
+  from: string;
+  to: string;
+  enabled?: boolean | null;
+};
+
+export type SiteSettings = {
+  copyright?: string | null;
+  email?: string | null;
+  socials?: SettingsSocial[] | null;
+  logo?: SanityFile;
+  logoMark?: SanityFile;
+  logoReversed?: SanityFile;
+  logoFooter?: SanityFile;
+  favicon?: SanityFile;
+  redirects?: SettingsRedirect[] | null;
+  title?: string | null;
+  metaTitle?: string | null;
+  description?: string | null;
+  seoImage?: SanityImage;
+  hideFromSearch?: boolean | null;
 } | null;
 
 export type ProjectCard = {
