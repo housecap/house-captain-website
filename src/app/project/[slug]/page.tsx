@@ -91,14 +91,14 @@ export default async function ProjectPage({
                 </dd>
               </>
             ) : null}
-            {project.services?.length ? (
+            {project.serviceTags?.length ? (
               <>
                 <dt>Creative</dt>
                 <dd>
                   <ul>
-                    {project.services.map((service) => (
-                      <li key={service}>
-                        <span aria-hidden="true">→</span> {service}
+                    {project.serviceTags.map((tag) => (
+                      <li key={tag._id}>
+                        <span aria-hidden="true">→</span> {tag.name}
                       </li>
                     ))}
                   </ul>

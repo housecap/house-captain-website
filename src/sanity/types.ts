@@ -46,7 +46,10 @@ export type ProjectDetail = {
   slug?: string | null;
   intro?: string | null;
   date?: string | null;
-  services?: string[] | null;
+  serviceTags?: Array<{
+    _id: string;
+    name: string;
+  }> | null;
   content?: ContentBlock[] | null;
   next?: {
     name?: string | null;

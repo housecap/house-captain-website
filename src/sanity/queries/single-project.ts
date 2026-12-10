@@ -121,7 +121,10 @@ export const PROJECT_QUERY = defineQuery(`
     "slug": slug.current,
     intro,
     date,
-    services,
+    "serviceTags": serviceTags[defined(@->name)]->{
+      _id,
+      name
+    },
     ${contentFields},
     "next": coalesce(
       nextProject->{
