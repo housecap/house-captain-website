@@ -99,6 +99,7 @@ export const LOG_QUERY = defineQuery(`
     "slug": slug.current,
     date,
     "author": author->name,
+    format,
     image{
       alt,
       asset->{

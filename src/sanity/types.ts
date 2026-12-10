@@ -27,12 +27,20 @@ export type PageFront = {
   } | null;
 } | null;
 
+export type LogFormat =
+  | "newsletter"
+  | "signal"
+  | "structure"
+  | "news"
+  | "press";
+
 export type LogListItem = {
   _id: string;
   title?: string | null;
   slug?: string | null;
   date?: string | null;
   author?: string | null;
+  format?: LogFormat | null;
   image?: SanityImage;
 };
 
@@ -69,6 +77,7 @@ export type LogDetail = {
   slug?: string | null;
   date?: string | null;
   author?: string | null;
+  format?: LogFormat | null;
   image?: SanityImage;
   content?: ContentBlock[] | null;
 } | null;
