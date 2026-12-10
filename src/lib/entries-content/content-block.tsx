@@ -22,19 +22,10 @@ export type ContentBlock = {
   [key: string]: unknown;
 };
 
-function textWithBreaks(text: string, keyPrefix: string): ReactNode[] {
-  return text.split("\n").flatMap((part, index) => {
-    const nodes: ReactNode[] = [];
-    if (index > 0) nodes.push(<br key={`${keyPrefix}-br-${index}`} />);
-    if (part) nodes.push(part);
-    return nodes;
-  });
-}
-
 function spans(children: SpanChild[] = [], markDefs: MarkDef[] = []) {
   return children.map((child, childIndex) => {
     const key = child._key ?? `child-${childIndex}`;
-    let node: ReactNode = textWithBreaks(child.text ?? "", key);
+    let node: ReactNode = child.text ?? "";
 
     for (const mark of child.marks ?? []) {
       if (mark === "strong") node = <strong>{node}</strong>;
@@ -59,16 +50,9 @@ function spans(children: SpanChild[] = [], markDefs: MarkDef[] = []) {
 export function contentBlock(item: ContentBlock): ReactNode {
   if (item._type === "block") {
     const text = (item.children ?? []).map((c) => c.text ?? "").join("");
+    if (!text.trim()) return null;
+
     const isLead = item.style === "blockquote";
-
-    if (!text.trim()) {
-      return (
-        <p key={item._key} className="hasPadding">
-          <br />
-        </p>
-      );
-    }
-
     const className = isLead
       ? "content-animate intro hasPadding entry-content__lead"
       : "content-animate hasPadding";
