@@ -3,6 +3,7 @@ import Footer from "@/components/Footer";
 import SiteCursor from "@/components/SiteCursor";
 import { ScrollProvider } from "@/context/ScrollContext";
 import SiteNavigation from "@/components/SiteNavigation";
+import { assetUrl, fetchSvgMarkup } from "@/lib/helpers";
 import { rootMetadata } from "@/lib/metadata";
 import { client } from "@/sanity/lib/client";
 import { LAYOUT_QUERY } from "@/sanity/queries/settings";
@@ -23,6 +24,9 @@ export default async function RootLayout({
   const settings = layout?.settings;
   const navProjects = layout?.navProjects ?? [];
   const socials = settings?.socials ?? [];
+  const logoFooterMarkup = await fetchSvgMarkup(
+    assetUrl(settings?.logoFooter?.asset),
+  );
 
   return (
     <html lang="en">
@@ -38,6 +42,7 @@ export default async function RootLayout({
             copyright={settings?.copyright}
             email={settings?.email}
             socials={socials}
+            logoMarkup={logoFooterMarkup}
           />
           <SiteCursor />
         </ScrollProvider>

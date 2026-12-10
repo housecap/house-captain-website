@@ -15,7 +15,6 @@
 
   &-meta {
     display: flex;
-    justify-content: space-between;
     align-items: flex-end;
     padding: spacing.$spc;
     border: solid #{spacing.$brd-w} var(--color-fg);
@@ -28,6 +27,7 @@
     }
 
     p {
+      margin-left: auto;
       max-width: clamp(9rem, 60%, 46ch);
     }
 
@@ -43,8 +43,6 @@
         path {
           fill: transparent;
           stroke: currentColor;
-          stroke-linecap: round;
-          stroke-width: 12;
           transition:
             0.5s stroke-width,
             0.7s filter;
