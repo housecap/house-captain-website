@@ -50,6 +50,12 @@ export type ProjectDetail = {
     _id: string;
     name: string;
   }> | null;
+  outcomes?: Array<{
+    _key: string;
+    figure: string;
+    label: string;
+    source?: string | null;
+  }> | null;
   content?: ContentBlock[] | null;
   next?: {
     name?: string | null;

@@ -125,6 +125,12 @@ export const PROJECT_QUERY = defineQuery(`
       _id,
       name
     },
+    "outcomes": outcomes[defined(figure) && defined(label)]{
+      _key,
+      figure,
+      label,
+      source
+    },
     ${contentFields},
     "next": coalesce(
       nextProject->{
