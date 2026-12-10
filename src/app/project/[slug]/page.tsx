@@ -16,7 +16,7 @@ export const dynamicParams = false;
 export async function generateStaticParams() {
   const projects = await client.fetch<SlugRow[]>(PROJECT_SLUGS_QUERY);
 
-  return projects.map((project) => ({
+  return (projects ?? []).map((project) => ({
     slug: project.slug,
   }));
 }

@@ -15,7 +15,7 @@ export const dynamicParams = false;
 export async function generateStaticParams() {
   const logs = await client.fetch<SlugRow[]>(LOG_SLUGS_QUERY);
 
-  return logs.map((log) => ({
+  return (logs ?? []).map((log) => ({
     slug: log.slug,
   }));
 }

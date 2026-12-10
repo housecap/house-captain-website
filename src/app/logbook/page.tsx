@@ -49,7 +49,7 @@ export default async function Logbook() {
           </div>
         </div>
         <ul className="logbook-cards o-grid__lt">
-          {logs.map((log) => {
+          {(logs ?? []).map((log) => {
             const src = assetUrl(log.image?.asset);
             if (!log.slug || !src) return null;
 
