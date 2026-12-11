@@ -73,7 +73,7 @@
       rgba(0, 0, 0, 0.4) 20%,
       rgba(0, 0, 0, 0)
     );
-    color: var(--color-hl);
+    color: rgb(var(--color-hl));
     font-size: 2.5rem;
     letter-spacing: 0.015em;
     opacity: 0;
@@ -135,7 +135,7 @@
     aspect-ratio: 1 / 1.25;
     margin-bottom: calc(#{spacing.$brd-w} * -1);
     padding: spacing.$spc-l;
-    border: solid #{spacing.$brd-w} var(--color-fg);
+    border: solid #{spacing.$brd-w} rgb(var(--color-fg));
     border-radius: spacing.$brd-r;
     font-family: typography.$font-pardon;
     font-size: 2em;
@@ -146,7 +146,7 @@
       align-items: center;
       width: 100%;
       height: 100%;
-      border: dashed #{spacing.$brd-w} var(--color-fg);
+      border: dashed #{spacing.$brd-w} rgb(var(--color-fg));
       border-radius: calc(#{spacing.$brd-r} * 0.65);
       text-align: center;
     }
@@ -160,7 +160,7 @@
   flex-direction: column;
   background-image: linear-gradient(
     to right,
-    var(--color-fg) 50%,
+    rgb(var(--color-fg)) 50%,
     transparent 0%
   );
   background-position: top left;

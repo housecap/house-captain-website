@@ -10,7 +10,7 @@
 @mixin make-colors($colors, $attr, $prefix) {
   @each $color-name, $color-value in $colors {
     .#{$prefix}-#{$color-name} {
-      #{$attr}: #{$color-value};
+      #{$attr}: #{'rgb(' + $color-value + ')'};
     }
   }
 }

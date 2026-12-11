@@ -9,7 +9,7 @@
 .entry-content,
 .entry-info__lead {
   p {
-    color: var(--color-hl);
+    color: rgb(var(--color-hl));
     font-family: typography.$font-aus-reg;
     letter-spacing: -0.02em;
     line-height: 1.2em;
@@ -23,13 +23,13 @@
     }
 
     a {
-      color: var(--color-fg);
+      color: rgb(var(--color-fg));
       text-decoration: underline;
     }
 
     &.intro,
     &.entry-content__lead {
-      color: var(--color-fg);
+      color: rgb(var(--color-fg));
       font-family: typography.$font-aus-con-reg;
       font-size: 1.5em;
       line-height: 1.1em;
@@ -111,7 +111,7 @@
         transform: scale(1.15);
 
         path {
-          fill: var(--color-hl);
+          fill: rgb(var(--color-hl));
         }
       }
     }
@@ -125,7 +125,7 @@
         transform: scale(1.05);
 
         path {
-          fill: var(--color-fg);
+          fill: rgb(var(--color-fg));
         }
       }
     }
@@ -165,14 +165,14 @@
 .theme-yellow {
   .entry-content p,
   .entry-info__lead p {
-    color: var(--color-fg);
+    color: rgb(var(--color-fg));
   }
 
   .entry-content .video-play svg path {
-    fill: var(--color-bg);
+    fill: rgb(var(--color-bg));
   }
 
   .entry-content .video--ready:active .video-play svg path {
-    fill: var(--color-bg);
+    fill: rgb(var(--color-bg));
   }
 }

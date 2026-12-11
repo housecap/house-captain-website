@@ -27,11 +27,11 @@
     }
 
     .shield {
-      fill: var(--color-fg);
+      fill: rgb(var(--color-fg));
     }
 
     .type path {
-      fill: var(--color-bg);
+      fill: rgb(var(--color-bg));
     }
   }
 

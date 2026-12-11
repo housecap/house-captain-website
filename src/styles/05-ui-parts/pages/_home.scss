@@ -59,7 +59,7 @@
   z-index: 2;
   width: 6rem;
   margin: spacing.$spc spacing.$spc-s;
-  color: var(--color-hl);
+  color: rgb(var(--color-hl));
   animation: blur-in 0.5s 0.3s backwards;
   filter: blur(0);
   transform: scale(1.0001);

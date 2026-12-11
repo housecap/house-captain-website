@@ -19,11 +19,11 @@ body {
 
 body {
   position: relative;
-  color: var(--color-fg);
+  color: rgb(var(--color-fg));
   font-family: typography.$font-family;
   font-size: 1.1rem;
   letter-spacing: -0.02em;
-  background-color: var(--color-bg);
+  background-color: rgb(var(--color-bg));
   min-height: 100dvh;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
