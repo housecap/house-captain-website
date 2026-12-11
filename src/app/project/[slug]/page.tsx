@@ -3,9 +3,11 @@ import EntranceMotion from "@/components/motion/EntranceMotion";
 import ProjectTitleMotion from "@/components/motion/ProjectTitleMotion";
 import { contentBlock } from "@/lib/entries-content";
 import { assetUrl } from "@/lib/helpers";
+import { pageMetadata } from "@/lib/metadata";
 import { client } from "@/sanity/lib/client";
 import { PROJECT_QUERY, PROJECT_SLUGS_QUERY } from "@/sanity/queries/single-project";
 import type { ProjectDetail, SlugRow } from "@/sanity/types";
+import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
@@ -14,9 +16,24 @@ export const dynamicParams = false;
 export async function generateStaticParams() {
   const projects = await client.fetch<SlugRow[]>(PROJECT_SLUGS_QUERY);
 
-  return projects.map((project) => ({
+  return (projects ?? []).map((project) => ({
     slug: project.slug,
   }));
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}): Promise<Metadata> {
+  const { slug } = await params;
+  const project = await client.fetch<ProjectDetail>(PROJECT_QUERY, { slug });
+  const title = project?.name?.trim();
+
+  return pageMetadata({
+    path: `/project/${slug}`,
+    ...(title ? { title } : {}),
+  });
 }
 
 export default async function ProjectPage({
@@ -26,7 +43,8 @@ export default async function ProjectPage({
 }) {
   const { slug } = await params;
   const project = await client.fetch<ProjectDetail>(PROJECT_QUERY, { slug });
-  if (!project) notFound();
+  const title = project?.name?.trim();
+  if (!project || !title) notFound();
 
   const nextImage = assetUrl(project.next?.image?.asset);
 
@@ -39,11 +57,13 @@ export default async function ProjectPage({
           <div className="info-content entry-info__content">
             <div className="info-meta entry-info__meta bottom">
               <h1 className="info-title entry-info__title txt-display">
-                {project.name}
+                {title}
               </h1>
-              <h2 className="info-client entry-info__sub txt-display">
-                {project.client}
-              </h2>
+              {project.client ? (
+                <p className="info-client entry-info__sub txt-display">
+                  {project.client}
+                </p>
+              ) : null}
             </div>
             {project.intro ? (
               <div className="info-intro entry-info__lead">
@@ -71,14 +91,14 @@ export default async function ProjectPage({
                 </dd>
               </>
             ) : null}
-            {project.services?.length ? (
+            {project.serviceTags?.length ? (
               <>
                 <dt>Creative</dt>
                 <dd>
                   <ul>
-                    {project.services.map((service) => (
-                      <li key={service}>
-                        <span aria-hidden="true">→</span> {service}
+                    {project.serviceTags.map((tag) => (
+                      <li key={tag._id}>
+                        <span aria-hidden="true">→</span> {tag.name}
                       </li>
                     ))}
                   </ul>
@@ -104,7 +124,7 @@ export default async function ProjectPage({
               <img className="next-image-src" src={nextImage} alt="" />
             </div>
             <div className="next-content">
-              <h4 className="next-content-label">
+              <p className="next-content-label">
                 <span>Next project</span>
                 <svg
                   aria-hidden="true"
@@ -119,10 +139,10 @@ export default async function ProjectPage({
                     fill="currentColor"
                   />
                 </svg>
-              </h4>
-              <h3 className="next-content-title txt-display">
+              </p>
+              <p className="next-content-title txt-display">
                 {project.next.name}
-              </h3>
+              </p>
             </div>
           </Link>
         </CursorTrigger>

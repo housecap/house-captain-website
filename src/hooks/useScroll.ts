@@ -20,8 +20,6 @@ export default function useScroll() {
     startListening();
 
     const stopListening = () => {
-      console.log("Removing scroll listener");
-
       window.removeEventListener("scroll", onScroll);
     }
     return stopListening;

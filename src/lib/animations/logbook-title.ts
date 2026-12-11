@@ -22,8 +22,8 @@ function animateInTitle(spans: Element[]): void {
 
 export function initLogbookTitle(root: ParentNode = document): () => void {
   const stickyTitle = root.querySelector<HTMLElement>(".content-title-src");
-  const bigSpans = [...root.querySelectorAll(".anim-title span")];
-  const stickySpans = [...root.querySelectorAll(".content-title-src span")];
+  const bigSpans = [...root.querySelectorAll(".anim-title .title__glyphs > span")];
+  const stickySpans = [...root.querySelectorAll(".content-title-src > span")];
   const mobileQuery = window.matchMedia(MOBILE_MQ);
   let stickyShown = false;
   let nearTop = true;

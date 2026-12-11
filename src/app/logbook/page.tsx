@@ -3,10 +3,16 @@ import EntranceMotion from "@/components/motion/EntranceMotion";
 import LogbookTitleMotion from "@/components/motion/LogbookTitleMotion";
 import MediaRevealImage from "@/components/motion/MediaRevealImage";
 import { assetUrl } from "@/lib/helpers";
+import { pageMetadata } from "@/lib/metadata";
 import { client } from "@/sanity/lib/client";
 import { PAGE_LOGBOOK_QUERY } from "@/sanity/queries/pages";
 import type { LogListItem } from "@/sanity/types";
 import Link from "next/link";
+
+export const metadata = pageMetadata({
+  path: "/logbook",
+  title: "Logbook",
+});
 
 export default async function Logbook() {
   const logs = await client.fetch<LogListItem[]>(PAGE_LOGBOOK_QUERY);
@@ -16,20 +22,9 @@ export default async function Logbook() {
       <LogbookTitleMotion />
       <EntranceMotion logbookEntry />
       <header className="logbook__hdr">
-        <h1 className="title anim-title" aria-label="Logbook">
-          <span aria-hidden="true">L</span>
-          <span aria-hidden="true">o</span>
-          <span aria-hidden="true">g</span>
-          <span aria-hidden="true">b</span>
-          <span aria-hidden="true">o</span>
-          <span aria-hidden="true">o</span>
-          <span aria-hidden="true">k</span>
-        </h1>
-      </header>
-
-      <div className="content o-grid" id="scroll-target">
-        <div className="content-title o-grid__rt" aria-hidden="true">
-          <h3 className="content-title-src title">
+        <h1 className="title anim-title">
+          <span className="visually-hidden">Logbook</span>
+          <span className="title__glyphs" aria-hidden="true">
             <span>L</span>
             <span>o</span>
             <span>g</span>
@@ -37,10 +32,24 @@ export default async function Logbook() {
             <span>o</span>
             <span>o</span>
             <span>k</span>
-          </h3>
+          </span>
+        </h1>
+      </header>
+
+      <div className="content o-grid" id="scroll-target">
+        <div className="content-title o-grid__rt" aria-hidden="true">
+          <div className="content-title-src title">
+            <span>L</span>
+            <span>o</span>
+            <span>g</span>
+            <span>b</span>
+            <span>o</span>
+            <span>o</span>
+            <span>k</span>
+          </div>
         </div>
         <ul className="logbook-cards o-grid__lt">
-          {logs.map((log) => {
+          {(logs ?? []).map((log) => {
             const src = assetUrl(log.image?.asset);
             if (!log.slug || !src) return null;
 
@@ -56,10 +65,10 @@ export default async function Logbook() {
                   <div className="logbook-card__content">
                     <h2 className="logbook-card__title">{log.title}</h2>
                     {log.date ? (
-                      <h3 className="logbook-card__meta txt-meta">{log.date}</h3>
+                      <p className="logbook-card__meta txt-meta">{log.date}</p>
                     ) : null}
                     {log.author ? (
-                      <h3 className="logbook-card__meta txt-meta">{log.author}</h3>
+                      <p className="logbook-card__meta txt-meta">{log.author}</p>
                     ) : null}
                   </div>
                   <Link href={`/logbook/${log.slug}`} aria-label="Read article">

@@ -1,21 +1,28 @@
+import { recolorSvg } from "@/lib/favicon";
+
 export const THEMES = ["blue", "yellow", "green", "red"] as const;
 
 export type Theme = (typeof THEMES)[number];
 
 const STORAGE_KEY = "theme";
 
-const THEME_COLORS: Record<Theme, string> = {
-  // yellow: "#E0AB43",
+export const THEME_COLORS: Record<Theme, string> = {
   yellow: "#FFC400",
-  // green: "#33764C",
   green: "#053D24",
-  // blue: "#2B2E49",
   blue: "#0E1A6B",
-  // red: "#BC3731",
   red: "#7A0A0A",
 };
 
-function isTheme(value: unknown): value is Theme {
+export const THEME_FG_COLORS: Record<Theme, string> = {
+  red: "#A6FF00",
+  yellow: "#1A28F0",
+  green: "#FFE600",
+  blue: "#FF4A3D",
+};
+
+export const DEFAULT_THEME: Theme = "red";
+
+export function isTheme(value: unknown): value is Theme {
   return typeof value === "string" && THEMES.includes(value as Theme);
 }
 
@@ -31,12 +38,50 @@ export function readStoredTheme(): Theme | null {
 }
 
 function writeStoredTheme(theme: Theme): void {
-  localStorage.setItem(STORAGE_KEY, JSON.stringify(theme));
+  try {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(theme));
+  } catch {
+    return;
+  }
 }
 
 export function randomTheme(exclude?: Theme | null): Theme {
   const pool = exclude ? THEMES.filter((t) => t !== exclude) : [...THEMES];
   return pool[Math.floor(Math.random() * pool.length)]!;
+}
+
+let faviconMarkup: string | null | undefined;
+let faviconObjectUrl: string | null = null;
+let faviconTheme: Theme | null = null;
+
+function readFaviconMarkup(): string | null {
+  if (faviconMarkup !== undefined) return faviconMarkup;
+
+  const node = document.getElementById("favicon-source");
+  const markup =
+    node instanceof HTMLTemplateElement ? node.innerHTML.trim() : "";
+  faviconMarkup = markup || null;
+  return faviconMarkup;
+}
+
+function applyFavicon(theme: Theme): void {
+  if (faviconTheme === theme) return;
+
+  const source = readFaviconMarkup();
+  const icon = document.querySelector("link[data-theme-icon]");
+  if (!source || !(icon instanceof HTMLLinkElement)) return;
+
+  const blob = new Blob([recolorSvg(source, THEME_FG_COLORS[theme])], {
+    type: "image/svg+xml",
+  });
+  const href = URL.createObjectURL(blob);
+  const next = icon.cloneNode(true) as HTMLLinkElement;
+  next.href = href;
+  icon.replaceWith(next);
+
+  if (faviconObjectUrl) URL.revokeObjectURL(faviconObjectUrl);
+  faviconObjectUrl = href;
+  faviconTheme = theme;
 }
 
 export function applyTheme(theme: Theme): void {
@@ -51,10 +96,7 @@ export function applyTheme(theme: Theme): void {
   const meta = document.querySelector('meta[name="theme-color"]');
   if (meta) meta.setAttribute("content", THEME_COLORS[theme]);
 
-  const icon = document.querySelector("link[data-theme-icon]");
-  if (icon) {
-    icon.setAttribute("href", `/favicon/favicon-${theme}.svg`);
-  }
+  applyFavicon(theme);
 }
 
 let activeTheme: Theme | null = null;

@@ -1,8 +1,11 @@
 import EntranceMotion from "@/components/motion/EntranceMotion";
 import { contentBlock } from "@/lib/entries-content";
+import { pageMetadata } from "@/lib/metadata";
 import { client } from "@/sanity/lib/client";
 import { PAGE_ABOUT_QUERY } from "@/sanity/queries/pages";
 import { notFound } from "next/navigation";
+
+export const metadata = pageMetadata({ path: "/about" });
 
 export default async function About() {
   const page = await client.fetch(PAGE_ABOUT_QUERY);
@@ -15,11 +18,11 @@ export default async function About() {
         <div className="title">
           <h1>
             We are
-            <em>
+            <span className="title__brand">
               <span>House</span>
               <br />
               <span>Captain</span>
-            </em>
+            </span>
           </h1>
         </div>
       </section>
