@@ -1,4 +1,4 @@
-:HL["/house-captain-website/_next/static/chunks/0ga0nvd5kynfl.css","style"]
+:HL["/house-captain-website/_next/static/chunks/0rs457eg-gje5.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"logbook","h":64,"c":"$Q2"}]]
-0:{"b":"WLQUR3UHDV3zk2PBnIj1U","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"i2PYVeZvIgHAxJMfH0ysw","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

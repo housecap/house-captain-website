@@ -1,6 +1,6 @@
-:HL["/house-captain-website/_next/static/chunks/0ga0nvd5kynfl.css","style"]
+:HL["/house-captain-website/_next/static/chunks/0rs457eg-gje5.css","style"]
 :HL["https://cdn.sanity.io/images/r11w86qm/production/d4ed8d40c8fbf1477d0a43c494faf07b14c12ee3-3988x4984.jpg","image"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"the-hoxton","s":[]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":"project","h":131136,"c":"$Q2"}]]
-0:{"b":"WLQUR3UHDV3zk2PBnIj1U","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
+0:{"b":"i2PYVeZvIgHAxJMfH0ysw","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
