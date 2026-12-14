@@ -35,7 +35,7 @@ main.logbook-single {
     @include mediaqueries.mq-max('medium-max') {
       background-image: linear-gradient(to right,
           transparent 50%,
-          var(--color-fg) 0%);
+          rgb(var(--color-fg)) 0%);
       background-position: bottom;
       background-size: 0.4rem #{spacing.$brd-w};
       background-repeat: repeat-x;
@@ -61,7 +61,7 @@ main.logbook-single {
 
   .entry-info__meta {
     padding-bottom: spacing.$spc-s;
-    color: var(--color-fg);
+    color: rgb(var(--color-fg));
     padding-bottom: spacing.$spc-s;
     animation: blur-in 0.7s 0.3s backwards;
 

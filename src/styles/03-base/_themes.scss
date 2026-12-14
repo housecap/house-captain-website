@@ -10,20 +10,14 @@
   $theme: map.get(colors.$themes, $theme-name);
 
   --color-bg: var(--color-#{map.get($theme, bg)});
-  --color-bg-rgba: var(--color-#{map.get($theme, bg)}-rgba);
   --color-fg: var(--color-#{map.get($theme, fg)});
   --color-fg-nav: var(--color-#{map.get($theme, fg-nav)});
   --color-hl: var(--color-#{map.get($theme, hl)});
-  --color-hl-rgba: var(--color-#{map.get($theme, hl)}-rgba);
 }
 
 body {
-  @each $name, $swatch in colors.$palette {
-    --color-#{$name}: #{map.get($swatch, hex)};
-
-    @if map.has-key($swatch, rgb) {
-      --color-#{$name}-rgba: #{map.get($swatch, rgb)};
-    }
+  @each $name, $channels in colors.$colors {
+    --color-#{$name}: #{$channels};
   }
 
   @include theme-roles(colors.$theme-default);
@@ -40,11 +34,11 @@ body.theme-none {
 }
 
 body ::selection {
-  background: var(--color-fg);
-  color: var(--color-fg-nav);
+  background: rgb(var(--color-fg));
+  color: rgb(var(--color-fg-nav));
 }
 
 body.theme-yellow ::selection {
-  background: var(--color-blue);
-  color: var(--color-yellow);
+  background: rgb(var(--color-blue));
+  color: rgb(var(--color-yellow));
 }

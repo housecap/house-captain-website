@@ -37,7 +37,7 @@ input[type="checkbox"]+label {
 }
 
 input[type="checkbox"] {
-  accent-color: var(--color-fg);
+  accent-color: rgb(var(--color-fg));
 }
 
 input:focus,
@@ -71,6 +71,6 @@ textarea:-webkit-autofill:focus,
 textarea:-webkit-autofill:active {
   -webkit-box-shadow: 0 0 0px 1000px transparent inset;
   transition: background-color 5000s ease-in-out 0s;
-  -webkit-text-fill-color: var(--color-fg);
+  -webkit-text-fill-color: rgb(var(--color-fg));
   background-image: none !important;
 }

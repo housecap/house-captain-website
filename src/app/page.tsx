@@ -37,13 +37,13 @@ export default async function Home() {
     ];
   });
 
-  const aboutSrc = assetUrl(page.about?.image?.asset);
-  const aboutTitle = page.about?.title?.trim();
-  if (aboutSrc && aboutTitle) {
+  const studioSrc = assetUrl(page.about?.image?.asset);
+  const studioTitle = page.about?.title?.trim();
+  if (studioSrc && studioTitle) {
     projectCards.push({
-      href: "/about",
-      title: aboutTitle,
-      src: aboutSrc,
+      href: "/studio",
+      title: studioTitle,
+      src: studioSrc,
     });
   }
 

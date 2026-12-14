@@ -25,7 +25,7 @@ type SiteNavigationProps = {
 
 function getHeaderTitle(pathname: string): string {
   if (pathname === "/") return "Home";
-  if (pathname === "/about" || pathname.startsWith("/about/")) return "About";
+  if (pathname === "/studio" || pathname.startsWith("/studio/")) return "Studio";
   if (pathname === "/logbook" || pathname.startsWith("/logbook/")) {
     return "Logbook";
   }

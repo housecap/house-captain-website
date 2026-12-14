@@ -11,7 +11,7 @@ main.project-single {
   .entry-content__footer {
     grid-template-areas: "term term term" "def def def";
     padding: spacing.$spc-l 0;
-    color: var(--color-fg);
+    color: rgb(var(--color-fg));
 
     dt {
       grid-area: term;
@@ -82,7 +82,7 @@ main.project-single {
   .entry-info__title {
     width: 75%;
     margin-bottom: 0;
-    color: var(--color-hl);
+    color: rgb(var(--color-hl));
     font-size: 2.75em;
   }
 
@@ -187,7 +187,7 @@ main.project-single {
 
   &-content {
     padding: spacing.$spc;
-    border: solid #{spacing.$brd-w} var(--color-fg);
+    border: solid #{spacing.$brd-w} rgb(var(--color-fg));
     font-size: 1.5em;
 
     @include mediaqueries.mq('medium') {
@@ -216,7 +216,7 @@ main.project-single {
     &-title {
       margin-top: 0.2em;
       margin-bottom: 0.1em;
-      color: var(--color-hl);
+      color: rgb(var(--color-hl));
       font-size: 1.33em;
       letter-spacing: 0;
       transition: 0.3s transform;
@@ -242,7 +242,7 @@ main.project-single {
 
   &--active &-content-title,
   &:hover &-content-title {
-    color: var(--color-fg);
+    color: rgb(var(--color-fg));
   }
 
   &:active &-image-src {

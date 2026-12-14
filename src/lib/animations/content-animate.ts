@@ -6,7 +6,7 @@ export type EntrancePresetName =
   | "rise"
   | "fade"
   | "hero"
-  | "aboutTitle"
+  | "studioTitle"
   | "words";
 
 type EntranceOptions = {
@@ -66,7 +66,7 @@ export const PRESETS: Record<EntrancePresetName, EntranceOptions> = {
     delay: 0.2,
     easing: [...EASING_RISE],
   },
-  aboutTitle: {
+  studioTitle: {
     keyframes: {
       opacity: [0, 1],
       filter: ["blur(8px)", "blur(0)"],
@@ -278,7 +278,7 @@ export function initLogHeroEntrance(root: ParentNode = document): () => void {
   return runEntrance(hero, { preset: "hero" });
 }
 
-export function initAboutTitleEntrance(root: ParentNode = document): () => void {
+export function initStudioTitleEntrance(root: ParentNode = document): () => void {
   const spans = root.querySelectorAll(".title__brand > span");
-  return runEntrance(spans, { preset: "aboutTitle" });
+  return runEntrance(spans, { preset: "studioTitle" });
 }

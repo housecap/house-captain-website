@@ -115,7 +115,7 @@ export const PAGE_FRONT_QUERY = defineQuery(`
   }
 `);
 
-export const PAGE_ABOUT_QUERY = defineQuery(`
+export const PAGE_STUDIO_QUERY = defineQuery(`
   *[_id == "pageAbout"][0]{
     ${contentFields}
   }

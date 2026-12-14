@@ -6,6 +6,7 @@
     "dev": "next dev",
     "build": "next build",
     "build:pages": "GITHUB_PAGES=true next build",
+    "redirects:static": "node --experimental-strip-types --disable-warning=MODULE_TYPELESS_PACKAGE_JSON src/redirects/static/cli.mts",
     "start": "next start",
     "lint": "eslint"
   },

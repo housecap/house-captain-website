@@ -9,7 +9,7 @@
   flex-basis: auto;
   overflow: hidden;
   border-radius: spacing.$brd-r;
-  background-color: var(--color-fg);
+  background-color: rgb(var(--color-fg));
   transition: 0.5s 0.5s background-color;
   aspect-ratio: 5 / 6;
   -webkit-mask-image: -webkit-radial-gradient(circle, white 100%, black 100%);
@@ -76,7 +76,7 @@
   flex-basis: auto;
   overflow: hidden;
   border-radius: spacing.$brd-r;
-  background: var(--color-fg);
+  background: rgb(var(--color-fg));
   transition: 0.5s 0.5s background-color;
   -webkit-transform: translateZ(0);
   -webkit-mask-image: -webkit-radial-gradient(circle, white 100%, black 100%);
