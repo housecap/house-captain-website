@@ -1,3 +1,3 @@
-:HL["/house-captain-website/_next/static/chunks/0rs457eg-gje5.css","style"]
+:HL["/house-captain-website/_next/static/chunks/2ozcoeifx1-jb.css","style"]
 1:[["children",{"s":"__PAGE__","h":128}]]
-0:{"b":"SsTSdUI3XBVdusgPOvDAz","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"DS29i6M_HQTbeefeaE3DS","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
