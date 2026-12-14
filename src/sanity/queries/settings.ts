@@ -51,12 +51,6 @@ export const LAYOUT_QUERY = defineQuery(`{
     favicon{
       ${settingsFileFields}
     },
-    "redirects": redirects[defined(from) && defined(to)]{
-      _key,
-      from,
-      to,
-      enabled
-    },
     title,
     metaTitle,
     description,

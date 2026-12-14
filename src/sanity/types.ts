@@ -21,13 +21,6 @@ export type SettingsSocial = {
   href?: string | null;
 };
 
-export type SettingsRedirect = {
-  _key?: string | null;
-  from: string;
-  to: string;
-  enabled?: boolean | null;
-};
-
 export type SiteSettings = {
   copyright?: string | null;
   email?: string | null;
@@ -37,7 +30,6 @@ export type SiteSettings = {
   logoReversed?: SanityFile;
   logoFooter?: SanityFile;
   favicon?: SanityFile;
-  redirects?: SettingsRedirect[] | null;
   title?: string | null;
   metaTitle?: string | null;
   description?: string | null;
