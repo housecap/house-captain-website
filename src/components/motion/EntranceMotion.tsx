@@ -5,17 +5,17 @@ import {
   initProjectIntroAnimText,
 } from "@/lib/animations/anim-text";
 import {
-  initAboutTitleEntrance,
   initContentAnimate,
   initHomeProjectsEntrance,
   initLogbookEntryEntrance,
   initLogHeroEntrance,
+  initStudioTitleEntrance,
 } from "@/lib/animations/content-animate";
 import { useEffect, type ReactElement } from "react";
 
 type EntranceMotionProps = {
   content?: boolean;
-  aboutTitle?: boolean;
+  studioTitle?: boolean;
   homeProjects?: boolean;
   logbookEntry?: boolean;
   logHero?: boolean;
@@ -25,7 +25,7 @@ type EntranceMotionProps = {
 
 export default function EntranceMotion({
   content = false,
-  aboutTitle = false,
+  studioTitle = false,
   homeProjects = false,
   logbookEntry = false,
   logHero = false,
@@ -36,7 +36,7 @@ export default function EntranceMotion({
     const stops: Array<() => void> = [];
 
     if (content) stops.push(initContentAnimate());
-    if (aboutTitle) stops.push(initAboutTitleEntrance());
+    if (studioTitle) stops.push(initStudioTitleEntrance());
     if (homeProjects) stops.push(initHomeProjectsEntrance());
     if (logbookEntry) stops.push(initLogbookEntryEntrance());
     if (logHero) stops.push(initLogHeroEntrance());
@@ -46,7 +46,7 @@ export default function EntranceMotion({
     return () => stops.forEach((stop) => stop());
   }, [
     content,
-    aboutTitle,
+    studioTitle,
     homeProjects,
     logbookEntry,
     logHero,

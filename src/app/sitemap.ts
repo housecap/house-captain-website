@@ -14,7 +14,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   return [
     { url: siteUrl },
-    { url: new URL("/about", siteUrl).href },
+    { url: new URL("/studio", siteUrl).href },
     { url: new URL("/logbook", siteUrl).href },
     ...(projects ?? []).map((project) => ({
       url: new URL(`/project/${project.slug}`, siteUrl).href,

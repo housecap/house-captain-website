@@ -196,8 +196,8 @@ export function initNav({
 
     function pathMatchesHref(href: string): boolean {
       if (href === "/" || href === "") return path === "/";
-      if (href === "/about") {
-        return path === "/about" || path.startsWith("/about/");
+      if (href === "/studio") {
+        return path === "/studio" || path.startsWith("/studio/");
       }
       if (href === "/logbook") {
         return path === "/logbook" || path.startsWith("/logbook/");

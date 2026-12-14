@@ -2,18 +2,21 @@ import EntranceMotion from "@/components/motion/EntranceMotion";
 import { contentBlock } from "@/lib/entries-content";
 import { pageMetadata } from "@/lib/metadata";
 import { client } from "@/sanity/lib/client";
-import { PAGE_ABOUT_QUERY } from "@/sanity/queries/pages";
+import { PAGE_STUDIO_QUERY } from "@/sanity/queries/pages";
 import { notFound } from "next/navigation";
 
-export const metadata = pageMetadata({ path: "/about" });
+export const metadata = pageMetadata({
+  path: "/studio",
+  title: "Studio",
+});
 
-export default async function About() {
-  const page = await client.fetch(PAGE_ABOUT_QUERY);
+export default async function Studio() {
+  const page = await client.fetch(PAGE_STUDIO_QUERY);
   if (!page) notFound();
 
   return (
-    <main className="about o-main o-grid">
-      <EntranceMotion aboutTitle content />
+    <main className="studio o-main o-grid">
+      <EntranceMotion studioTitle content />
       <section className="o-grid__rt o-grid__rt--sticky">
         <div className="title">
           <h1>

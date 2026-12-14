@@ -176,8 +176,8 @@ export default function Nav({
         </li>
 
         <li>
-          <Link href="/about" className="pill top">
-            <span>About</span>
+          <Link href="/studio" className="pill top">
+            <span>Studio</span>
           </Link>
         </li>
 
